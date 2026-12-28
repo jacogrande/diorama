@@ -1,0 +1,6 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "diorama",
+  "homepage": "http://localhost:6006",
+  "include": ["kits/baseline/registry.json"]
+}

@@ -1,0 +1,133 @@
+/* Layout for the demo pages only. Nothing here restyles a kit component. */
+.Page {
+  box-sizing: border-box;
+  max-width: 64rem;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.Header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.Title {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+}
+
+.Heading {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 700;
+}
+
+.Text {
+  margin: 0;
+  color: color-mix(in oklch, currentColor 70%, transparent);
+}
+
+.Stack {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.Tight {
+  composes: Stack;
+  gap: 0.25rem;
+}
+
+.Row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.RowEnd {
+  composes: Row;
+  align-items: end;
+}
+
+.Section {
+  display: grid;
+  grid-template-columns: 16rem minmax(0, 1fr);
+  gap: 1rem 3rem;
+  padding-block: 2rem;
+  border-top: 1px solid;
+
+  @media (max-width: 48rem) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.Columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 20rem));
+  align-items: start;
+  gap: 3rem 6rem;
+
+  @media (max-width: 48rem) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.TableWrap {
+  margin-block: 1.5rem;
+  overflow-x: auto;
+  border: 1px solid;
+}
+
+.Table {
+  width: 100%;
+  border-collapse: collapse;
+
+  th,
+  td {
+    padding: 0.5rem 0.75rem;
+    text-align: start;
+    white-space: nowrap;
+  }
+
+  tbody tr {
+    border-top: 1px solid;
+  }
+}
+
+.Summary {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid;
+
+  div {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 0.25rem;
+  }
+
+  dd {
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.Total {
+  margin-top: 0.5rem;
+  border-top: 1px solid;
+  font-weight: 700;
+}

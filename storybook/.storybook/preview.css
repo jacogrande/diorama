@@ -1,0 +1,18 @@
+/* Page defaults only. Component styles live in src/components. */
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: white;
+  color: oklch(14.5% 0 0deg);
+}
+
+@media (prefers-color-scheme: dark) {
+  body,
+  .docs-story {
+    background: oklch(14.5% 0 0deg);
+    color: white;
+  }
+}

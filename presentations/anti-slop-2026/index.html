@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Somebody chose this: interfaces that don’t look generated, late 2026</title>
+<style>
+@font-face { font-family: "Besley"; src: url("fonts/besley-latin-wght-normal.woff2") format("woff2"); font-weight: 400 900; font-display: block; }
+@font-face { font-family: "Libre Franklin"; src: url("fonts/libre-franklin-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+
+/* The wall is neutral so that colour always comes from the work on it.
+   Each site slide sets --bg to a colour sampled from that site's screenshot. */
+:root {
+  --wall: #c4c8c2;
+  --ink: #000;
+  --sheet: #fff;
+  --pad: clamp(1.25rem, 4vw, 4.5rem);
+  --body: clamp(1.0625rem, 0.72rem + 0.78vw, 1.6rem);
+  --small: clamp(0.9rem, 0.75rem + 0.3vw, 1.1rem);
+}
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--wall); }
+body { font: 420 var(--body)/1.5 "Libre Franklin", sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+.slide {
+  --bg: var(--wall);
+  min-height: 100vh; min-height: 100svh;
+  padding: var(--pad);
+  background: var(--bg); color: var(--fg, var(--ink));
+  display: grid; align-content: center; gap: clamp(1.5rem, 3vw, 3.5rem);
+}
+.slide:focus { outline: none; }
+h1, h2 { font-family: "Besley", serif; font-weight: 800; letter-spacing: -0.025em; text-wrap: balance; }
+h2 { font-size: clamp(2.1rem, 1.1rem + 3.3vw, 5rem); line-height: 1.02; }
+p { max-width: 38em; text-wrap: pretty; }
+.text { display: grid; gap: 1.1em; align-content: center; }
+.text > h2 { padding-bottom: 0.12em; }
+.kit { font-weight: 680; }
+figcaption, .note { font-size: var(--small); line-height: 1.4; }
+figcaption { padding-top: 0.6em; }
+figure img { border: 1px solid var(--fg, var(--ink)); }
+blockquote p { font: 560 clamp(1.35rem, 0.8rem + 1.75vw, 2.7rem)/1.25 "Besley", serif; letter-spacing: -0.012em; max-width: 27em; }
+blockquote footer { font-size: var(--small); padding-top: 0.8em; }
+
+/* Title */
+.title { align-content: space-between; padding-bottom: 0; gap: 2rem; overflow: hidden; }
+.title h1 { font-size: 15.6vw; line-height: 0.86; letter-spacing: -0.05em; margin-left: -0.05em; font-weight: 900; }
+.title .strip { display: grid; grid-template-columns: repeat(5, 1fr); margin-inline: calc(var(--pad) * -1); }
+.title .strip img { height: 27vh; object-fit: cover; object-position: 50% 40%; }
+
+/* Layouts */
+.right { grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); align-items: center; }
+.left { grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); align-items: center; }
+.left .text { order: 2; }
+.pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; }
+.pair > .text { align-content: end; }
+.stack { display: grid; gap: clamp(1rem, 2vw, 2rem); }
+.over { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.over > .text { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1em clamp(1.5rem, 4vw, 4rem); align-items: start; }
+.over > .text h2 { grid-row: span 2; }
+.three { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+.three > .text { grid-column: 1 / -1; }
+
+/* The generic page, drawn twice */
+.toggle { display: flex; }
+.toggle button { font: 650 var(--small)/1 "Libre Franklin", sans-serif; color: #000; background: none; border: 2px solid #000; padding: 0.8em 1.1em; cursor: pointer; border-radius: 0; }
+.toggle button + button { margin-left: -2px; }
+.toggle button[aria-pressed="true"] { background: #000; color: #fff; }
+.mock { container-type: inline-size; border: 1px solid #000; }
+.page { aspect-ratio: 16 / 10; overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 3cqw 5cqw 0; font: 1.5cqw/1.5 system-ui, sans-serif; }
+.page[hidden] { display: none; }
+.page .big { font-size: 5.6cqw; line-height: 1.08; font-weight: 750; letter-spacing: -0.03em; margin: 1.6cqw 0; max-width: 13em; }
+.page .pill { font-size: 1.25cqw; padding: 0.5cqw 1.5cqw; border-radius: 9cqw; margin-top: 3cqw; }
+.page .sub { max-width: 32em; font-size: 1.7cqw; }
+.page .btn { display: inline-block; padding: 1cqw 2.2cqw; border-radius: 1cqw; margin: 2.6cqw 0.5cqw; font-weight: 600; }
+.page .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2cqw; width: 100%; text-align: left; }
+.page .card { border-radius: 1.6cqw; padding: 2cqw; box-shadow: 0 0.8cqw 2.4cqw rgba(0,0,0,.1); background: #fff; }
+.page .card b { display: block; font-size: 1.7cqw; }
+.page .dot { width: 3.4cqw; height: 3.4cqw; border-radius: 1cqw; margin-bottom: 1.2cqw; }
+.one { background: linear-gradient(160deg, #eef2ff, #faf5ff 60%, #fff); color: #334155; }
+.one .pill { background: #e0e7ff; color: #4338ca; }
+.one .big { background: linear-gradient(90deg, #6366f1, #a855f7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.one .btn, .one .dot { background: linear-gradient(90deg, #6366f1, #a855f7); color: #fff; }
+.one .btn + .btn { background: #fff; color: #334155; }
+.two { background: #f4f1ea; color: #4a4540; }
+.two .pill { letter-spacing: 0.2em; font: 1.1cqw ui-monospace, monospace; color: #b3583a; padding: 0; }
+.two .big { font-family: "Times New Roman", serif; font-weight: 400; color: #1a1a1a; }
+.two .big em { color: #d97757; }
+.two .btn { background: #d97757; color: #fff; border-radius: 0.4cqw; }
+.two .btn + .btn { background: none; color: #1a1a1a; }
+.two .card { background: none; box-shadow: none; border-radius: 0; border-top: 1px solid #1a1a1a44; padding: 1.6cqw 0; }
+.two .card b { font: 2.2cqw "Times New Roman", serif; color: #1a1a1a; }
+.two .dot { width: auto; height: auto; font: 1.1cqw ui-monospace, monospace; color: #b3583a; margin-bottom: .6cqw; }
+.tells { padding-left: 1.1em; display: grid; gap: 0.35em; }
+.tells[hidden] { display: none; }
+
+/* Keep every slide inside one screen: images give way before text does */
+@media (min-width: 900px) {
+  .over figure img { height: min(41svh, 28vw); object-fit: cover; object-position: top; }
+  .left > figure > img { max-height: 74svh; object-fit: contain; object-position: left; }
+  .left .stack > figure img { height: min(44svh, 27vw); }
+  .left .stack .stack img { height: min(19svh, 17vw); object-fit: cover; object-position: top; }
+  .three figure img { height: min(38svh, 18vw); object-fit: cover; object-position: top; }
+}
+
+/* Index of directions */
+.index { list-style: none; padding: 0; display: grid; }
+.index a { display: grid; grid-template-columns: 1.15em minmax(0, 1.25fr) minmax(0, 1fr); gap: 0.8em; align-items: center; text-decoration: none; padding: 0.42em 0; }
+.index i { width: 1.15em; height: 1.15em; font-size: clamp(1.4rem, 0.9rem + 1.7vw, 2.8rem); }
+.index a { grid-template-columns: auto minmax(0, 1.25fr) minmax(0, 1fr); }
+.index strong { font: 700 clamp(1.4rem, 0.9rem + 1.7vw, 2.8rem)/1.1 "Besley", serif; letter-spacing: -0.02em; }
+.index a:hover strong { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.14em; }
+
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: var(--small); }
+caption { text-align: left; padding-bottom: 0.7em; }
+th, td { text-align: left; padding: 0.5em 1em 0.5em 0; border-top: 1px solid #000; font-weight: 420; }
+thead th { font-weight: 700; border-top: 0; }
+td:last-child, th:last-child { text-align: right; padding-right: 0; }
+
+.questions { padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4em clamp(2rem, 5vw, 5rem); }
+.questions strong { display: block; font: 700 clamp(1.25rem, 0.9rem + 1vw, 2rem)/1.15 "Besley", serif; letter-spacing: -0.015em; padding-bottom: 0.25em; }
+.refs { columns: 2; column-gap: clamp(2rem, 5vw, 5rem); padding: 0; list-style: none; font-size: var(--small); line-height: 1.4; }
+.refs li { break-inside: avoid; padding-bottom: 0.75em; }
+
+.count { position: fixed; right: 1rem; bottom: 0.9rem; font-size: 0.875rem; line-height: 1; background: #fff; color: #000; padding: 0.4em 0.55em; font-variant-numeric: tabular-nums; }
+
+@media (min-width: 900px) and (min-height: 600px) { html { scroll-snap-type: y proximity; } .slide { scroll-snap-align: start; } }
+@media (max-width: 899px) {
+  .slide { padding-block: 3.5rem; min-height: 0; }
+  .title { min-height: 100svh; padding-bottom: 0; }
+  .title h1 { font-size: 21vw; }
+  .title .strip { grid-template-columns: repeat(3, 1fr); } .title .strip img:nth-child(n+4) { display: none; }
+  .right, .left, .pair, .over, .three, .over > .text, .questions { grid-template-columns: minmax(0, 1fr); }
+  .left .text { order: 0; }
+  .over > .text h2 { grid-row: auto; }
+  .index a { grid-template-columns: auto minmax(0, 1fr); } .index span { grid-column: 2; }
+  .refs { columns: 1; overflow-wrap: anywhere; }
+  .count { display: none; }
+}
+@media print { .count { display: none; } .slide { break-after: page; } * { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
+</style>
+</head>
+<body>
+<main>
+
+<section class="slide title">
+  <h1>Somebody chose this.</h1>
+  <p>Interfaces that don’t look generated, late 2026: seven directions, the sites that do them well, and what to borrow for a design kit. Use the arrow keys to move.</p>
+  <div class="strip">
+    <img src="images/klim.jpg" alt="Klim Type Foundry home page">
+    <img src="images/poolsuite.jpg" alt="Poolsuite home page">
+    <img src="images/low-tech.jpg" alt="Low-tech Magazine home page">
+    <img src="images/pentagram.jpg" alt="Pentagram home page">
+    <img src="images/mindmarket.jpg" alt="MindMarket home page">
+  </div>
+</section>
+
+<section class="slide right">
+  <div class="text">
+    <h2>You have seen this page before</h2>
+    <div class="toggle" role="group" aria-label="Choose which generic page to show">
+      <button type="button" aria-pressed="true" data-wave="one">First wave</button>
+      <button type="button" aria-pressed="false" data-wave="two">Second wave</button>
+    </div>
+    <ul class="tells" data-for="one">
+      <li>Purple to indigo gradient, often on the headline</li>
+      <li>Inter or the system font for everything</li>
+      <li>Pill, centred headline, two buttons</li>
+      <li>Three rounded cards with one soft shadow</li>
+    </ul>
+    <ul class="tells" data-for="two" hidden>
+      <li>Warm cream background, terracotta accent</li>
+      <li>Thin high-contrast serif, one word in italics</li>
+      <li>Spaced-out capitals above the headline</li>
+      <li>Small monospace numbers that count nothing</li>
+    </ul>
+    <p>Ban purple and the default moves to cream. Changing the colour doesn’t fix it.</p>
+  </div>
+  <figure>
+    <div class="mock">
+      <div class="page one" data-for="one" role="img" aria-label="A generic landing page with a purple gradient headline and three rounded cards">
+        <span class="pill">✨ Now in beta</span>
+        <div class="big">Supercharge your workflow with AI</div>
+        <div class="sub">The all-in-one platform that helps modern teams move faster and ship with confidence.</div>
+        <div><span class="btn">Get started</span><span class="btn">Learn more</span></div>
+        <div class="cards"><div class="card"><div class="dot"></div><b>Lightning fast</b>Built for speed from day one.</div><div class="card"><div class="dot"></div><b>Secure</b>Security you can rely on.</div><div class="card"><div class="dot"></div><b>Seamless</b>Works with your tools.</div></div>
+      </div>
+      <div class="page two" data-for="two" hidden role="img" aria-label="A generic landing page with a cream background, thin serif headline and terracotta accent">
+        <span class="pill">THE PLATFORM</span>
+        <div class="big">Software, made with <em>intention</em></div>
+        <div class="sub">A quieter way to work. Considered tools for people who care about craft.</div>
+        <div><span class="btn">Begin →</span><span class="btn">Our philosophy →</span></div>
+        <div class="cards"><div class="card"><div class="dot">01</div><b>Thoughtful</b>Every detail, considered.</div><div class="card"><div class="dot">02</div><b>Timeless</b>Designed to last.</div><div class="card"><div class="dot">03</div><b>Human</b>Made for real people.</div></div>
+      </div>
+    </div>
+    <figcaption>Both pages were made for this deck. The tells come from <a href="https://capitalandcompute.net/blog/fix-ai-slop-design/">Capital &amp; Compute</a> and Anthropic’s <a href="https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md">frontend-design skill</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="slide">
+  <blockquote>
+    <p>A tell “is evidence of a default nobody chose, never proof that a model made the page.”</p>
+    <footer>The avoid-ai-design project, quoted by <a href="https://capitalandcompute.net/blog/fix-ai-slop-design/">Capital &amp; Compute</a></footer>
+  </blockquote>
+  <div class="pair" style="display:grid;gap:clamp(1.5rem,4vw,4rem);align-items:start">
+    <p>A model asked for “a landing page” returns the most common landing page. Superdesign calls this <a href="https://superdesign.dev/blog/why-ai-design-looks-generic">distributional convergence</a>: safe choices dominate the training data, so the model goes back to them.</p>
+    <p>You may hear that Tailwind caused the purple by using indigo buttons in its examples. That began as <a href="https://dev.to/alanwest/why-every-ai-built-website-looks-the-same-blame-tailwinds-indigo-500-3h2p">a joke by Tailwind’s Adam Wathan</a>. It’s plausible, but I found no study that tests it.</p>
+  </div>
+</section>
+
+<section class="slide left" style="--bg:#ecdeaf">
+  <div class="text">
+    <h2>This happened to photography in 1888</h2>
+    <p>Kodak’s simple camera let anyone take a competent picture, so competence stopped marking a good one. Art photographers went back to slow, difficult processes such as gum bichromate printing, where you could see that a person had stepped in.</p>
+    <p>Elizabeth Goodspeed draws this parallel from Kim Beil’s book <cite>Good Pictures</cite>: value moves to whatever the new tool can’t reproduce.</p>
+  </div>
+  <figure>
+    <img src="images/kodak-1889.jpg" alt="Kodak advertisement: You press the button, we do the rest. The only camera that anybody can use without instructions.">
+    <figcaption>Kodak advertisement, November 1889. Public domain, <a href="https://commons.wikimedia.org/wiki/File:You_press_the_button,_we_do_the_rest_(Kodak).jpg">Wikimedia Commons</a>. Argument from <a href="https://www.itsnicethat.com/articles/elizabeth-goodspeed-on-analogue-creative-industry-290126">It’s Nice That</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="slide">
+  <h2>Fake grain won’t save you</h2>
+  <p>Creative Bloq named “Anti-AI Crafting” the trend of 2026: texture, ink, clay, collage. By its 2027 forecast, designers were already warning that the handmade look can be generated too.</p>
+  <div class="pair" style="display:grid;gap:clamp(2rem,5vw,5rem);align-items:start">
+    <blockquote>
+      <p>“The ironic bit is how quickly AI will start putting the imperfections in too, so just going for a handmade look isn’t the answer.”</p>
+      <footer>Nathan Ball, Marks, in <a href="https://creativebloq.com/features/wonky-warm-and-borrowed-the-big-graphic-design-trends-for-2027">Creative Bloq</a></footer>
+    </blockquote>
+    <blockquote>
+      <p>An “idiosyncratic, un-vibe-coded website is perhaps more meaningfully analogue than a typeface designed to simulate handwriting.”</p>
+      <footer>Elizabeth Goodspeed, in <a href="https://www.itsnicethat.com/articles/elizabeth-goodspeed-on-analogue-creative-industry-290126">It’s Nice That</a></footer>
+    </blockquote>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Seven directions that hold up</h2>
+  <ul class="index">
+    <li><a href="#constraint"><i style="background:#fff5d1"></i><strong>Let a real constraint show</strong><span>Low-tech Magazine</span></a></li>
+    <li><a href="#interface"><i style="background:#f7d5d4"></i><strong>Borrow a familiar interface</strong><span>PostHog, Poolsuite</span></a></li>
+    <li><a href="#drawn"><i style="background:#8ed462"></i><strong>Have someone draw it</strong><span>MindMarket, The Pudding, Kinopio</span></a></li>
+    <li><a href="#type"><i style="background:#fff"></i><strong>Give the type the whole job</strong><span>MSCHF, Practical Typography</span></a></li>
+    <li><a href="#object"><i style="background:#000"></i><strong>Put the object first</strong><span>Teenage Engineering, Stripe Press</span></a></li>
+    <li><a href="#colour"><i style="background:#d33c03"></i><strong>Commit to one colour</strong><span>Klim, Pentagram</span></a></li>
+    <li><a href="#process"><i style="background:#d3dbc6"></i><strong>Publish how you made it</strong><span>Gwern.net, Low-tech, PostHog</span></a></li>
+  </ul>
+  <p class="note">The grouping and the choice of sites are mine. Each swatch, and each slide’s background, is sampled from a site on it.</p>
+</section>
+
+<section class="slide right" id="constraint" style="--bg:#fff5d1">
+  <div class="text">
+    <h2>Let a real constraint show</h2>
+    <p>Low-tech Magazine runs on a solar panel on a balcony and goes offline in long cloudy spells. The look follows from that: dithered images, the browser’s default typeface in one weight, and a background that marks the battery level.</p>
+    <p class="kit">In a kit: pick a limit you’d defend, such as no web fonts or a page-weight budget, then print it on the page.</p>
+  </div>
+  <figure>
+    <img src="images/low-tech.jpg" alt="Low-tech Magazine: blue dithered photographs on a pale blue page with default serif type">
+    <figcaption><a href="https://solar.lowtechmagazine.com/">solar.lowtechmagazine.com</a>. The line where blue meets yellow is the battery’s charge, 6% when I took this.</figcaption>
+  </figure>
+</section>
+
+<section class="slide over" id="interface" style="--bg:#f7d5d4">
+  <div class="text">
+    <h2>Borrow a familiar interface</h2>
+    <p>PostHog’s site is a desktop with windows you can move, snap and stack. Poolsuite is a radio dressed as old Mac software. People already know how windows and players work, which buys room to be strange.</p>
+    <p class="kit">In a kit: borrow behaviour as well as looks. Title bars should drag and docks should launch things.</p>
+  </div>
+  <figure><img src="images/posthog.jpg" alt="PostHog home page as a desktop with icons and an open window over a grassy background"><figcaption><a href="https://posthog.com/">posthog.com</a>, which calls its own interface “initially a jarring experience” in <a href="https://posthog.com/blog/why-os" style="white-space:nowrap">its write-up</a>.</figcaption></figure>
+  <figure><img src="images/poolsuite.jpg" alt="Poolsuite home page: a retro media player window on a pink desktop with a dock"><figcaption><a href="https://poolsuite.net/">poolsuite.net</a></figcaption></figure>
+</section>
+
+<section class="slide left" id="drawn" style="--bg:#8ed462">
+  <div class="text">
+    <h2>Have someone draw it</h2>
+    <p>MindMarket sells human research, so its people are drawn, odd and oversized. The Pudding has a lettered logo and navigation. Kinopio’s canvas has a doodled creature and a promise of no “AI bloat”.</p>
+    <p class="kit">In a kit: commission one small set, such as empty states or ten icons. A few real drawings beat a stock library.</p>
+  </div>
+  <div class="stack">
+    <figure><img src="images/mindmarket.jpg" alt="MindMarket home page: bright green with cartoon people tumbling under the headline Real human insights" style="object-fit:cover;object-position:bottom"><figcaption><a href="https://mindmarket.com/">mindmarket.com</a>, Awwwards Site of the Month, December 2025</figcaption></figure>
+    <div class="stack" style="grid-template-columns:1fr 1fr">
+      <figure><img src="images/pudding.jpg" alt="The Pudding home page with a hand-lettered logo and brightly coloured story tiles"><figcaption><a href="https://pudding.cool/">pudding.cool</a></figcaption></figure>
+      <figure><img src="images/kinopio.jpg" alt="Kinopio home page with a canvas of connected notes and a doodled creature"><figcaption><a href="https://kinopio.club/">kinopio.club</a></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="slide over" id="type" style="--bg:#fff">
+  <div class="text">
+    <h2>Give the type the whole job</h2>
+    <p>MSCHF’s home page is a numbered list of its releases, set huge, with rows of question marks where the next ones would go. Butterick’s Practical Typography is a book with no hero, no cards and very good margins.</p>
+    <p class="kit">In a kit: choose the typeface first and remove boxes until something breaks. Size and space can carry the hierarchy.</p>
+  </div>
+  <figure><img src="images/mschf.jpg" alt="MSCHF home page: a numbered list in large capitals on black, ending in rows of question marks"><figcaption><a href="https://mschf.com/">mschf.com</a></figcaption></figure>
+  <figure><img src="images/practical-typography.jpg" alt="Practical Typography: a single column of serif text with wide margins"><figcaption><a href="https://practicaltypography.com/typography-in-ten-minutes.html">practicaltypography.com</a></figcaption></figure>
+</section>
+
+<section class="slide over" id="object" style="--bg:#000;--fg:#fff">
+  <div class="text">
+    <h2>Put the object first</h2>
+    <p>Teenage Engineering lights one machine and adds a row of line-drawn icons. Stripe Press floats a marbled book over landscape paintings. Neither opens with a slogan.</p>
+    <p class="kit">In a kit: let the hero hold one real thing at full size, and give it more room than the headline.</p>
+  </div>
+  <figure><img src="images/teenage-engineering.jpg" alt="Teenage Engineering home page: a disc player lit against black under a row of line icons"><figcaption><a href="https://teenage.engineering/">teenage.engineering</a></figcaption></figure>
+  <figure><img src="images/stripe-press.jpg" alt="Stripe Press home page: a marbled green and copper book floating over landscape paintings"><figcaption><a href="https://press.stripe.com/">press.stripe.com</a></figcaption></figure>
+</section>
+
+<section class="slide over" id="colour" style="--bg:#d33c03">
+  <div class="text">
+    <h2>Commit to one colour</h2>
+    <p>Klim fills the window with orange-red and one black shape. Pentagram opened on its bilingual identity for the Design Doha Biennial, all coral and maroon.</p>
+    <p class="kit">In a kit: use the brand colour as a surface. A colour that only appears on buttons is an accent, and accents are easy to swap.</p>
+  </div>
+  <figure><img src="images/klim.jpg" alt="Klim Type Foundry home page: a glossy black chair-like form on a solid orange-red background"><figcaption><a href="https://klim.co.nz/">klim.co.nz</a></figcaption></figure>
+  <figure><img src="images/pentagram.jpg" alt="Pentagram home page: dark maroon geometric Arabic and Latin lettering on coral"><figcaption><a href="https://www.pentagram.com/">pentagram.com</a></figcaption></figure>
+</section>
+
+<section class="slide three" id="process" style="--bg:#d3dbc6">
+  <div class="text">
+    <h2>Publish how you made it</h2>
+    <p>“I predict the process will become the product,” says Justin Wong of AIGA NY in <a href="https://creativebloq.com/features/wonky-warm-and-borrowed-the-big-graphic-design-trends-for-2027">Creative Bloq’s 2027 forecast</a>. These three sites already explain their own design, trade-offs included.</p>
+    <p class="kit">In a kit: ship a page that names each decision and the alternative you turned down.</p>
+  </div>
+  <figure><img src="images/gwern.jpg" alt="Gwern.net page titled Design Of This Website, in black and white with a table of contents"><figcaption><a href="https://gwern.net/design">gwern.net/design</a>: greyscale as an experiment, with drop caps and sidenotes</figcaption></figure>
+  <figure><img src="images/low-tech-about.jpg" alt="Low-tech Magazine page titled About the Solar Powered Website"><figcaption><a href="https://solar.lowtechmagazine.com/about/the-solar-website/">Low-tech Magazine</a>: why the images are dithered</figcaption></figure>
+  <figure><img src="images/posthog-why-os.jpg" alt="PostHog article about why its website works like an operating system, shown in a window"><figcaption><a href="https://posthog.com/blog/why-os">PostHog</a>: why the site became a desktop</figcaption></figure>
+</section>
+
+<section class="slide pair">
+  <div class="text">
+    <h2>What won awards this year</h2>
+    <div class="stack" style="grid-template-columns:1fr 1fr">
+      <figure><img src="images/renaissance.jpg" alt="Shopify's Renaissance Edition: painted figures reaching for each other with shopping bags and a pink skateboard"><figcaption><a href="https://www.shopify.com/editions/winter2026">The Renaissance Edition</a>, Shopify, February</figcaption></figure>
+      <figure><img src="images/oryzo.jpg" alt="Oryzo AI: a cork coaster on a green cutting mat with a pencil and craft knife"><figcaption><a href="https://oryzo.ai/">Oryzo AI</a>, Lusion, April. It’s a cork coaster.</figcaption></figure>
+    </div>
+    <p>They win on wit and spectacle. Copy the commitment and leave the weight: usability was the lowest jury score for every winner DappaSol measured.</p>
+  </div>
+  <table>
+    <caption>Awwwards Sites of the Month, and data loaded in the first eight seconds on desktop</caption>
+    <thead><tr><th scope="col">Site</th><th scope="col">Month</th><th scope="col">Loaded</th></tr></thead>
+    <tbody>
+      <tr><td>Santioni Spirits, Active Theory</td><td>Oct 2026</td><td>9.8 MB</td></tr>
+      <tr><td>Why Zero, Sindhur Dutta</td><td>Sep 2026</td><td>6.5 MB</td></tr>
+      <tr><td>ERA Residence, The First The Last</td><td>Aug 2026</td><td>17.5 MB</td></tr>
+      <tr><td>Lama Lama, in-house</td><td>Jul 2026</td><td>20.9 MB</td></tr>
+      <tr><td>Floema, Bürocratik</td><td>May 2026</td><td>18.2 MB</td></tr>
+      <tr><td>MindMarket, Louis Paquet</td><td>Dec 2025</td><td>1.4 MB</td></tr>
+    </tbody>
+    <tfoot><tr><td colspan="3" style="text-align:left">Winners from <a href="https://www.awwwards.com/websites/sites_of_the_month/">Awwwards</a>. Weights measured by <a href="https://dappasol.com/guides/award-winning-websites/">DappaSol</a>, 12 November 2026. Santioni was measured at its age gate.</td></tr></tfoot>
+  </table>
+</section>
+
+<section class="slide">
+  <h2>Six questions before a kit ships</h2>
+  <ul class="questions">
+    <li><strong>Can you tell whose it is with the logo covered?</strong>If not, the kit is a palette.</li>
+    <li><strong>Where did each colour come from?</strong>“It looked modern” means nobody chose it.</li>
+    <li><strong>Which component works differently because of the subject?</strong>Baseline has 39. New colours and corners on all of them still leave you with Baseline.</li>
+    <li><strong>Which defaults did you keep, and why?</strong>Keeping one is fine if you can give the reason.</li>
+    <li><strong>Does it survive the dull screens?</strong>Try the Storybook demos: projects, settings and checkout.</li>
+    <li><strong>Could you write its “how we made this” page?</strong>If there’s nothing to say, there’s nothing to see.</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <h2>Three kits worth trying first</h2>
+  <ul class="questions" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))">
+    <li><strong>Budget</strong>No web fonts, no shadows, dithered images, and a footer that prints the page weight. It tests whether a constraint can be the whole identity.</li>
+    <li><strong>Desktop</strong>Menubar, Toolbar, Dialog and Context menu are already in Baseline. Add window dragging and a dock, and the behaviour becomes the style.</li>
+    <li><strong>Catalogue</strong>One typeface, no boxes, and hierarchy from size and space alone. It’s the hardest of the three on forms and tables, so it will teach you the most.</li>
+  </ul>
+  <p>I’d start with Budget. It needs no new components and no illustrator, and you’ll know quickly whether it has a character of its own.</p>
+</section>
+
+<section class="slide">
+  <h2>Sources, and how far to trust them</h2>
+  <p class="note">Trend articles are informed opinion; I found no study measuring whether people prefer these styles. Creative Bloq’s pieces cover graphic design in general, and applying them to interfaces is my reading. Claude researched, wrote and laid out this deck, so put it through the six questions too.</p>
+  <ul class="refs">
+    <li>Tom May, <a href="https://www.creativebloq.com/design/graphic-design/texture-warmth-and-tactile-rebellion-the-big-graphic-design-trends-for-2026">Texture, warmth and tactile rebellion: graphic design trends for 2026</a>, Creative Bloq</li>
+    <li>Tom May, <a href="https://creativebloq.com/features/wonky-warm-and-borrowed-the-big-graphic-design-trends-for-2027">Wonky, warm and borrowed: graphic design trends for 2027</a>, Creative Bloq</li>
+    <li>Elizabeth Goodspeed, <a href="https://www.itsnicethat.com/articles/elizabeth-goodspeed-on-analogue-creative-industry-290126">On imperfection as design strategy</a>, It’s Nice That, January 2026</li>
+    <li><a href="https://capitalandcompute.net/blog/fix-ai-slop-design/">How to fix AI slop in web design, tell by tell</a>, Capital &amp; Compute</li>
+    <li><a href="https://superdesign.dev/blog/why-ai-design-looks-generic">Why AI design looks generic</a>, Superdesign, which sells a design tool</li>
+    <li><a href="https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md">frontend-design skill</a>, Anthropic</li>
+    <li>Alan West, <a href="https://dev.to/alanwest/why-every-ai-built-website-looks-the-same-blame-tailwinds-indigo-500-3h2p">Why every AI-built website looks the same</a>, DEV</li>
+    <li><a href="https://www.awwwards.com/websites/sites_of_the_month/">Sites of the Month</a>, Awwwards</li>
+    <li><a href="https://dappasol.com/guides/award-winning-websites/">Award winning websites, measured</a>, DappaSol, which sells websites</li>
+    <li><a href="https://solar.lowtechmagazine.com/about/the-solar-website/">About the solar powered website</a>, Low-tech Magazine</li>
+    <li><a href="https://gwern.net/design">Design of this website</a>, Gwern.net</li>
+    <li><a href="https://posthog.com/blog/why-os">Why our website looks like an operating system</a>, PostHog</li>
+    <li>Website screenshots were taken on 27 December 2026 and belong to their owners. They’re here for commentary, so ask before publishing this deck.</li>
+    <li>Typefaces: <a href="https://fontsource.org/fonts/besley">Besley</a> and <a href="https://fontsource.org/fonts/libre-franklin">Libre Franklin</a>, both under the SIL Open Font License.</li>
+  </ul>
+</section>
+
+</main>
+<div class="count" aria-hidden="true"></div>
+<script>
+const slides = [...document.querySelectorAll('.slide')], count = document.querySelector('.count');
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+let now = 0;
+const show = () => { count.textContent = `${now + 1} of ${slides.length}`; };
+const track = () => {
+  const mid = innerHeight / 2;
+  const i = slides.findIndex(s => { const r = s.getBoundingClientRect(); return r.top <= mid && r.bottom > mid; });
+  if (i >= 0) { now = i; show(); }
+};
+const go = i => {
+  now = Math.max(0, Math.min(slides.length - 1, i));
+  slides[now].scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' });
+  show();
+};
+let settle;
+addEventListener('scroll', () => { clearTimeout(settle); settle = setTimeout(track, 90); }, { passive: true });
+addEventListener('keydown', e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const onControl = e.target.closest?.('button, a');
+  const step = { ArrowRight: 1, ArrowDown: 1, PageDown: 1, ArrowLeft: -1, ArrowUp: -1, PageUp: -1 }[e.key]
+    ?? (e.key === ' ' && !onControl ? (e.shiftKey ? -1 : 1) : 0);
+  if (step) { e.preventDefault(); go(now + step); }
+  else if (e.key === 'Home') { e.preventDefault(); go(0); }
+  else if (e.key === 'End') { e.preventDefault(); go(slides.length - 1); }
+});
+document.querySelectorAll('[data-wave]').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('[data-wave]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('[data-for]').forEach(x => { x.hidden = x.dataset.for !== b.dataset.wave; });
+}));
+track();
+</script>
+</body>
+</html>

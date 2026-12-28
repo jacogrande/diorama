@@ -1,0 +1,15 @@
+{
+  "name": "diorama",
+  "private": true,
+  "packageManager": "pnpm@10.12.2",
+  "scripts": {
+    "storybook": "pnpm --filter @diorama/storybook dev",
+    "build-storybook": "pnpm --filter @diorama/storybook build",
+    "typecheck": "pnpm -r typecheck",
+    "format": "prettier --write .",
+    "registry": "node scripts/registry.mjs && prettier --write kits/*/registry.json"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

@@ -1,0 +1,1541 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "items": [
+    {
+      "name": "baseline",
+      "type": "registry:item",
+      "title": "baseline kit",
+      "description": "Every component in the baseline kit.",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/accordion.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/accordion.module.css"
+        },
+        {
+          "path": "src/components/accordion.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/accordion.tsx"
+        },
+        {
+          "path": "src/components/alert-dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/alert-dialog.module.css"
+        },
+        {
+          "path": "src/components/alert-dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/alert-dialog.tsx"
+        },
+        {
+          "path": "src/components/autocomplete.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/autocomplete.module.css"
+        },
+        {
+          "path": "src/components/autocomplete.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/autocomplete.tsx"
+        },
+        {
+          "path": "src/components/avatar.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/avatar.module.css"
+        },
+        {
+          "path": "src/components/avatar.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/avatar.tsx"
+        },
+        {
+          "path": "src/components/button.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/button.module.css"
+        },
+        {
+          "path": "src/components/button.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/button.tsx"
+        },
+        {
+          "path": "src/components/checkbox-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/checkbox-group.module.css"
+        },
+        {
+          "path": "src/components/checkbox-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/checkbox-group.tsx"
+        },
+        {
+          "path": "src/components/checkbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/checkbox.module.css"
+        },
+        {
+          "path": "src/components/checkbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/checkbox.tsx"
+        },
+        {
+          "path": "src/components/collapsible.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/collapsible.module.css"
+        },
+        {
+          "path": "src/components/collapsible.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/collapsible.tsx"
+        },
+        {
+          "path": "src/components/combobox-chips.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/combobox-chips.module.css"
+        },
+        {
+          "path": "src/components/combobox.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/combobox.module.css"
+        },
+        {
+          "path": "src/components/combobox.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/combobox.tsx"
+        },
+        {
+          "path": "src/components/context-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/context-menu.module.css"
+        },
+        {
+          "path": "src/components/context-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/context-menu.tsx"
+        },
+        {
+          "path": "src/components/dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/dialog.module.css"
+        },
+        {
+          "path": "src/components/dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/dialog.tsx"
+        },
+        {
+          "path": "src/components/drawer.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/drawer.module.css"
+        },
+        {
+          "path": "src/components/drawer.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/drawer.tsx"
+        },
+        {
+          "path": "src/components/field.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/field.module.css"
+        },
+        {
+          "path": "src/components/field.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/field.tsx"
+        },
+        {
+          "path": "src/components/fieldset.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/fieldset.module.css"
+        },
+        {
+          "path": "src/components/fieldset.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/fieldset.tsx"
+        },
+        {
+          "path": "src/components/form.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/form.module.css"
+        },
+        {
+          "path": "src/components/form.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/form.tsx"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/icons.tsx"
+        },
+        {
+          "path": "src/components/input.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/input.module.css"
+        },
+        {
+          "path": "src/components/input.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/input.tsx"
+        },
+        {
+          "path": "src/components/listbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/listbox.module.css"
+        },
+        {
+          "path": "src/components/listbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/listbox.tsx"
+        },
+        {
+          "path": "src/components/menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/menu.module.css"
+        },
+        {
+          "path": "src/components/menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/menu.tsx"
+        },
+        {
+          "path": "src/components/menubar.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/menubar.module.css"
+        },
+        {
+          "path": "src/components/menubar.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/menubar.tsx"
+        },
+        {
+          "path": "src/components/meter.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/meter.module.css"
+        },
+        {
+          "path": "src/components/meter.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/meter.tsx"
+        },
+        {
+          "path": "src/components/navigation-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/navigation-menu.module.css"
+        },
+        {
+          "path": "src/components/navigation-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/navigation-menu.tsx"
+        },
+        {
+          "path": "src/components/number-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/number-field.module.css"
+        },
+        {
+          "path": "src/components/number-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/number-field.tsx"
+        },
+        {
+          "path": "src/components/otp-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/otp-field.module.css"
+        },
+        {
+          "path": "src/components/otp-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/otp-field.tsx"
+        },
+        {
+          "path": "src/components/password-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/password-field.module.css"
+        },
+        {
+          "path": "src/components/password-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/password-field.tsx"
+        },
+        {
+          "path": "src/components/popover.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/popover.module.css"
+        },
+        {
+          "path": "src/components/popover.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/popover.tsx"
+        },
+        {
+          "path": "src/components/preview-card.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/preview-card.module.css"
+        },
+        {
+          "path": "src/components/preview-card.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/preview-card.tsx"
+        },
+        {
+          "path": "src/components/progress.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/progress.module.css"
+        },
+        {
+          "path": "src/components/progress.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/progress.tsx"
+        },
+        {
+          "path": "src/components/radio-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/radio-group.module.css"
+        },
+        {
+          "path": "src/components/radio-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/radio-group.tsx"
+        },
+        {
+          "path": "src/components/scroll-area.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/scroll-area.module.css"
+        },
+        {
+          "path": "src/components/scroll-area.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/scroll-area.tsx"
+        },
+        {
+          "path": "src/components/select.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/select.module.css"
+        },
+        {
+          "path": "src/components/select.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/select.tsx"
+        },
+        {
+          "path": "src/components/separator.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/separator.module.css"
+        },
+        {
+          "path": "src/components/separator.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/separator.tsx"
+        },
+        {
+          "path": "src/components/slider-labeled.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/slider-labeled.module.css"
+        },
+        {
+          "path": "src/components/slider.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/slider.module.css"
+        },
+        {
+          "path": "src/components/slider.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/slider.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "src/components/switch.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/switch.module.css"
+        },
+        {
+          "path": "src/components/switch.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/switch.tsx"
+        },
+        {
+          "path": "src/components/tabs.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/tabs.module.css"
+        },
+        {
+          "path": "src/components/tabs.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/tabs.tsx"
+        },
+        {
+          "path": "src/components/toast.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/toast.module.css"
+        },
+        {
+          "path": "src/components/toast.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/toast.tsx"
+        },
+        {
+          "path": "src/components/toggle-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/toggle-group.module.css"
+        },
+        {
+          "path": "src/components/toggle-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/toggle-group.tsx"
+        },
+        {
+          "path": "src/components/toggle.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/toggle.module.css"
+        },
+        {
+          "path": "src/components/toggle.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/toggle.tsx"
+        },
+        {
+          "path": "src/components/toolbar.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/toolbar.module.css"
+        },
+        {
+          "path": "src/components/toolbar.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/toolbar.tsx"
+        },
+        {
+          "path": "src/components/tooltip.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/tooltip.module.css"
+        },
+        {
+          "path": "src/components/tooltip.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/tooltip.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-accordion",
+      "type": "registry:item",
+      "title": "baseline accordion",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/accordion.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/accordion.module.css"
+        },
+        {
+          "path": "src/components/accordion.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/accordion.tsx"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/icons.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-alert-dialog",
+      "type": "registry:item",
+      "title": "baseline alert-dialog",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/alert-dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/alert-dialog.module.css"
+        },
+        {
+          "path": "src/components/alert-dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/alert-dialog.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-autocomplete",
+      "type": "registry:item",
+      "title": "baseline autocomplete",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/autocomplete.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/autocomplete.module.css"
+        },
+        {
+          "path": "src/components/autocomplete.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/autocomplete.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-avatar",
+      "type": "registry:item",
+      "title": "baseline avatar",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/avatar.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/avatar.module.css"
+        },
+        {
+          "path": "src/components/avatar.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/avatar.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-button",
+      "type": "registry:item",
+      "title": "baseline button",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/button.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/button.module.css"
+        },
+        {
+          "path": "src/components/button.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/button.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-checkbox-group",
+      "type": "registry:item",
+      "title": "baseline checkbox-group",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/checkbox-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/checkbox-group.module.css"
+        },
+        {
+          "path": "src/components/checkbox-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/checkbox-group.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-checkbox",
+      "type": "registry:item",
+      "title": "baseline checkbox",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/checkbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/checkbox.module.css"
+        },
+        {
+          "path": "src/components/checkbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/checkbox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-collapsible",
+      "type": "registry:item",
+      "title": "baseline collapsible",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/collapsible.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/collapsible.module.css"
+        },
+        {
+          "path": "src/components/collapsible.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/collapsible.tsx"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/icons.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-combobox",
+      "type": "registry:item",
+      "title": "baseline combobox",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/combobox-chips.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/combobox-chips.module.css"
+        },
+        {
+          "path": "src/components/combobox.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/combobox.module.css"
+        },
+        {
+          "path": "src/components/combobox.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/combobox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-context-menu",
+      "type": "registry:item",
+      "title": "baseline context-menu",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/context-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/context-menu.module.css"
+        },
+        {
+          "path": "src/components/context-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/context-menu.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-dialog",
+      "type": "registry:item",
+      "title": "baseline dialog",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/dialog.module.css"
+        },
+        {
+          "path": "src/components/dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/dialog.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-drawer",
+      "type": "registry:item",
+      "title": "baseline drawer",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/drawer.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/drawer.module.css"
+        },
+        {
+          "path": "src/components/drawer.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/drawer.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-field",
+      "type": "registry:item",
+      "title": "baseline field",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/field.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/field.module.css"
+        },
+        {
+          "path": "src/components/field.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-fieldset",
+      "type": "registry:item",
+      "title": "baseline fieldset",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/fieldset.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/fieldset.module.css"
+        },
+        {
+          "path": "src/components/fieldset.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/fieldset.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-form",
+      "type": "registry:item",
+      "title": "baseline form",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/form.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/form.module.css"
+        },
+        {
+          "path": "src/components/form.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/form.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-input",
+      "type": "registry:item",
+      "title": "baseline input",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/input.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/input.module.css"
+        },
+        {
+          "path": "src/components/input.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/input.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-listbox",
+      "type": "registry:item",
+      "title": "baseline listbox",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/listbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/listbox.module.css"
+        },
+        {
+          "path": "src/components/listbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/listbox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-menu",
+      "type": "registry:item",
+      "title": "baseline menu",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/menu.module.css"
+        },
+        {
+          "path": "src/components/menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/menu.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-menubar",
+      "type": "registry:item",
+      "title": "baseline menubar",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/menubar.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/menubar.module.css"
+        },
+        {
+          "path": "src/components/menubar.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/menubar.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-meter",
+      "type": "registry:item",
+      "title": "baseline meter",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/meter.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/meter.module.css"
+        },
+        {
+          "path": "src/components/meter.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/meter.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-navigation-menu",
+      "type": "registry:item",
+      "title": "baseline navigation-menu",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/navigation-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/navigation-menu.module.css"
+        },
+        {
+          "path": "src/components/navigation-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/navigation-menu.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-number-field",
+      "type": "registry:item",
+      "title": "baseline number-field",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/number-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/number-field.module.css"
+        },
+        {
+          "path": "src/components/number-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/number-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-otp-field",
+      "type": "registry:item",
+      "title": "baseline otp-field",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/otp-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/otp-field.module.css"
+        },
+        {
+          "path": "src/components/otp-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/otp-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-password-field",
+      "type": "registry:item",
+      "title": "baseline password-field",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/password-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/password-field.module.css"
+        },
+        {
+          "path": "src/components/password-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/password-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-popover",
+      "type": "registry:item",
+      "title": "baseline popover",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/popover.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/popover.module.css"
+        },
+        {
+          "path": "src/components/popover.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/popover.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-preview-card",
+      "type": "registry:item",
+      "title": "baseline preview-card",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/preview-card.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/preview-card.module.css"
+        },
+        {
+          "path": "src/components/preview-card.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/preview-card.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-progress",
+      "type": "registry:item",
+      "title": "baseline progress",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/progress.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/progress.module.css"
+        },
+        {
+          "path": "src/components/progress.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/progress.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-radio-group",
+      "type": "registry:item",
+      "title": "baseline radio-group",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/radio-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/radio-group.module.css"
+        },
+        {
+          "path": "src/components/radio-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/radio-group.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-scroll-area",
+      "type": "registry:item",
+      "title": "baseline scroll-area",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/scroll-area.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/scroll-area.module.css"
+        },
+        {
+          "path": "src/components/scroll-area.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/scroll-area.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-select",
+      "type": "registry:item",
+      "title": "baseline select",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/select.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/select.module.css"
+        },
+        {
+          "path": "src/components/select.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/select.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-separator",
+      "type": "registry:item",
+      "title": "baseline separator",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/separator.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/separator.module.css"
+        },
+        {
+          "path": "src/components/separator.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/separator.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-slider",
+      "type": "registry:item",
+      "title": "baseline slider",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/slider-labeled.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/slider-labeled.module.css"
+        },
+        {
+          "path": "src/components/slider.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/slider.module.css"
+        },
+        {
+          "path": "src/components/slider.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/slider.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-switch",
+      "type": "registry:item",
+      "title": "baseline switch",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "src/components/switch.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/switch.module.css"
+        },
+        {
+          "path": "src/components/switch.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/switch.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-tabs",
+      "type": "registry:item",
+      "title": "baseline tabs",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "src/components/tabs.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/tabs.module.css"
+        },
+        {
+          "path": "src/components/tabs.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/tabs.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-toast",
+      "type": "registry:item",
+      "title": "baseline toast",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "src/components/toast.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/toast.module.css"
+        },
+        {
+          "path": "src/components/toast.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/toast.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-toggle-group",
+      "type": "registry:item",
+      "title": "baseline toggle-group",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "src/components/toggle-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/toggle-group.module.css"
+        },
+        {
+          "path": "src/components/toggle-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/toggle-group.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-toggle",
+      "type": "registry:item",
+      "title": "baseline toggle",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "src/components/toggle.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/toggle.module.css"
+        },
+        {
+          "path": "src/components/toggle.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/toggle.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-toolbar",
+      "type": "registry:item",
+      "title": "baseline toolbar",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "src/components/toolbar.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/toolbar.module.css"
+        },
+        {
+          "path": "src/components/toolbar.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/toolbar.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    },
+    {
+      "name": "baseline-tooltip",
+      "type": "registry:item",
+      "title": "baseline tooltip",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "src/components/tooltip.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/tooltip.module.css"
+        },
+        {
+          "path": "src/components/tooltip.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/tooltip.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        }
+      ]
+    }
+  ]
+}

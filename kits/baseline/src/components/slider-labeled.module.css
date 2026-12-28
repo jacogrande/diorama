@@ -1,0 +1,39 @@
+/* Unmodified styles from the Base UI v1.10.0 docs example "slider/steps" (MIT, see LICENSE-base-ui). */
+.Root {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 14rem;
+}
+
+.Label {
+  cursor: default;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: oklch(14.5% 0 0deg);
+
+  @media (prefers-color-scheme: dark) {
+    color: white;
+  }
+}
+
+.Value {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  text-align: end;
+  color: oklch(14.5% 0 0deg);
+
+  @media (prefers-color-scheme: dark) {
+    color: white;
+  }
+}
+
+.Control {
+  box-sizing: border-box;
+  display: flex;
+  grid-column: span 2;
+  align-items: center;
+  padding-block: 0.75rem;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}

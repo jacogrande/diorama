@@ -1,0 +1,5 @@
+packages:
+  - kits/*
+  - storybook
+onlyBuiltDependencies:
+  - esbuild
