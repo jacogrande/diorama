@@ -74,6 +74,23 @@ shadcn CLI can't edit an existing config, so it prints the lines to add to `.oxl
 `primitives` is the folder the kit is in. If `@/` isn't `src/` in the project, add
 `"alias": { "@/": "" }` beside it, with the right folder.
 
+## Checks
+
+GitHub runs these on every pull request and on `main`. To run them yourself:
+
+| Check                  | Command                                          |
+| ---------------------- | ------------------------------------------------ |
+| Registry is up to date | `pnpm registry`, then commit any file it changes |
+| Typecheck              | `pnpm typecheck`                                 |
+| Lint                   | `pnpm lint`                                      |
+| Storybook build        | `pnpm build-storybook`                           |
+| Test install           | `pnpm test:install`                              |
+| Formatting             | `pnpm format:check`, or `pnpm format` to fix it  |
+
+The test install puts a component from each kit into an empty app and checks that the kit's linter
+rules work there. If a kit has none of the rules it tests, add a mistake that breaks one of them to
+`scripts/test-install.mjs`.
+
 ## Design a kit
 
 The `unslop-kit` skill holds the rules that keep a kit from looking generated. Name it when you ask

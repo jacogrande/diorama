@@ -1,3 +1,5 @@
 pnpm-lock.yaml
 storybook-static
 *.module.css
+docs/unslop-review.html
+presentations

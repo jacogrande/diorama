@@ -8,11 +8,14 @@
     "lint": "pnpm -r lint",
     "typecheck": "pnpm -r typecheck",
     "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test:install": "node scripts/test-install.mjs",
     "registry": "node scripts/registry.mjs && prettier --write kits/*/registry.json"
   },
   "devDependencies": {
     "outtrue": "^1.1.1",
     "oxlint": "^1.100.0",
-    "prettier": "^3.10.3"
+    "prettier": "^3.10.3",
+    "shadcn": "4.24.1"
   }
 }
