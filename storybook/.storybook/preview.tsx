@@ -50,7 +50,7 @@ const preview: Preview = {
     layout: 'centered',
     backgrounds: { disable: true },
     docs: { container: ThemedDocsContainer },
-    options: { storySort: { order: ['Overview', 'Demos', 'Components'] } },
+    options: { storySort: { order: ['Overview', 'Demos', 'Linter rules', 'Components'] } },
   },
 };
 

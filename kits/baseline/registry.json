@@ -7,6 +7,7 @@
       "title": "baseline kit",
       "description": "Every component in the baseline kit.",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/accordion.module.css",
@@ -422,14 +423,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-accordion",
       "type": "registry:item",
       "title": "baseline accordion",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/accordion.module.css",
@@ -455,14 +468,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-alert-dialog",
       "type": "registry:item",
       "title": "baseline alert-dialog",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/alert-dialog.module.css",
@@ -483,14 +508,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-autocomplete",
       "type": "registry:item",
       "title": "baseline autocomplete",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/autocomplete.module.css",
@@ -511,14 +548,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-avatar",
       "type": "registry:item",
       "title": "baseline avatar",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/avatar.module.css",
@@ -539,14 +588,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-button",
       "type": "registry:item",
       "title": "baseline button",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/button.module.css",
@@ -567,14 +628,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-checkbox-group",
       "type": "registry:item",
       "title": "baseline checkbox-group",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/checkbox-group.module.css",
@@ -595,14 +668,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-checkbox",
       "type": "registry:item",
       "title": "baseline checkbox",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/checkbox.module.css",
@@ -623,14 +708,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-collapsible",
       "type": "registry:item",
       "title": "baseline collapsible",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/collapsible.module.css",
@@ -656,14 +753,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-combobox",
       "type": "registry:item",
       "title": "baseline combobox",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/combobox-chips.module.css",
@@ -689,14 +798,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-context-menu",
       "type": "registry:item",
       "title": "baseline context-menu",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/context-menu.module.css",
@@ -717,14 +838,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-dialog",
       "type": "registry:item",
       "title": "baseline dialog",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/dialog.module.css",
@@ -745,14 +878,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-drawer",
       "type": "registry:item",
       "title": "baseline drawer",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/drawer.module.css",
@@ -773,14 +918,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-field",
       "type": "registry:item",
       "title": "baseline field",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/field.module.css",
@@ -801,14 +958,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-fieldset",
       "type": "registry:item",
       "title": "baseline fieldset",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/fieldset.module.css",
@@ -829,14 +998,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-form",
       "type": "registry:item",
       "title": "baseline form",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/form.module.css",
@@ -857,14 +1038,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-input",
       "type": "registry:item",
       "title": "baseline input",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/input.module.css",
@@ -885,14 +1078,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-listbox",
       "type": "registry:item",
       "title": "baseline listbox",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/listbox.module.css",
@@ -913,14 +1118,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-menu",
       "type": "registry:item",
       "title": "baseline menu",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/menu.module.css",
@@ -941,14 +1158,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-menubar",
       "type": "registry:item",
       "title": "baseline menubar",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/menubar.module.css",
@@ -969,14 +1198,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-meter",
       "type": "registry:item",
       "title": "baseline meter",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/meter.module.css",
@@ -997,14 +1238,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-navigation-menu",
       "type": "registry:item",
       "title": "baseline navigation-menu",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/navigation-menu.module.css",
@@ -1025,14 +1278,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-number-field",
       "type": "registry:item",
       "title": "baseline number-field",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/number-field.module.css",
@@ -1053,14 +1318,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-otp-field",
       "type": "registry:item",
       "title": "baseline otp-field",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/otp-field.module.css",
@@ -1081,14 +1358,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-password-field",
       "type": "registry:item",
       "title": "baseline password-field",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/password-field.module.css",
@@ -1109,14 +1398,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-popover",
       "type": "registry:item",
       "title": "baseline popover",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/popover.module.css",
@@ -1137,14 +1438,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-preview-card",
       "type": "registry:item",
       "title": "baseline preview-card",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/preview-card.module.css",
@@ -1165,14 +1478,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-progress",
       "type": "registry:item",
       "title": "baseline progress",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/progress.module.css",
@@ -1193,14 +1518,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-radio-group",
       "type": "registry:item",
       "title": "baseline radio-group",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/radio-group.module.css",
@@ -1221,14 +1558,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-scroll-area",
       "type": "registry:item",
       "title": "baseline scroll-area",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/scroll-area.module.css",
@@ -1249,14 +1598,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-select",
       "type": "registry:item",
       "title": "baseline select",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/select.module.css",
@@ -1277,14 +1638,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-separator",
       "type": "registry:item",
       "title": "baseline separator",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/separator.module.css",
@@ -1305,14 +1678,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-slider",
       "type": "registry:item",
       "title": "baseline slider",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/slider-labeled.module.css",
@@ -1338,14 +1723,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-switch",
       "type": "registry:item",
       "title": "baseline switch",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/styled.tsx",
@@ -1366,14 +1763,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-tabs",
       "type": "registry:item",
       "title": "baseline tabs",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/styled.tsx",
@@ -1394,14 +1803,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-toast",
       "type": "registry:item",
       "title": "baseline toast",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/styled.tsx",
@@ -1422,14 +1843,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-toggle-group",
       "type": "registry:item",
       "title": "baseline toggle-group",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/styled.tsx",
@@ -1450,14 +1883,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-toggle",
       "type": "registry:item",
       "title": "baseline toggle",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/styled.tsx",
@@ -1478,14 +1923,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-toolbar",
       "type": "registry:item",
       "title": "baseline toolbar",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/styled.tsx",
@@ -1506,14 +1963,26 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     },
     {
       "name": "baseline-tooltip",
       "type": "registry:item",
       "title": "baseline tooltip",
       "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
           "path": "src/components/styled.tsx",
@@ -1534,8 +2003,19 @@
           "path": "LICENSE-base-ui",
           "type": "registry:file",
           "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
         }
-      ]
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
     }
   ]
 }

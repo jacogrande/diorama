@@ -24,6 +24,8 @@ import { Dialog } from '@diorama/baseline';
   the toolbar button.
 - **Preview components.** Base UI ships Listbox and Password Field as previews, so their APIs may
   change.
+- **Linter rules.** `oxlint.json` installs with the kit, and other kits can build on it. See
+  [Linter rules](../../README.md#linter-rules).
 
 The components are in `src/components`, with one `.tsx` and one `.module.css` each. The examples and
 demo pages are in the shared [`storybook`](../../storybook) folder.

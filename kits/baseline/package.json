@@ -11,6 +11,7 @@
     "**/*.css"
   ],
   "scripts": {
+    "lint": "oxlint src",
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {

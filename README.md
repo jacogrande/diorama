@@ -12,11 +12,12 @@ pnpm storybook   # http://localhost:6006
 ```
 
 One Storybook shows every kit. In its toolbar, pick a **kit** from the menu and switch between light
-and dark with the **sun/moon** button.
+and dark with the **sun/moon** button. The **Linter rules** page edits the chosen kit's rules.
 
 ## Layout
 
 - `kits/<name>/src/components`: a kit's components and styles.
+- `kits/<name>/oxlint.json`: the linter rules that install with the kit.
 - `storybook`: the viewer, with the component examples and demo pages that all kits share.
 - `.agents/skills/unslop-kit`: our design rules, as a skill for Codex and Claude. Claude reads it
   through a link in `.claude/skills`.
@@ -25,12 +26,53 @@ and dark with the **sun/moon** button.
 
 1. Copy `kits/baseline` to `kits/<name>` and change `name` in its `package.json` to
    `@diorama/<name>`.
-2. Run `pnpm install` and restart Storybook. The kit appears in the toolbar menu.
-3. Restyle the CSS, following the `unslop-kit` skill. For dark mode, use
+2. Replace its `oxlint.json` with `{ "extends": ["../baseline/oxlint.json"] }`, so it starts from the
+   baseline rules, and delete its `oxlint-plugin-baseline.mjs`.
+3. Run `pnpm install` and restart Storybook. The kit appears in the toolbar menu.
+4. Restyle the CSS, following the `unslop-kit` skill. For dark mode, use
    `@media (prefers-color-scheme: dark)`; the viewer's mode button controls it.
-4. Run `pnpm typecheck`. It fails if the kit is missing a component that the examples use.
-5. Run `pnpm registry` to write the kit's `registry.json`, which is what the shadcn CLI installs
+5. Run `pnpm typecheck` and `pnpm lint`. The first fails if the kit is missing a component that the
+   examples use.
+6. Run `pnpm registry` to write the kit's `registry.json`, which is what the shadcn CLI installs
    from, and add that file to `include` in the root `registry.json`.
+
+## Linter rules
+
+Every kit has [Oxlint](https://oxc.rs/docs/guide/usage/linter) rules that check the projects it's
+installed in. The baseline rules come from [Outtrue](https://github.com/jakubkrehel/outtrue) and
+Oxlint's own accessibility rules, plus our own ban on em dashes. They cover JSX and Tailwind classes, but not CSS files.
+
+A kit's `oxlint.json` can do one of two things:
+
+- **Build on another kit's rules.** Extend `../<kit>/oxlint.json` and list only what differs. A rule
+  you list replaces the inherited one, options included.
+- **Have its own full set.** Leave out `extends`.
+
+To write new rules for a kit, put them in an
+[Oxlint JS plugin](https://oxc.rs/docs/guide/usage/linter/js-plugins.html) in the kit's folder,
+named `oxlint-plugin-<kit>.mjs`, and load it with a `./` path in `jsPlugins`. Keep the plugin in one file, because only that file installs.
+
+To change a kit's rules, open **Linter rules** in Storybook and pick the kit in the toolbar. Set the
+rules you want, copy the prompt and paste it into Claude Code in this repo.
+
+After any change, run `pnpm lint`, which checks each kit's components against its own rules, and
+`pnpm registry`. If a kit extends another, `pnpm registry` also copies the inherited rules to
+`kits/<name>/inherited`. Commit those copies, but don't edit them.
+
+### In a project that installs a kit
+
+Installing a kit, or any one component, also installs Oxlint and puts the rules in `lint/<kit>`. The
+shadcn CLI can't edit an existing config, so it prints the lines to add to `.oxlintrc.json`:
+
+```json
+{
+  "extends": ["./lint/baseline/oxlint.json"],
+  "settings": { "outtrue": { "primitives": "@/components/ui/baseline" } }
+}
+```
+
+`primitives` is the folder the kit is in. If `@/` isn't `src/` in the project, add
+`"alias": { "@/": "" }` beside it, with the right folder.
 
 ## Design a kit
 
