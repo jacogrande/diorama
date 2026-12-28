@@ -3,9 +3,9 @@ import path from 'node:path';
 import type { Plugin } from 'vite';
 
 const viewer = path.resolve(import.meta.dirname, '..');
-const kitsDir = path.resolve(viewer, '../kits');
+export const kitsDir = path.resolve(viewer, '../kits');
 
-function findKits() {
+export function findKits() {
   return fs
     .readdirSync(kitsDir)
     .filter((name) => fs.existsSync(path.join(kitsDir, name, 'src/components')))
