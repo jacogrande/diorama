@@ -1,0 +1,53 @@
+/* Structure from the Base UI v1.10.0 docs example "otp-field/hero" (MIT, see LICENSE-base-ui). */
+.Field {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 0.25rem;
+  width: 100%;
+  max-width: 20rem;
+}
+
+.Label {
+  composes: label from './theme.module.css';
+}
+
+/* One row of cells, each a small frame of its own. */
+.Root {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  width: 100%;
+}
+
+.Input {
+  composes: frame from './theme.module.css';
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.Root .Input {
+  width: 2.25rem;
+  height: 2.5rem;
+  padding: 0;
+  border-radius: 0.625rem;
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+}
+
+.Description {
+  composes: note from './theme.module.css';
+}
+
+/* From the "otp-field/grouped" example. */
+.Group {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.Separator {
+  width: 0.75rem;
+  height: 1px;
+  margin-inline: 0.5rem;
+  background-color: var(--sf-bound);
+}

@@ -1,0 +1,111 @@
+/* Structure from the Base UI v1.10.0 docs example "drawer/hero" (MIT, see LICENSE-base-ui). */
+.Trigger {
+  composes: quiet from './theme.module.css';
+}
+
+.Button {
+  composes: quiet from './theme.module.css';
+}
+
+.Backdrop {
+  --bleed: 3rem;
+  position: fixed;
+  inset: 0;
+  background-color: var(--sf-veil);
+  opacity: calc(1 - var(--drawer-swipe-progress));
+  transition: opacity var(--sf-lag) var(--sf-ease);
+
+  /* iOS 26+: Ensure the backdrop covers the entire visible viewport. */
+  @supports (-webkit-touch-callout: none) {
+    position: absolute;
+    min-height: 100dvh;
+  }
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    opacity: 0;
+  }
+
+  &[data-swiping] {
+    transition-duration: 0ms;
+  }
+
+  &[data-ending-style] {
+    transition-duration: calc(var(--drawer-swipe-strength) * var(--sf-flow));
+  }
+}
+
+.Viewport {
+  --viewport-padding: 0px;
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: flex-end;
+  padding: var(--viewport-padding);
+
+  @supports (-webkit-touch-callout: none) {
+    --viewport-padding: 0.625rem;
+  }
+}
+
+.Popup {
+  --bleed: 3rem;
+  box-sizing: border-box;
+  width: calc(20rem + var(--bleed));
+  max-width: calc(100% - 3rem + var(--bleed));
+  height: 100%;
+  padding: 1.25rem;
+  padding-right: calc(1.25rem + var(--bleed));
+  margin-right: calc(-1 * var(--bleed));
+  border-left: 1px solid var(--sf-frame);
+  background-color: var(--sf-sheet);
+  color: var(--sf-ink);
+  font-family: var(--sf-font);
+  outline: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: auto;
+  transition: transform var(--sf-lag) var(--sf-ease);
+  will-change: transform;
+  transform: translateX(var(--drawer-swipe-movement-x));
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    transform: translateX(calc(100% - var(--bleed) + var(--viewport-padding) + 2px));
+  }
+
+  &[data-ending-style] {
+    transition-duration: calc(var(--drawer-swipe-strength) * var(--sf-flow));
+  }
+
+  @supports (-webkit-touch-callout: none) {
+    --bleed: 0px;
+    max-width: calc(100vw - 3rem);
+    margin-right: 0;
+    border: 1px solid var(--sf-frame);
+  }
+}
+
+.Content {
+  width: 100%;
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.Title {
+  composes: title from './theme.module.css';
+}
+
+.Description {
+  composes: note from './theme.module.css';
+}
+
+.Content .Description {
+  margin: 0.375rem 0 1.5rem;
+}
+
+.Actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}

@@ -1,0 +1,87 @@
+/* Structure from the Base UI v1.10.0 docs example "menubar/hero" (MIT, see LICENSE-base-ui). */
+.Menubar {
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+}
+
+/* A drop that stays full of ink while its menu is open. */
+.MenuTrigger {
+  box-sizing: border-box;
+  height: var(--sf-control);
+  padding: 0 0.75rem;
+  margin: 0;
+  border: 0;
+  border-radius: var(--sf-round);
+  background-color: transparent;
+  color: var(--sf-ink);
+  font-family: var(--sf-font);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  -webkit-user-select: none;
+  user-select: none;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    background-color var(--sf-quick) linear,
+    color var(--sf-quick) linear,
+    scale var(--sf-flow) var(--sf-ease),
+    var(--sf-ring-move);
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled], [data-pressed]) {
+      background-color: var(--sf-wash-strong);
+    }
+  }
+
+  &[data-pressed] {
+    background-color: var(--sf-ink);
+    color: var(--sf-on-ink);
+  }
+
+  &[data-disabled] {
+    color: var(--sf-faint);
+  }
+
+  &:focus-visible {
+    position: relative;
+    outline-color: var(--sf-ink);
+    outline-offset: 3px;
+  }
+}
+
+.MenuPositioner {
+  outline: 0;
+}
+
+.MenuPopup {
+  composes: sheet from './theme.module.css';
+  padding-block: 0.25rem;
+}
+
+.MenuPopup[data-instant] {
+  transition: none;
+}
+
+.MenuItem {
+  composes: row from './theme.module.css';
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.SubmenuTrigger {
+  composes: row from './theme.module.css';
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.MenuSeparator {
+  margin-block: 0.25rem;
+  height: 1px;
+  background-color: var(--sf-rule);
+}

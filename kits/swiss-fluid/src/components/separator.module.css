@@ -1,0 +1,15 @@
+/* Structure from the Base UI v1.10.0 docs example "separator/hero" (MIT, see LICENSE-base-ui). */
+.Container {
+  display: flex;
+  gap: 1rem;
+  text-wrap: nowrap;
+}
+
+.Separator {
+  width: 1px;
+  background-color: var(--sf-rule);
+}
+
+.Link {
+  composes: link from './theme.module.css';
+}

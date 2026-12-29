@@ -1,0 +1,122 @@
+/* Structure from the Base UI v1.10.0 docs example "toolbar/hero" (MIT, see LICENSE-base-ui). */
+.Toolbar {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+  border: 1px solid var(--sf-bound);
+  border-radius: calc(var(--sf-round) + 0.125rem + 1px);
+  background-color: var(--sf-sheet);
+  padding: 0.125rem;
+  width: 37.5rem;
+}
+
+.Group {
+  display: flex;
+  gap: 0.125rem;
+}
+
+/*
+ * Three kinds of control share this class. A plain button is a bare drop. A toggle fills with ink
+ * from the point you touched. A select holds a value, so it only shows a wash while it is open.
+ */
+.Button {
+  composes: ripple from './theme.module.css';
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  isolation: isolate;
+  min-width: var(--sf-control);
+  height: var(--sf-control);
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: var(--sf-round);
+  background-color: transparent;
+  color: var(--sf-ink);
+  -webkit-user-select: none;
+  user-select: none;
+  font-family: var(--sf-font);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    background-color var(--sf-quick) linear,
+    color var(--sf-quick) linear,
+    scale var(--sf-flow) var(--sf-ease),
+    var(--sf-ring-move);
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled], [data-pressed]) {
+      background-color: var(--sf-wash-strong);
+    }
+  }
+
+  &[aria-pressed] {
+    padding: 0 0.75rem;
+    color: var(--sf-dim);
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      border-radius: inherit;
+      background-color: var(--sf-ink);
+      clip-path: circle(0% at var(--sf-x, 50%) var(--sf-y, 50%));
+      transition: clip-path var(--sf-lag) var(--sf-ease);
+    }
+  }
+
+  &[data-pressed] {
+    color: var(--sf-on-ink);
+
+    &::before {
+      clip-path: circle(150% at var(--sf-x, 50%) var(--sf-y, 50%));
+    }
+  }
+
+  &[role='combobox'] {
+    min-width: 8rem;
+    justify-content: space-between;
+    padding: 0 0.625rem;
+
+    &[data-pressed] {
+      background-color: var(--sf-wash-strong);
+      color: var(--sf-ink);
+    }
+
+    &::before {
+      content: none;
+    }
+  }
+
+  &[data-disabled] {
+    color: var(--sf-faint);
+  }
+
+  &:focus-visible {
+    z-index: 1;
+    outline-color: var(--sf-ink);
+    outline-offset: 3px;
+  }
+}
+
+.Separator {
+  width: 1px;
+  height: 1rem;
+  margin: 0.25rem;
+  background-color: var(--sf-rule);
+}
+
+.Link {
+  composes: link from './theme.module.css';
+  align-self: center;
+  flex: 0 0 auto;
+  margin-inline: auto 0.75rem;
+}

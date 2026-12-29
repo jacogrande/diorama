@@ -1,0 +1,52 @@
+/* Structure from the Base UI v1.10.0 docs example "tooltip/hero" (MIT, see LICENSE-base-ui). */
+.Panel {
+  display: flex;
+  gap: 0.125rem;
+  padding: 0.125rem;
+  border: 1px solid var(--sf-bound);
+  border-radius: calc(var(--sf-round) + 0.125rem + 1px);
+  background-color: var(--sf-sheet);
+}
+
+.Button {
+  composes: ghost from './theme.module.css';
+}
+
+/* A tooltip is a label, so it is one small blob of ink with small type on it. */
+.Popup {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding: 0.25rem 0.625rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background-color: var(--sf-ink);
+  color: var(--sf-on-ink);
+  font-family: var(--sf-font);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+  transform-origin: var(--transform-origin);
+  transition:
+    opacity var(--sf-flow) var(--sf-ease),
+    scale var(--sf-flow) var(--sf-ease);
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    opacity: 0;
+    scale: 0.9;
+  }
+
+  &[data-ending-style] {
+    transition-duration: var(--sf-exit);
+  }
+
+  &[data-instant] {
+    transition: none;
+  }
+}
+
+.Arrow {
+  composes: arrowInk from './theme.module.css';
+}

@@ -1,0 +1,4 @@
+/* Structure from the Base UI v1.10.0 docs example "button/hero" (MIT, see LICENSE-base-ui). */
+.Button {
+  composes: drop from './theme.module.css';
+}

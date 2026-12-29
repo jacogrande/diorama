@@ -1,0 +1,104 @@
+/* Structure from the Base UI v1.10.0 docs example "accordion/hero" (MIT, see LICENSE-base-ui). */
+
+/* A ruled list: one ink rule at the head, then a hairline under each item. */
+.Accordion {
+  box-sizing: border-box;
+  display: flex;
+  max-width: 20rem;
+  width: 100%;
+  flex-direction: column;
+  border-top: 1px solid var(--sf-ink);
+  color: var(--sf-ink);
+}
+
+.Item {
+  border-bottom: 1px solid var(--sf-rule);
+}
+
+.Header {
+  margin: 0;
+}
+
+.Trigger {
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  margin: 0;
+  border: none;
+  border-radius: 0.25rem;
+  background-color: transparent;
+  color: var(--sf-ink);
+  font-family: var(--sf-font);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  text-align: left;
+  -webkit-user-select: none;
+  user-select: none;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: var(--sf-ring-move);
+
+  &[data-disabled] {
+    color: var(--sf-faint);
+  }
+
+  &:focus-visible {
+    position: relative;
+    z-index: 1;
+    outline-color: var(--sf-ink);
+    outline-offset: 3px;
+  }
+}
+
+/* The plus sits in a drop that fills when the pointer arrives and turns to a cross when open. */
+.Icon {
+  box-sizing: content-box;
+  flex-shrink: 0;
+  padding: 0.25rem;
+  border-radius: 100%;
+  color: var(--sf-dim);
+  transition:
+    rotate var(--sf-flow) var(--sf-ease),
+    background-color var(--sf-quick) linear,
+    color var(--sf-quick) linear;
+
+  [data-panel-open] > & {
+    rotate: 45deg;
+    color: var(--sf-ink);
+  }
+
+  @media (hover: hover) {
+    :hover:not([data-disabled]) > & {
+      background-color: var(--sf-ink);
+      color: var(--sf-on-ink);
+    }
+  }
+}
+
+.Panel {
+  box-sizing: border-box;
+  height: var(--accordion-panel-height);
+  overflow: hidden;
+  color: var(--sf-dim);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  transition: height var(--sf-flow) var(--sf-ease);
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    height: 0;
+  }
+
+  &[data-ending-style] {
+    transition-duration: var(--sf-exit);
+  }
+}
+
+.Content {
+  padding: 0 2rem 0.75rem 0;
+}

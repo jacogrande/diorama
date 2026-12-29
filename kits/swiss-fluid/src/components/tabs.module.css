@@ -1,0 +1,135 @@
+/* Structure from the Base UI v1.10.0 docs example "tabs/hero" (MIT, see LICENSE-base-ui). */
+.Root {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 20rem;
+}
+
+/* One blob of ink sits under the current tab. */
+.List {
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  gap: 0.125rem;
+}
+
+.Tab {
+  box-sizing: border-box;
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  height: var(--sf-control);
+  padding: 0 0.75rem;
+  border: 0;
+  border-radius: var(--sf-round);
+  margin: 0;
+  background-color: transparent;
+  color: var(--sf-dim);
+  font-family: var(--sf-font);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  -webkit-user-select: none;
+  user-select: none;
+  white-space: nowrap;
+  word-break: keep-all;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    background-color var(--sf-quick) linear,
+    color var(--sf-quick) linear,
+    scale var(--sf-flow) var(--sf-ease),
+    var(--sf-ring-move);
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled], [data-active]) {
+      background-color: var(--sf-wash-strong);
+      color: var(--sf-ink);
+    }
+  }
+
+  /* The word waits for the blob's leading edge before it changes colour. */
+  &[data-active] {
+    color: var(--sf-on-ink);
+    transition:
+      background-color var(--sf-quick) linear,
+      color var(--sf-quick) linear 80ms,
+      scale var(--sf-flow) var(--sf-ease),
+      var(--sf-ring-move);
+  }
+
+  &[data-disabled] {
+    color: var(--sf-faint);
+  }
+
+  &:focus-visible {
+    outline-color: var(--sf-ink);
+    outline-offset: 3px;
+  }
+}
+
+/*
+ * The blob, moving as the one in a switch does. It follows the current tab three times. The quick
+ * one is its leading edge and the slow one its tail, so it stretches across and thins. The last one
+ * trails the tail. While the tail is rushing in, the gap between those two makes the blob fatter
+ * and narrower than the tab, as a drop is when it gathers, and it eases back as the gap closes.
+ */
+.Indicator {
+  --sf-fast: var(--active-tab-left);
+  --sf-slow: var(--active-tab-left);
+  --sf-late: var(--active-tab-left);
+  --sf-span: var(--active-tab-width);
+  --sf-stretch: max(var(--sf-fast) - var(--sf-slow), var(--sf-slow) - var(--sf-fast));
+  --sf-thin: min(var(--sf-stretch) * 0.05, 0.3125rem);
+  --sf-swell: min(max(var(--sf-slow) - var(--sf-late), var(--sf-late) - var(--sf-slow)) * 0.1, 0.1875rem);
+  box-sizing: border-box;
+  position: absolute;
+  top: calc(var(--active-tab-top) + var(--sf-thin) - var(--sf-swell));
+  left: calc(min(var(--sf-fast), var(--sf-slow)) + var(--sf-swell) * 1.5);
+  width: calc(var(--sf-span) + var(--sf-stretch) - var(--sf-swell) * 3);
+  height: calc(var(--active-tab-height) - var(--sf-thin) * 2 + var(--sf-swell) * 2);
+  border-radius: var(--sf-control);
+  background-color: var(--sf-ink);
+  transition:
+    --sf-fast var(--sf-flow) var(--sf-ease),
+    --sf-slow var(--sf-goo) var(--sf-cling),
+    --sf-late calc(var(--sf-goo) * 1.5) var(--sf-cling),
+    --sf-span var(--sf-flow) var(--sf-ease);
+}
+
+.PanelViewport {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  min-height: 6rem;
+}
+
+.Panel {
+  box-sizing: border-box;
+  grid-area: 1 / 1;
+  width: 100%;
+  padding-block: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: var(--sf-ink);
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: var(--sf-ring-move);
+
+  &:focus-visible {
+    outline-color: var(--sf-ink);
+    outline-offset: 3px;
+    z-index: 1;
+  }
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.Paragraph {
+  margin: 0;
+}

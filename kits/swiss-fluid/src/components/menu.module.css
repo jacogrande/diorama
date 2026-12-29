@@ -1,0 +1,82 @@
+/* Structure from the Base UI v1.10.0 docs example "menu/hero" (MIT, see LICENSE-base-ui). */
+.Button {
+  composes: quiet from './theme.module.css';
+}
+
+.Positioner {
+  outline: 0;
+}
+
+.Popup {
+  composes: sheet from './theme.module.css';
+  position: relative;
+  padding-block: 0.25rem;
+}
+
+.Item {
+  composes: row from './theme.module.css';
+  display: flex;
+  align-items: center;
+}
+
+.Separator {
+  margin-block: 0.25rem;
+  height: 1px;
+  background-color: var(--sf-rule);
+}
+
+/* From the "menu/arrow" example. */
+.Arrow {
+  composes: arrow from './theme.module.css';
+}
+
+/* From the "menu/checkbox-items" example. */
+.CheckboxItem {
+  composes: row from './theme.module.css';
+  display: grid;
+  gap: 0.5rem;
+  align-items: center;
+  grid-template-columns: 1rem 1fr;
+}
+
+.CheckboxItemIndicator {
+  grid-column-start: 1;
+  color: inherit;
+}
+
+.CheckboxItemText {
+  grid-column-start: 2;
+}
+
+/* From the "menu/radio-items" example. */
+.RadioItem {
+  composes: row from './theme.module.css';
+  display: grid;
+  gap: 0.5rem;
+  align-items: center;
+  grid-template-columns: 1rem 1fr;
+}
+
+.RadioItemIndicator {
+  grid-column-start: 1;
+  color: inherit;
+}
+
+.RadioItemText {
+  grid-column-start: 2;
+}
+
+/* From the "menu/submenu" example. */
+.SubmenuTrigger {
+  composes: row from './theme.module.css';
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* From the "menu/group-labels" example. */
+.GroupLabel {
+  composes: minor from './theme.module.css';
+  padding: 0.375rem 0.875rem 0.25rem;
+}

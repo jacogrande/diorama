@@ -1,0 +1,55 @@
+/* Structure from the Base UI v1.10.0 docs example "number-field/hero" (MIT, see LICENSE-base-ui). */
+.Field {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 0.25rem;
+}
+
+.ScrubArea {
+  cursor: ew-resize;
+  font-weight: 500;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.ScrubAreaCursor {
+  /* The icon is black with a white edge, so it shows on any page and needs no shadow. */
+  display: block;
+}
+
+.Label {
+  composes: label from './theme.module.css';
+  cursor: ew-resize;
+}
+
+/* One frame with two rules in it. The steppers are drops inside it. */
+.Group {
+  composes: frameGroup from './theme.module.css';
+}
+
+.Group.Group {
+  gap: 0.1875rem;
+  padding-inline: 0.1875rem;
+}
+
+.Input {
+  composes: bare from './theme.module.css';
+  width: 7ch;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.Group .Input {
+  box-sizing: content-box;
+  padding: 0 0.5rem;
+  border-inline: 1px solid var(--sf-rule);
+}
+
+.Decrement {
+  composes: ghostSmall from './theme.module.css';
+}
+
+.Increment {
+  composes: ghostSmall from './theme.module.css';
+}

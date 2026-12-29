@@ -2,10 +2,11 @@
 
 A directory of design kits built on [Base UI](https://base-ui.com).
 
-| Kit                         | What it is                                           |
-| --------------------------- | ---------------------------------------------------- |
-| [baseline](./kits/baseline) | Base UI with the stock styles from its docs examples |
-| [crayon](./kits/crayon)     | Cut paper and wax crayon, with animated pictures     |
+| Kit                               | What it is                                           |
+| --------------------------------- | ---------------------------------------------------- |
+| [baseline](./kits/baseline)       | Base UI with the stock styles from its docs examples |
+| [crayon](./kits/crayon)           | Cut paper and wax crayon, with animated pictures     |
+| [swiss-fluid](./kits/swiss-fluid) | A Swiss sheet where ink moves like a lava lamp       |
 
 ```sh
 pnpm install

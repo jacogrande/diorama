@@ -1,0 +1,101 @@
+/* Structure from the Base UI v1.10.0 docs example "collapsible/hero" (MIT, see LICENSE-base-ui). */
+.Collapsible {
+  display: flex;
+  width: 12rem;
+  min-height: 9rem;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--sf-ink);
+}
+
+.Icon {
+  box-sizing: content-box;
+  flex-shrink: 0;
+  padding: 0.25rem;
+  border-radius: 100%;
+  color: var(--sf-dim);
+  transition:
+    rotate var(--sf-flow) var(--sf-ease),
+    background-color var(--sf-quick) linear,
+    color var(--sf-quick) linear;
+}
+
+/* A label on a rule, like a fieldset legend, with what it holds listed underneath. */
+.Trigger {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  height: var(--sf-control);
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid var(--sf-ink);
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--sf-ink);
+  font-family: var(--sf-font);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  -webkit-user-select: none;
+  user-select: none;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: var(--sf-ring-move);
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) .Icon {
+      background-color: var(--sf-ink);
+      color: var(--sf-on-ink);
+    }
+  }
+
+  &:focus-visible {
+    outline-color: var(--sf-ink);
+    outline-offset: 3px;
+  }
+
+  &[data-panel-open] .Icon {
+    rotate: 90deg;
+  }
+
+  &[data-disabled] {
+    border-bottom-color: var(--sf-rule);
+    color: var(--sf-faint);
+  }
+}
+
+.Panel {
+  display: flex;
+  height: var(--collapsible-panel-height);
+  flex-direction: column;
+  justify-content: end;
+  overflow: hidden;
+  color: var(--sf-dim);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  transition: height var(--sf-flow) var(--sf-ease);
+
+  &[hidden]:not([hidden='until-found']) {
+    display: none;
+  }
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    height: 0;
+  }
+
+  &[data-ending-style] {
+    transition-duration: var(--sf-exit);
+  }
+}
+
+.Content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding: 0.5rem 0;
+}

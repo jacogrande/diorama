@@ -1,0 +1,26 @@
+/* Structure from the Base UI v1.10.0 docs example "field/hero" (MIT, see LICENSE-base-ui). */
+.Field {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 0.25rem;
+  width: 100%;
+  max-width: 16rem;
+}
+
+.Label {
+  composes: label from './theme.module.css';
+}
+
+.Input {
+  composes: frame from './theme.module.css';
+  width: 100%;
+}
+
+.Error {
+  composes: alarm from './theme.module.css';
+}
+
+.Description {
+  composes: note from './theme.module.css';
+}

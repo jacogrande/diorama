@@ -1,0 +1,13 @@
+/* Structure from the Base UI v1.10.0 docs example "toggle-group/hero" (MIT, see LICENSE-base-ui). */
+.Panel {
+  display: flex;
+  gap: 0.125rem;
+  padding: 0.125rem;
+  border: 1px solid var(--sf-bound);
+  border-radius: calc(var(--sf-round) + 0.125rem + 1px);
+  background-color: var(--sf-sheet);
+}
+
+.Button {
+  composes: cell from './theme.module.css';
+}

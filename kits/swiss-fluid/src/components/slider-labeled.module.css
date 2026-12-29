@@ -1,0 +1,30 @@
+/* Structure from the Base UI v1.10.0 docs example "slider/steps" (MIT, see LICENSE-base-ui). */
+.Root {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 14rem;
+}
+
+.Label {
+  composes: label from './theme.module.css';
+  cursor: default;
+}
+
+.Value {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+  color: var(--sf-dim);
+}
+
+.Control {
+  box-sizing: border-box;
+  display: flex;
+  grid-column: span 2;
+  align-items: center;
+  padding-block: 0.75rem;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}

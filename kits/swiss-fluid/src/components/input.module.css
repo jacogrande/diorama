@@ -1,0 +1,13 @@
+/* Structure from the Base UI v1.10.0 docs example "input/hero" (MIT, see LICENSE-base-ui). */
+.Label {
+  composes: label from './theme.module.css';
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+
+.Input {
+  composes: frame from './theme.module.css';
+  width: 10rem;
+}

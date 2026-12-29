@@ -1,0 +1,45 @@
+/* Structure from the Base UI v1.10.0 docs example "preview-card/hero" (MIT, see LICENSE-base-ui). */
+.Popup {
+  composes: sheet from './theme.module.css';
+  position: relative;
+  width: var(--popup-width, auto);
+  height: var(--popup-height, auto);
+}
+
+.Arrow {
+  composes: arrow from './theme.module.css';
+}
+
+.PopupContent {
+  width: min-content;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+
+.Image {
+  display: block;
+  max-width: none;
+}
+
+.Summary {
+  composes: note from './theme.module.css';
+}
+
+.Paragraph {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: var(--sf-ink);
+  text-wrap: balance;
+}
+
+.Link {
+  composes: link from './theme.module.css';
+}
+
+.Link[data-popup-open] {
+  text-decoration-color: var(--sf-ink);
+}

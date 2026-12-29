@@ -1,0 +1,48 @@
+/* Structure from the Base UI v1.10.0 docs example "dialog/hero" (MIT, see LICENSE-base-ui). */
+/* The button that opens a dialog starts the main job of its view, so it is a main button. */
+.Trigger {
+  composes: drop from './theme.module.css';
+}
+
+.Button {
+  composes: quiet from './theme.module.css';
+}
+
+.Backdrop {
+  composes: veil from './theme.module.css';
+}
+
+.Popup {
+  composes: panel from './theme.module.css';
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 24rem;
+  max-width: calc(100% - 3rem);
+  margin-top: -2rem;
+  padding: 1.25rem;
+}
+
+.Intro {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.Title {
+  composes: title from './theme.module.css';
+}
+
+.Description {
+  composes: note from './theme.module.css';
+}
+
+.Actions {
+  display: flex;
+  justify-content: end;
+  gap: 0.5rem;
+}
