@@ -94,9 +94,10 @@ A page of the kit's own goes in `src/pages`. To show it, add a story like
 The skills in `ui-skills/skills` aren't for this repo alone. Claude Code installs them from here
 into every project on a machine, and fetches new versions as they are pushed to `main`.
 
-| Skill                                                              | What it does                                |
-| ------------------------------------------------------------------ | ------------------------------------------- |
-| [improve-microcopy](./ui-skills/skills/improve-microcopy/SKILL.md) | Writes and reviews the text of an interface |
+| Skill                                                              | What it does                                      |
+| ------------------------------------------------------------------ | ------------------------------------------------- |
+| [improve-microcopy](./ui-skills/skills/improve-microcopy/SKILL.md) | Writes and reviews the text of an interface       |
+| [use-water-kit](./ui-skills/skills/use-water-kit/SKILL.md)         | Installs the water kit and builds screens with it |
 
 Set it up once on each machine:
 
