@@ -1,0 +1,132 @@
+/* Structure from the Base UI v1.10.0 docs example "preview-card/hero" (MIT, see LICENSE-base-ui). */
+.Popup {
+  box-sizing: border-box;
+  border-radius: var(--crayon-cut-sheet);
+  outline: 0;
+  background-color: var(--crayon-layer);
+  box-shadow: 5px 6px 0 var(--crayon-slip);
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  position: relative;
+  width: var(--popup-width, auto);
+  height: var(--popup-height, auto);
+  transform-origin: var(--transform-origin);
+  transition:
+    transform var(--crayon-quick) var(--crayon-ease),
+    opacity var(--crayon-quick) var(--crayon-ease);
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    opacity: 0;
+    transform: scale(0.94) rotate(-1.5deg);
+  }
+}
+
+.Arrow {
+  display: block;
+  position: relative;
+  width: 16px;
+  height: 8px;
+  overflow: clip;
+
+  &[data-side='top'] {
+    bottom: -14px;
+    rotate: 180deg;
+  }
+
+  &[data-side='bottom'] {
+    top: -8px;
+  }
+
+  &[data-side='left'] {
+    right: -17px;
+    rotate: 90deg;
+  }
+
+  &[data-side='right'] {
+    left: -12px;
+    rotate: -90deg;
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: calc(8px * sqrt(2));
+    height: calc(8px * sqrt(2));
+    background-color: var(--crayon-layer);
+    transform: translate(-50%, 50%) rotate(45deg);
+  }
+
+  &[data-side='top']::before,
+  &[data-side='left']::before {
+    background-color: var(--crayon-slip);
+  }
+}
+
+.PopupContent {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: min-content;
+  padding: 0.75rem;
+}
+
+.Image {
+  display: block;
+  max-width: none;
+  border-radius: var(--crayon-cut-field);
+}
+
+.Summary {
+  margin: 0;
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+}
+
+.Paragraph {
+  margin: 0;
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  text-wrap: balance;
+}
+
+.Link {
+  color: var(--crayon-ink);
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+
+  @media (hover: hover) {
+    &:hover {
+      text-decoration-color: var(--crayon-wax);
+      text-decoration-thickness: 4px;
+    }
+  }
+
+  &:focus-visible {
+    border-radius: var(--crayon-cut-small);
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: 2px;
+  }
+
+  &[data-popup-open] {
+    text-decoration-color: var(--crayon-wax);
+    text-decoration-thickness: 4px;
+  }
+}

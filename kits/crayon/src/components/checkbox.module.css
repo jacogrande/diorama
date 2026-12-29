@@ -1,0 +1,78 @@
+/* Structure from the Base UI v1.10.0 docs example "checkbox/hero" (MIT, see LICENSE-base-ui). */
+.Label {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+}
+
+.Checkbox {
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: var(--crayon-cut-small);
+  background-color: var(--crayon-paper);
+  box-shadow: 2px 2px 0 var(--crayon-slip);
+  color: var(--crayon-on-main);
+
+  /* Checked means coloured in, a little outside the lines. */
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    background-color: var(--crayon-main);
+    mask: var(--crayon-wax-box) center / 100% 100% no-repeat;
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path var(--crayon-slow) var(--crayon-ease);
+  }
+
+  &[data-checked]::before,
+  &[data-indeterminate]::before {
+    clip-path: inset(0);
+  }
+
+  &[data-disabled] {
+    background-color: var(--crayon-off);
+    box-shadow: none;
+    color: var(--crayon-page);
+
+    &::before {
+      background-color: var(--crayon-off-mark);
+    }
+  }
+
+  &[data-invalid] {
+    box-shadow: 2px 2px 0 var(--crayon-slip-main);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: 5px;
+  }
+}
+
+.Indicator {
+  display: flex;
+  position: relative;
+
+  &[data-unchecked] {
+    display: none;
+  }
+
+  svg {
+    stroke-width: 2.5;
+  }
+}

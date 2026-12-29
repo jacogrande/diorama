@@ -1,0 +1,70 @@
+/* Structure from the Base UI v1.10.0 docs example "toggle-group/hero" (MIT, see LICENSE-base-ui). */
+.Panel {
+  box-sizing: border-box;
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border-radius: var(--crayon-cut-field);
+  background-color: var(--crayon-paper);
+}
+
+.Button {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: var(--crayon-cut-small);
+  background-color: transparent;
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  -webkit-user-select: none;
+  user-select: none;
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      background-color: var(--crayon-layer);
+    }
+  }
+
+  &:active:not([data-disabled]) {
+    background-color: var(--crayon-sheet);
+  }
+
+  &[data-disabled] {
+    color: var(--crayon-muted);
+    text-decoration: line-through;
+  }
+
+  &:focus-visible {
+    position: relative;
+    z-index: 1;
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: -3px;
+  }
+  width: 2.25rem;
+  height: 2.25rem;
+
+  &[data-pressed]:not([data-disabled]) {
+    position: relative;
+    isolation: isolate;
+    background-color: transparent;
+    color: var(--crayon-on-main);
+
+    /* On means coloured in. */
+    &::before {
+      content: '';
+      position: absolute;
+      z-index: -1;
+      inset: -1px;
+      background-color: var(--crayon-main);
+      mask: var(--crayon-wax-box) center / 100% 100% no-repeat;
+    }
+  }
+}

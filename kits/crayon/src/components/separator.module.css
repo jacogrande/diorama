@@ -1,0 +1,41 @@
+/* Structure from the Base UI v1.10.0 docs example "separator/hero" (MIT, see LICENSE-base-ui). */
+.Container {
+  display: flex;
+  gap: 1rem;
+  text-wrap: nowrap;
+}
+
+.Separator {
+  width: 2px;
+  border-radius: 1px;
+  background-color: var(--crayon-ink);
+}
+
+.Link {
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  color: var(--crayon-ink);
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+
+  @media (hover: hover) {
+    &:hover {
+      text-decoration-color: var(--crayon-wax);
+      text-decoration-thickness: 4px;
+    }
+  }
+
+  &:focus-visible {
+    border-radius: var(--crayon-cut-small);
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: 2px;
+  }
+
+  &:not(:hover) {
+    text-decoration-line: none;
+  }
+}

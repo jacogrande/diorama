@@ -1,0 +1,36 @@
+/* Structure from the Base UI v1.10.0 docs example "avatar/hero" (MIT, see LICENSE-base-ui). */
+.Root {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 100%;
+  overflow: hidden;
+  background-color: var(--crayon-main);
+  color: var(--crayon-on-main);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  font-weight: 600;
+  vertical-align: middle;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.Image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.Fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
