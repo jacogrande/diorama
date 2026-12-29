@@ -5,6 +5,7 @@
   "scripts": {
     "storybook": "pnpm --filter @diorama/storybook dev",
     "build-storybook": "pnpm --filter @diorama/storybook build",
+    "build-site": "pnpm build-storybook && shadcn build --output storybook/storybook-static/r",
     "lint": "pnpm -r lint",
     "typecheck": "pnpm -r typecheck",
     "format": "prettier --write .",

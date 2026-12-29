@@ -4,12 +4,20 @@
 control on it is a round drop of ink that behaves as a drop does: it swells when you point at it, a
 ring crosses it when you press it, and it stretches thin before it gathers again.
 
+```sh
+npx shadcn@latest add @diorama/water
+```
+
 ```tsx
-import { Button } from '@diorama/water';
+import { Button } from '@/components/ui/water/button';
 
 <Button>Save changes</Button>
 <Button data-tone="quiet">Cancel</Button>
 ```
+
+[Install a kit](../../README.md#install-a-kit) has the setup that the first command needs. The
+`use-water-kit` skill in [`ui-skills`](../../ui-skills/skills/use-water-kit/SKILL.md) tells Claude
+how to build with the kit in a project that has it.
 
 ## Rules of the kit
 

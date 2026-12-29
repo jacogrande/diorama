@@ -16,6 +16,51 @@ pnpm storybook   # http://localhost:6006
 One Storybook shows every kit. In its toolbar, pick a **kit** from the menu and switch between light
 and dark with the **sun/moon** button. The **Linter rules** page edits the chosen kit's rules.
 
+## Install a kit
+
+A kit installs into a project with the [shadcn CLI](https://ui.shadcn.com/docs/cli), which copies
+its files in. The project needs React 18 or 19, a bundler that reads CSS modules, and an `@/` alias
+for its source folder. It doesn't need Tailwind.
+
+1. Add `components.json` at the project's root, or add the `registries` entry to the one it has:
+
+   ```json
+   {
+     "$schema": "https://ui.shadcn.com/schema.json",
+     "style": "new-york",
+     "rsc": false,
+     "tsx": true,
+     "tailwind": {
+       "config": "",
+       "css": "src/index.css",
+       "baseColor": "neutral",
+       "cssVariables": true
+     },
+     "aliases": { "components": "@/components", "ui": "@/components/ui", "utils": "@/lib/utils" },
+     "registries": { "@diorama": "https://jacogrande.github.io/diorama/r/{name}.json" }
+   }
+   ```
+
+2. Install a whole kit by its name, or one component as `<kit>-<component>`:
+
+   ```sh
+   npx shadcn@latest add @diorama/water
+   npx shadcn@latest add @diorama/water-button
+   ```
+
+3. Add the lines it prints to `.oxlintrc.json`. See
+   [In a project that installs a kit](#in-a-project-that-installs-a-kit).
+
+The files land in `components/ui/<kit>`, so a component is imported as
+`@/components/ui/water/button`. Without `components.json` they land in a `<kit>` folder at the
+project's root.
+
+The registry is on GitHub Pages, beside this repo's Storybook at
+<https://jacogrande.github.io/diorama>. The **Publish** workflow builds both on every push to
+`main`: `pnpm build-site` builds Storybook, then `shadcn build` writes one JSON file for each item
+to `r/`. For this to work, Pages must be on in the repo's settings, with **GitHub Actions** as its
+source.
+
 ## Layout
 
 - `kits/<name>/src/components`: a kit's components and styles.
