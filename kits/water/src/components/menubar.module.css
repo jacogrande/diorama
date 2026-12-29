@@ -1,0 +1,87 @@
+/* Structure from the Base UI v1.10.0 docs example "menubar/hero" (MIT, see LICENSE-base-ui). */
+.Menubar {
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+}
+
+/* A button in a row. It fills when the pointer arrives, and stays full of ink while its menu is open. */
+.MenuTrigger {
+  composes: ripple from './theme.module.css';
+  box-sizing: border-box;
+  height: var(--water-control);
+  padding: 0 0.75rem;
+  margin: 0;
+  border: 0;
+  border-radius: var(--water-round);
+  background-color: transparent;
+  color: var(--water-ink);
+  font-family: var(--water-font);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  -webkit-user-select: none;
+  user-select: none;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    background-color var(--water-quick) linear,
+    color var(--water-quick) linear,
+    var(--water-ring-move);
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled], [data-pressed]) {
+      background-color: var(--water-wash-strong);
+    }
+  }
+
+  &[data-pressed] {
+    background-color: var(--water-ink);
+    color: var(--water-on-ink);
+  }
+
+  &[data-disabled] {
+    color: var(--water-faint);
+  }
+
+  &:focus-visible {
+    position: relative;
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+}
+
+.MenuPositioner {
+  outline: 0;
+}
+
+.MenuPopup {
+  composes: sheet pool from './theme.module.css';
+  padding-block: 0.25rem;
+}
+
+.MenuPopup[data-instant] {
+  transition: none;
+}
+
+.MenuItem {
+  composes: row from './theme.module.css';
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.SubmenuTrigger {
+  composes: row from './theme.module.css';
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.MenuSeparator {
+  margin-block: 0.25rem;
+  height: 1px;
+  background-color: var(--water-rule);
+}

@@ -1,0 +1,63 @@
+/* Structure from the Base UI v1.10.0 docs example "tooltip/hero" (MIT, see LICENSE-base-ui). */
+.Panel {
+  display: flex;
+  gap: 0.125rem;
+  padding: var(--water-inset);
+  border: 1px solid var(--water-bound);
+  border-radius: calc(var(--water-round) + var(--water-inset) + 1px);
+  background-color: var(--water-sheet);
+  /* A cell ripples inside the outline, and is cut off there, so it never crosses it. */
+  overflow: clip;
+}
+
+.Button {
+  composes: ghost from './theme.module.css';
+}
+
+/* In a panel, a button fills and doesn't swell, and its ring stays inside the panel's outline. */
+.Panel .Button.Button:hover {
+  scale: none;
+}
+
+.Panel .Button:focus-visible {
+  outline-offset: 1px;
+}
+
+/* A tooltip is a label, so it is one small blob of ink with small type on it. */
+.Popup {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding: 0.25rem 0.625rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background-color: var(--water-ink);
+  color: var(--water-on-ink);
+  font-family: var(--water-font);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+  transform-origin: var(--transform-origin);
+  transition:
+    opacity var(--water-flow) var(--water-ease),
+    scale var(--water-flow) var(--water-ease);
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    opacity: 0;
+    scale: 0.9;
+  }
+
+  &[data-ending-style] {
+    transition-duration: var(--water-exit);
+  }
+
+  &[data-instant] {
+    transition: none;
+  }
+}
+
+.Arrow {
+  composes: arrowInk from './theme.module.css';
+}

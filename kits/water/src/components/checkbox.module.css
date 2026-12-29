@@ -1,0 +1,127 @@
+/* Structure from the Base UI v1.10.0 docs example "checkbox/hero" (MIT, see LICENSE-base-ui). */
+.Label {
+  cursor: pointer;
+
+  &[data-disabled],
+  &:disabled,
+  &:has([data-disabled]) {
+    cursor: default;
+  }
+
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+  color: var(--water-ink);
+
+  &:has([data-disabled]) {
+    color: var(--water-faint);
+  }
+}
+
+/* Ticked, ink wells up from the point you touched until it fills the box. */
+.Checkbox {
+  cursor: pointer;
+
+  &[data-disabled],
+  &:disabled,
+  &:has([data-disabled]) {
+    cursor: default;
+  }
+
+  --water-pressable: 1;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+  width: 1rem;
+  height: 1rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--water-bound);
+  border-radius: 0.3125rem;
+  background-color: var(--water-sheet);
+  color: var(--water-on-ink);
+  padding: 0;
+  margin: 0;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    border-color var(--water-quick) linear,
+    var(--water-ring-move);
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: var(--water-ink);
+    clip-path: circle(0% at var(--water-x, 50%) var(--water-y, 50%));
+    transition: clip-path var(--water-lag) var(--water-ease);
+  }
+
+
+  /* A finger needs more to aim at. */
+  @media (any-pointer: coarse) {
+    width: 1.25rem;
+    height: 1.25rem;
+    border-radius: 0.375rem;
+  }
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled], [data-invalid]) {
+      border-color: var(--water-ink);
+    }
+  }
+
+  &[data-checked],
+  &[data-indeterminate] {
+    border-color: var(--water-ink);
+
+    &::before {
+      clip-path: circle(150% at var(--water-x, 50%) var(--water-y, 50%));
+    }
+  }
+
+  /* Wrong, the outline is red, and so is the ink once it is ticked. */
+  &[data-invalid] {
+    border-color: var(--water-signal);
+    color: var(--water-on-signal);
+
+    &::before {
+      background-color: var(--water-signal);
+    }
+  }
+
+  &[data-disabled] {
+    border-color: var(--water-rule);
+    background-color: var(--water-wash);
+    color: var(--water-faint);
+
+    &::before {
+      background-color: var(--water-wash-strong);
+    }
+  }
+
+  &:focus-visible {
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+}
+
+.Indicator {
+  display: flex;
+  position: relative;
+  /* The tick draws itself once the ink has welled up under it. */
+  transition: --water-icon-drawn var(--water-lag) var(--water-ease);
+
+  &[data-starting-style] {
+    --water-icon-drawn: 0;
+  }
+
+  &[data-unchecked] {
+    display: none;
+  }
+}

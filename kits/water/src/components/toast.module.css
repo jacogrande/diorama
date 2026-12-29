@@ -1,0 +1,217 @@
+/* Structure from the Base UI v1.10.0 docs example "toast/hero" (MIT, see LICENSE-base-ui). */
+.Viewport {
+  position: fixed;
+  z-index: 1;
+  width: calc(100vw - 2rem);
+  margin: 0 auto;
+  bottom: 1rem;
+  right: 1rem;
+  left: auto;
+  top: auto;
+
+  @media (min-width: 500px) {
+    bottom: 2rem;
+    right: 2rem;
+    width: 22.5rem;
+  }
+}
+
+.Toast {
+  --gap: 0.5rem;
+  --peek: 0.5rem;
+  --scale: calc(max(0, 1 - (var(--toast-index) * 0.06)));
+  --shrink: calc(1 - var(--scale));
+  --height: var(--toast-frontmost-height, var(--toast-height));
+  --offset-y: calc(
+    var(--toast-offset-y) * -1 + (var(--toast-index) * var(--gap) * -1) +
+      var(--toast-swipe-movement-y)
+  );
+  position: absolute;
+  right: 0;
+  margin: 0 auto;
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid var(--water-frame);
+  border-radius: var(--water-sheet-round);
+  background-color: var(--water-sheet);
+  box-shadow: var(--water-lift);
+  color: var(--water-ink);
+  font-family: var(--water-font);
+  transform-origin: bottom center;
+  bottom: 0;
+  left: auto;
+  margin-right: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    transform var(--water-lag) var(--water-ease),
+    opacity var(--water-lag) var(--water-ease),
+    height var(--water-exit) var(--water-ease),
+    var(--water-ring-move);
+  cursor: default;
+  z-index: calc(1000 - var(--toast-index));
+  height: var(--height);
+  transform: translateX(var(--toast-swipe-movement-x))
+    translateY(
+      calc(
+        var(--toast-swipe-movement-y) - (var(--toast-index) * var(--peek)) -
+          (var(--shrink) * var(--height))
+      )
+    )
+    scale(var(--scale));
+
+  &[data-expanded] {
+    transform: translateX(var(--toast-swipe-movement-x)) translateY(var(--offset-y));
+    height: var(--toast-height);
+  }
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    transform: translateY(150%);
+  }
+
+  &[data-limited] {
+    opacity: 0;
+  }
+
+  &[data-ending-style] {
+    opacity: 0;
+
+    &[data-swipe-direction='up'] {
+      transform: translateY(calc(var(--toast-swipe-movement-y) - 150%));
+    }
+    &[data-swipe-direction='left'] {
+      transform: translateX(calc(var(--toast-swipe-movement-x) - 150%)) translateY(var(--offset-y));
+    }
+    &[data-swipe-direction='right'] {
+      transform: translateX(calc(var(--toast-swipe-movement-x) + 150%)) translateY(var(--offset-y));
+    }
+    &[data-swipe-direction='down'] {
+      transform: translateY(calc(var(--toast-swipe-movement-y) + 150%));
+    }
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    left: 0;
+    height: calc(var(--gap) + 1px);
+  }
+
+  &:focus-visible {
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+}
+
+/* Something went wrong: the one place a toast is red. */
+.Toast[data-type='error'] {
+  border-color: var(--water-signal);
+
+  & .Title {
+    color: var(--water-signal-text);
+  }
+}
+
+/*
+ * Waiting: a drop of ink runs along a channel at the foot of the toast, and stretches as it goes.
+ * The channel is the toast's own, and the drop belongs to what is inside it, because a toast has
+ * no other part to spare. Both are round at the ends.
+ */
+.Toast[data-type='loading']::before {
+  content: '';
+  position: absolute;
+  right: 1rem;
+  bottom: 0.25rem;
+  left: 1rem;
+  height: 0.1875rem;
+  border-radius: 0.09375rem;
+  background-color: var(--water-wash-strong);
+}
+
+.Toast[data-type='loading'] .Content::after {
+  --water-run: calc(100% - 2rem);
+  content: '';
+  position: absolute;
+  bottom: 0.25rem;
+  left: 1rem;
+  width: 0;
+  height: 0.1875rem;
+  border-radius: 0.09375rem;
+  background-color: var(--water-ink);
+  animation: run 1.2s var(--water-cling) infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    left: calc(1rem + var(--water-run) * 0.3);
+    width: calc(var(--water-run) * 0.4);
+    animation: none;
+  }
+}
+
+/* The drop leaves one end of the channel, is longest half way, and is taken up at the other end. */
+@keyframes run {
+  0% {
+    left: 1rem;
+    width: 0;
+  }
+
+  50% {
+    left: calc(1rem + var(--water-run) * 0.225);
+    width: calc(var(--water-run) * 0.55);
+  }
+
+  100% {
+    left: calc(100% - 1rem);
+    width: 0;
+  }
+}
+
+.Content {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0.75rem 0.75rem 1rem;
+  overflow: hidden;
+  transition: opacity var(--water-flow) var(--water-ease);
+
+  &[data-behind] {
+    opacity: 0;
+  }
+
+  &[data-expanded] {
+    opacity: 1;
+  }
+}
+
+.Text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.Title {
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  margin: 0;
+}
+
+.Description {
+  composes: note from './theme.module.css';
+}
+
+.Close {
+  composes: quiet from './theme.module.css';
+}
+
+/* From the "toast/undo" example. */
+.UndoButton {
+  composes: quiet from './theme.module.css';
+}

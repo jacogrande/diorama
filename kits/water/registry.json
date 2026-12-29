@@ -1,0 +1,2436 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "items": [
+    {
+      "name": "water",
+      "type": "registry:item",
+      "title": "water kit",
+      "description": "Every component in the water kit.",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/accordion.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/accordion.module.css"
+        },
+        {
+          "path": "src/components/accordion.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/accordion.tsx"
+        },
+        {
+          "path": "src/components/alert-dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/alert-dialog.module.css"
+        },
+        {
+          "path": "src/components/alert-dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/alert-dialog.tsx"
+        },
+        {
+          "path": "src/components/autocomplete.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/autocomplete.module.css"
+        },
+        {
+          "path": "src/components/autocomplete.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/autocomplete.tsx"
+        },
+        {
+          "path": "src/components/avatar.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/avatar.module.css"
+        },
+        {
+          "path": "src/components/avatar.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/avatar.tsx"
+        },
+        {
+          "path": "src/components/button.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/button.module.css"
+        },
+        {
+          "path": "src/components/button.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/button.tsx"
+        },
+        {
+          "path": "src/components/checkbox-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/checkbox-group.module.css"
+        },
+        {
+          "path": "src/components/checkbox-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/checkbox-group.tsx"
+        },
+        {
+          "path": "src/components/checkbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/checkbox.module.css"
+        },
+        {
+          "path": "src/components/checkbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/checkbox.tsx"
+        },
+        {
+          "path": "src/components/collapsible.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/collapsible.module.css"
+        },
+        {
+          "path": "src/components/collapsible.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/collapsible.tsx"
+        },
+        {
+          "path": "src/components/combobox-chips.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/combobox-chips.module.css"
+        },
+        {
+          "path": "src/components/combobox.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/combobox.module.css"
+        },
+        {
+          "path": "src/components/combobox.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/combobox.tsx"
+        },
+        {
+          "path": "src/components/context-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/context-menu.module.css"
+        },
+        {
+          "path": "src/components/context-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/context-menu.tsx"
+        },
+        {
+          "path": "src/components/dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/dialog.module.css"
+        },
+        {
+          "path": "src/components/dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/dialog.tsx"
+        },
+        {
+          "path": "src/components/drawer.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/drawer.module.css"
+        },
+        {
+          "path": "src/components/drawer.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/drawer.tsx"
+        },
+        {
+          "path": "src/components/field.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/field.module.css"
+        },
+        {
+          "path": "src/components/field.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/field.tsx"
+        },
+        {
+          "path": "src/components/fieldset.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/fieldset.module.css"
+        },
+        {
+          "path": "src/components/fieldset.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/fieldset.tsx"
+        },
+        {
+          "path": "src/components/form.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/form.module.css"
+        },
+        {
+          "path": "src/components/form.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/form.tsx"
+        },
+        {
+          "path": "src/components/icons.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/icons.module.css"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/icons.tsx"
+        },
+        {
+          "path": "src/components/input.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/input.module.css"
+        },
+        {
+          "path": "src/components/input.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/input.tsx"
+        },
+        {
+          "path": "src/components/listbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/listbox.module.css"
+        },
+        {
+          "path": "src/components/listbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/listbox.tsx"
+        },
+        {
+          "path": "src/components/menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/menu.module.css"
+        },
+        {
+          "path": "src/components/menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/menu.tsx"
+        },
+        {
+          "path": "src/components/menubar.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/menubar.module.css"
+        },
+        {
+          "path": "src/components/menubar.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/menubar.tsx"
+        },
+        {
+          "path": "src/components/meter.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/meter.module.css"
+        },
+        {
+          "path": "src/components/meter.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/meter.tsx"
+        },
+        {
+          "path": "src/components/navigation-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/navigation-menu.module.css"
+        },
+        {
+          "path": "src/components/navigation-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/navigation-menu.tsx"
+        },
+        {
+          "path": "src/components/number-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/number-field.module.css"
+        },
+        {
+          "path": "src/components/number-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/number-field.tsx"
+        },
+        {
+          "path": "src/components/otp-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/otp-field.module.css"
+        },
+        {
+          "path": "src/components/otp-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/otp-field.tsx"
+        },
+        {
+          "path": "src/components/password-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/password-field.module.css"
+        },
+        {
+          "path": "src/components/password-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/password-field.tsx"
+        },
+        {
+          "path": "src/components/popover.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/popover.module.css"
+        },
+        {
+          "path": "src/components/popover.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/popover.tsx"
+        },
+        {
+          "path": "src/components/preview-card.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/preview-card.module.css"
+        },
+        {
+          "path": "src/components/preview-card.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/preview-card.tsx"
+        },
+        {
+          "path": "src/components/progress.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/progress.module.css"
+        },
+        {
+          "path": "src/components/progress.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/progress.tsx"
+        },
+        {
+          "path": "src/components/radio-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/radio-group.module.css"
+        },
+        {
+          "path": "src/components/radio-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/radio-group.tsx"
+        },
+        {
+          "path": "src/components/scroll-area.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/scroll-area.module.css"
+        },
+        {
+          "path": "src/components/scroll-area.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/scroll-area.tsx"
+        },
+        {
+          "path": "src/components/select.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/select.module.css"
+        },
+        {
+          "path": "src/components/select.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/select.tsx"
+        },
+        {
+          "path": "src/components/separator.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/separator.module.css"
+        },
+        {
+          "path": "src/components/separator.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/separator.tsx"
+        },
+        {
+          "path": "src/components/slider-labeled.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/slider-labeled.module.css"
+        },
+        {
+          "path": "src/components/slider.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/slider.module.css"
+        },
+        {
+          "path": "src/components/slider.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/slider.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/switch.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/switch.module.css"
+        },
+        {
+          "path": "src/components/switch.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/switch.tsx"
+        },
+        {
+          "path": "src/components/tabs.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/tabs.module.css"
+        },
+        {
+          "path": "src/components/tabs.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/tabs.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "src/components/toast.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/toast.module.css"
+        },
+        {
+          "path": "src/components/toast.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/toast.tsx"
+        },
+        {
+          "path": "src/components/toggle-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/toggle-group.module.css"
+        },
+        {
+          "path": "src/components/toggle-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/toggle-group.tsx"
+        },
+        {
+          "path": "src/components/toggle.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/toggle.module.css"
+        },
+        {
+          "path": "src/components/toggle.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/toggle.tsx"
+        },
+        {
+          "path": "src/components/toolbar.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/toolbar.module.css"
+        },
+        {
+          "path": "src/components/toolbar.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/toolbar.tsx"
+        },
+        {
+          "path": "src/components/tooltip.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/tooltip.module.css"
+        },
+        {
+          "path": "src/components/tooltip.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/tooltip.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-accordion",
+      "type": "registry:item",
+      "title": "water accordion",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/accordion.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/accordion.module.css"
+        },
+        {
+          "path": "src/components/accordion.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/accordion.tsx"
+        },
+        {
+          "path": "src/components/icons.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/icons.module.css"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/icons.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-alert-dialog",
+      "type": "registry:item",
+      "title": "water alert-dialog",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/alert-dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/alert-dialog.module.css"
+        },
+        {
+          "path": "src/components/alert-dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/alert-dialog.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-autocomplete",
+      "type": "registry:item",
+      "title": "water autocomplete",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/autocomplete.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/autocomplete.module.css"
+        },
+        {
+          "path": "src/components/autocomplete.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/autocomplete.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-avatar",
+      "type": "registry:item",
+      "title": "water avatar",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/avatar.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/avatar.module.css"
+        },
+        {
+          "path": "src/components/avatar.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/avatar.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-button",
+      "type": "registry:item",
+      "title": "water button",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/button.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/button.module.css"
+        },
+        {
+          "path": "src/components/button.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/button.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-checkbox-group",
+      "type": "registry:item",
+      "title": "water checkbox-group",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/checkbox-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/checkbox-group.module.css"
+        },
+        {
+          "path": "src/components/checkbox-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/checkbox-group.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-checkbox",
+      "type": "registry:item",
+      "title": "water checkbox",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/checkbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/checkbox.module.css"
+        },
+        {
+          "path": "src/components/checkbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/checkbox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-collapsible",
+      "type": "registry:item",
+      "title": "water collapsible",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/collapsible.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/collapsible.module.css"
+        },
+        {
+          "path": "src/components/collapsible.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/collapsible.tsx"
+        },
+        {
+          "path": "src/components/icons.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/icons.module.css"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/icons.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-combobox",
+      "type": "registry:item",
+      "title": "water combobox",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/combobox-chips.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/combobox-chips.module.css"
+        },
+        {
+          "path": "src/components/combobox.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/combobox.module.css"
+        },
+        {
+          "path": "src/components/combobox.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/combobox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-context-menu",
+      "type": "registry:item",
+      "title": "water context-menu",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/context-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/context-menu.module.css"
+        },
+        {
+          "path": "src/components/context-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/context-menu.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-dialog",
+      "type": "registry:item",
+      "title": "water dialog",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/dialog.module.css"
+        },
+        {
+          "path": "src/components/dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/dialog.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-drawer",
+      "type": "registry:item",
+      "title": "water drawer",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/drawer.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/drawer.module.css"
+        },
+        {
+          "path": "src/components/drawer.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/drawer.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-field",
+      "type": "registry:item",
+      "title": "water field",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/field.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/field.module.css"
+        },
+        {
+          "path": "src/components/field.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-fieldset",
+      "type": "registry:item",
+      "title": "water fieldset",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/fieldset.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/fieldset.module.css"
+        },
+        {
+          "path": "src/components/fieldset.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/fieldset.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-form",
+      "type": "registry:item",
+      "title": "water form",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/form.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/form.module.css"
+        },
+        {
+          "path": "src/components/form.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/form.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-input",
+      "type": "registry:item",
+      "title": "water input",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/input.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/input.module.css"
+        },
+        {
+          "path": "src/components/input.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/input.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-listbox",
+      "type": "registry:item",
+      "title": "water listbox",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/listbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/listbox.module.css"
+        },
+        {
+          "path": "src/components/listbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/listbox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-menu",
+      "type": "registry:item",
+      "title": "water menu",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/menu.module.css"
+        },
+        {
+          "path": "src/components/menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/menu.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-menubar",
+      "type": "registry:item",
+      "title": "water menubar",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/menubar.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/menubar.module.css"
+        },
+        {
+          "path": "src/components/menubar.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/menubar.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-meter",
+      "type": "registry:item",
+      "title": "water meter",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/meter.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/meter.module.css"
+        },
+        {
+          "path": "src/components/meter.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/meter.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-navigation-menu",
+      "type": "registry:item",
+      "title": "water navigation-menu",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/navigation-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/navigation-menu.module.css"
+        },
+        {
+          "path": "src/components/navigation-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/navigation-menu.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-number-field",
+      "type": "registry:item",
+      "title": "water number-field",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/number-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/number-field.module.css"
+        },
+        {
+          "path": "src/components/number-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/number-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-otp-field",
+      "type": "registry:item",
+      "title": "water otp-field",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/otp-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/otp-field.module.css"
+        },
+        {
+          "path": "src/components/otp-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/otp-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-password-field",
+      "type": "registry:item",
+      "title": "water password-field",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/password-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/password-field.module.css"
+        },
+        {
+          "path": "src/components/password-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/password-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-popover",
+      "type": "registry:item",
+      "title": "water popover",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/popover.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/popover.module.css"
+        },
+        {
+          "path": "src/components/popover.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/popover.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-preview-card",
+      "type": "registry:item",
+      "title": "water preview-card",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/preview-card.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/preview-card.module.css"
+        },
+        {
+          "path": "src/components/preview-card.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/preview-card.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-progress",
+      "type": "registry:item",
+      "title": "water progress",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/progress.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/progress.module.css"
+        },
+        {
+          "path": "src/components/progress.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/progress.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-radio-group",
+      "type": "registry:item",
+      "title": "water radio-group",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/radio-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/radio-group.module.css"
+        },
+        {
+          "path": "src/components/radio-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/radio-group.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-scroll-area",
+      "type": "registry:item",
+      "title": "water scroll-area",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/scroll-area.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/scroll-area.module.css"
+        },
+        {
+          "path": "src/components/scroll-area.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/scroll-area.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-select",
+      "type": "registry:item",
+      "title": "water select",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/select.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/select.module.css"
+        },
+        {
+          "path": "src/components/select.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/select.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-separator",
+      "type": "registry:item",
+      "title": "water separator",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/separator.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/separator.module.css"
+        },
+        {
+          "path": "src/components/separator.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/separator.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-slider",
+      "type": "registry:item",
+      "title": "water slider",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/slider-labeled.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/slider-labeled.module.css"
+        },
+        {
+          "path": "src/components/slider.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/slider.module.css"
+        },
+        {
+          "path": "src/components/slider.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/slider.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-switch",
+      "type": "registry:item",
+      "title": "water switch",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/switch.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/switch.module.css"
+        },
+        {
+          "path": "src/components/switch.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/switch.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-tabs",
+      "type": "registry:item",
+      "title": "water tabs",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/tabs.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/tabs.module.css"
+        },
+        {
+          "path": "src/components/tabs.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/tabs.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-toast",
+      "type": "registry:item",
+      "title": "water toast",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "src/components/toast.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/toast.module.css"
+        },
+        {
+          "path": "src/components/toast.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/toast.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-toggle-group",
+      "type": "registry:item",
+      "title": "water toggle-group",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "src/components/toggle-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/toggle-group.module.css"
+        },
+        {
+          "path": "src/components/toggle-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/toggle-group.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-toggle",
+      "type": "registry:item",
+      "title": "water toggle",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "src/components/toggle.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/toggle.module.css"
+        },
+        {
+          "path": "src/components/toggle.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/toggle.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-toolbar",
+      "type": "registry:item",
+      "title": "water toolbar",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "src/components/toolbar.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/toolbar.module.css"
+        },
+        {
+          "path": "src/components/toolbar.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/toolbar.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-tooltip",
+      "type": "registry:item",
+      "title": "water tooltip",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "src/components/tooltip.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/tooltip.module.css"
+        },
+        {
+          "path": "src/components/tooltip.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/tooltip.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    }
+  ]
+}

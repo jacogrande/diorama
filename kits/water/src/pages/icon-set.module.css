@@ -1,0 +1,67 @@
+/* The set, as a ruled sheet of small cells. */
+.Set {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--water-ink);
+  list-style: none;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 0.625rem 0;
+    border-bottom: 1px solid var(--water-rule);
+    color: var(--water-dim);
+  }
+
+  svg {
+    color: var(--water-ink);
+  }
+}
+
+.Bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 0 0 1rem;
+}
+
+/* One icon, large, so that you can see what its strokes do. */
+.Specimen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem 2.5rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--water-ink);
+  border-bottom: 1px solid var(--water-rule);
+}
+
+.Large {
+  flex-shrink: 0;
+  width: 6rem;
+  height: 6rem;
+}
+
+.Row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  color: var(--water-ink);
+
+  svg {
+    width: 3rem;
+    height: 3rem;
+  }
+}
+
+.Side {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 14rem;
+  max-width: 24rem;
+  color: var(--water-dim);
+}

@@ -5,6 +5,6 @@
   "include": [
     "kits/baseline/registry.json",
     "kits/crayon/registry.json",
-    "kits/swiss-fluid/registry.json"
+    "kits/water/registry.json"
   ]
 }

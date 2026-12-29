@@ -1,0 +1,987 @@
+/*
+ * Water, ink and one red: every colour, size and timing in the kit, and the few shapes its
+ * components are made from. styled.tsx loads it, so it comes with every component.
+ */
+
+/* Registered so that a fill and an outline can be animated through a variable. */
+@property --water-fill {
+  syntax: '<color>';
+  inherits: false;
+  initial-value: transparent;
+}
+
+@property --water-edge {
+  syntax: '<color>';
+  inherits: false;
+  initial-value: transparent;
+}
+
+/*
+ * Marks what can ripple. On a press, styled.tsx sends a ring of water across the nearest marked
+ * thing, and writes where you touched to --water-x and --water-y. Registered so that what is inside
+ * doesn't inherit the mark.
+ */
+@property --water-pressable {
+  syntax: '<integer>';
+  inherits: false;
+  initial-value: 0;
+}
+
+/* Marks what ripples as it appears: a dialog. styled.tsx reads it. */
+@property --water-arrives {
+  syntax: '<integer>';
+  inherits: false;
+  initial-value: 0;
+}
+/*
+ * A blob that travels follows its target twice: once quickly and once slowly. The gap between the
+ * two is how far it is stretched, and it is zero again once both arrive.
+ */
+@property --water-fast {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --water-slow {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --water-late {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --water-span {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+/* The same two followers, for the far edge of a blob whose two edges move apart. */
+@property --water-fast-end {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --water-slow-end {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+/* The same two followers, for a blob that also moves sideways. */
+@property --water-fast-x {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --water-slow-x {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+/*
+ * Marks a list whose rows share one blob of ink, and the rows in it. styled.tsx reads these and
+ * tells the list where its current row is. A row marked 1 is current when Base UI highlights it. A
+ * row marked 2 is current while the pointer or the focus is on it.
+ */
+@property --water-pool {
+  syntax: '<integer>';
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --water-row {
+  syntax: '<integer>';
+  inherits: false;
+  initial-value: 0;
+}
+:root {
+  color-scheme: light dark;
+
+  --water-font: 'Uncut Sans Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+  /* One height for every control and row: close set for a mouse, roomier for a finger. */
+  --water-control: 1.75rem;
+  --water-control-small: 1.5rem;
+  --water-round: calc(var(--water-control) / 2);
+
+  /* Whatever floats. Its corner is a row's corner plus the gap round the row, so the two nest. */
+  --water-sheet-round: calc(var(--water-round) + 0.25rem);
+  /* The channel that ink runs along in a slider, a meter and a progress bar. */
+  --water-channel: 0.375rem;
+  /* The line an icon is drawn with, on its 16 unit square. */
+  --water-icon-line: 1.25px;
+  /* The gap between a panel's outline and the cells in it. A cell's focus ring fits inside it. */
+  --water-inset: 0.25rem;
+
+  /*
+   * One hue tints every neutral: page, sheet, washes, ink, greys, lines, shadows and the veil.
+   * 240 is the blue of still water under a pale sky. Change this one number to move the whole kit.
+   * Nothing is plain white or plain black: the page is an off white, and ink is an off black, the
+   * colour of deep water.
+   */
+  --water-hue: 240;
+
+  /* The page, with a sheet above it for fields and for anything that floats. */
+  --water-page: oklch(96.8% 0.006 var(--water-hue));
+  --water-sheet: oklch(99% 0.003 var(--water-hue));
+  --water-wash: oklch(94% 0.008 var(--water-hue));
+  --water-wash-strong: oklch(91% 0.01 var(--water-hue));
+
+  /* Ink, and three lines: one to divide, one to bound a control, one round the edge of what floats. */
+  --water-ink: oklch(24% 0.018 var(--water-hue));
+  --water-ink-soft: oklch(35% 0.02 var(--water-hue));
+  --water-ink-press: oklch(44% 0.02 var(--water-hue));
+  --water-on-ink: oklch(97.5% 0.005 var(--water-hue));
+  /*
+   * What the blob of ink in a menu does to what is under it. It turns light to dark and dark to
+   * light, and turns the hue back so that it stays cool. The two numbers are worked out from the
+   * sheet, ink and on-ink colours above: the sheet comes out as dark as ink, and ink comes out as
+   * light as the words on ink. Work them out again if those colours change.
+   */
+  --water-knock: invert(0.909) brightness(1.196) hue-rotate(180deg);
+  --water-dim: oklch(46% 0.016 var(--water-hue));
+  --water-faint: oklch(54% 0.014 var(--water-hue));
+  --water-rule: oklch(87% 0.008 var(--water-hue));
+  --water-bound: oklch(64% 0.012 var(--water-hue));
+  --water-frame: oklch(24% 0.018 var(--water-hue) / 11%);
+  /*
+   * Only what floats over the page casts a shadow, in ink. A sheet by its trigger is a little way
+   * up, and a panel in the middle of the screen is further. Nothing on the page has one.
+   */
+  --water-lift: 0 1px 2px oklch(24% 0.03 var(--water-hue) / 7%), 0 6px 16px -4px oklch(24% 0.03 var(--water-hue) / 14%);
+  --water-lift-high: 
+    0 2px 6px oklch(24% 0.03 var(--water-hue) / 8%),
+    0 24px 56px -12px oklch(24% 0.03 var(--water-hue) / 30%);
+
+  /* The red: something is wrong, or this button deletes. Nothing else is red. */
+  --water-signal: oklch(56.5% 0.215 28);
+  --water-signal-edge: oklch(80% 0.09 28);
+  --water-signal-wash: oklch(95.5% 0.025 28);
+  --water-signal-soft: oklch(50% 0.2 28);
+  --water-on-signal: oklch(99% 0.004 45);
+  --water-signal-text: oklch(50% 0.2 28);
+
+  --water-veil: oklch(24% 0.03 var(--water-hue) / 34%);
+
+
+  /*
+   * Colour changes, moves, slower moves, the tail of a blob, and leaving. The tail holds on before
+   * it lets go. A ripple keeps its own time in styled.tsx, because it depends on how far it has to go.
+   */
+  --water-quick: 90ms;
+  --water-flow: 200ms;
+  --water-lag: 240ms;
+  --water-goo: 400ms;
+  --water-exit: 130ms;
+  --water-ease: cubic-bezier(0.22, 0.8, 0.22, 1);
+  --water-cling: cubic-bezier(0.6, 0, 0.25, 1);
+
+  /*
+   * The focus ring starts inside the control's edge and comes away from it, like a bubble leaving a
+   * blob. Add this to a control's own transition list.
+   */
+  --water-ring-move: outline-offset var(--water-flow) var(--water-ease), outline-color var(--water-quick) linear;
+
+  @media (prefers-color-scheme: dark) {
+    --water-page: oklch(18% 0.012 var(--water-hue));
+    --water-sheet: oklch(22% 0.013 var(--water-hue));
+    --water-wash: oklch(26% 0.014 var(--water-hue));
+    --water-wash-strong: oklch(30.5% 0.015 var(--water-hue));
+
+    --water-ink: oklch(93% 0.008 var(--water-hue));
+    --water-ink-soft: oklch(83% 0.01 var(--water-hue));
+    --water-ink-press: oklch(73% 0.012 var(--water-hue));
+    --water-on-ink: oklch(18% 0.012 var(--water-hue));
+    --water-knock: invert(1) hue-rotate(180deg);
+    --water-dim: oklch(73% 0.012 var(--water-hue));
+    --water-faint: oklch(61% 0.012 var(--water-hue));
+    --water-rule: oklch(30% 0.012 var(--water-hue));
+    --water-bound: oklch(50% 0.013 var(--water-hue));
+    /* A shadow hardly shows on a dark page, so the sheet is lighter than the page and its edge is lit. */
+    --water-frame: oklch(93% 0.008 var(--water-hue) / 16%);
+    --water-lift: 0 1px 2px oklch(0% 0 0 / 30%), 0 8px 20px -4px oklch(0% 0 0 / 55%);
+    --water-lift-high: 0 2px 6px oklch(0% 0 0 / 30%), 0 24px 56px -12px oklch(0% 0 0 / 70%);
+
+    --water-signal: oklch(64% 0.22 28);
+    --water-signal-edge: oklch(42% 0.11 28);
+    --water-signal-wash: oklch(27% 0.06 28);
+    --water-signal-soft: oklch(70% 0.19 28);
+    --water-on-signal: oklch(15% 0.02 28);
+    --water-signal-text: oklch(73% 0.17 27);
+
+    --water-veil: oklch(8% 0.012 var(--water-hue) / 62%);
+  }
+
+  @media (any-pointer: coarse) {
+    --water-control: 2.25rem;
+    --water-control-small: 2rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    --water-quick: 0ms;
+    --water-flow: 0ms;
+    --water-lag: 0ms;
+    --water-goo: 0ms;
+    --water-exit: 0ms;
+  }
+}
+
+body {
+  background-color: var(--water-page);
+  color: var(--water-ink);
+  font-family: var(--water-font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--water-font);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+::selection {
+  background-color: var(--water-ink);
+  color: var(--water-on-ink);
+}
+
+/*
+ * Anything that ripples. The ripple itself is drawn by a filter that styled.tsx puts on it.
+ * Whatever you can press shows a hand, here and on rows, tabs, switches and the rest.
+ */
+.ripple {
+  --water-pressable: 1;
+  position: relative;
+  cursor: pointer;
+
+  &[data-disabled],
+  &:disabled {
+    cursor: default;
+  }
+}
+
+/*
+ * A drop: anything you press. It swells when the pointer arrives, and ripples from the point you
+ * touched.
+ */
+.drop {
+  composes: ripple;
+  --water-fill: var(--water-ink);
+  --water-edge: var(--water-ink);
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  height: var(--water-control);
+  padding: 0 0.75rem;
+  margin: 0;
+  border: 1px solid var(--water-edge);
+  border-radius: var(--water-round);
+  background-color: var(--water-fill);
+  color: var(--water-on-ink);
+  font-family: var(--water-font);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  -webkit-user-select: none;
+  user-select: none;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    --water-fill var(--water-quick) linear,
+    --water-edge var(--water-quick) linear,
+    color var(--water-quick) linear,
+    scale var(--water-flow) var(--water-ease),
+    var(--water-ring-move);
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      --water-fill: var(--water-ink-soft);
+      --water-edge: var(--water-ink-soft);
+      /* A button that a sheet hangs from sets --water-swell to 1. If it grew, its sheet would move. */
+      scale: var(--water-swell, 1.04);
+    }
+  }
+
+  &[data-popup-open] {
+    --water-fill: var(--water-ink-soft);
+    --water-edge: var(--water-ink-soft);
+  }
+
+  /* With reduced motion there is no ripple, so a held button is a step lighter instead. */
+  @media (prefers-reduced-motion: reduce) {
+    &:active:not([data-disabled]) {
+      --water-fill: var(--water-ink-press);
+      --water-edge: var(--water-ink-press);
+    }
+  }
+
+  &[data-color='red'] {
+    --water-fill: var(--water-signal);
+    --water-edge: var(--water-signal);
+    color: var(--water-on-signal);
+
+    @media (hover: hover) {
+      &:hover:not([data-disabled]) {
+        --water-fill: var(--water-signal-soft);
+        --water-edge: var(--water-signal-soft);
+      }
+    }
+  }
+
+  &[data-disabled] {
+    --water-fill: var(--water-wash-strong);
+    --water-edge: var(--water-wash-strong);
+    color: var(--water-faint);
+  }
+
+  &:focus-visible {
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+}
+
+/*
+ * Every button after the main one. It has the same outline as a field or a tick box, and the
+ * outline turns to ink when the pointer arrives.
+ */
+.quiet {
+  composes: drop;
+}
+
+.drop[data-tone='quiet'],
+.quiet {
+  --water-fill: var(--water-sheet);
+  --water-edge: var(--water-bound);
+  color: var(--water-ink);
+  font-weight: 400;
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      --water-fill: var(--water-wash-strong);
+      --water-edge: var(--water-ink);
+    }
+  }
+
+  &:active:not([data-disabled]),
+  &[data-popup-open] {
+    --water-fill: var(--water-wash-strong);
+    --water-edge: var(--water-ink);
+  }
+
+  &[data-color='red'] {
+    --water-fill: var(--water-sheet);
+    --water-edge: var(--water-signal-edge);
+    color: var(--water-signal-text);
+
+    @media (hover: hover) {
+      &:hover:not([data-disabled]) {
+        --water-fill: var(--water-signal-wash);
+        --water-edge: var(--water-signal);
+      }
+    }
+
+    &:active:not([data-disabled]),
+    &[data-popup-open] {
+      --water-fill: var(--water-signal-wash);
+      --water-edge: var(--water-signal);
+    }
+  }
+
+  &[data-disabled] {
+    --water-fill: var(--water-wash);
+    --water-edge: var(--water-rule);
+    color: var(--water-faint);
+  }
+}
+
+/* A quiet button that holds only an icon. */
+.round {
+  composes: quiet;
+  width: var(--water-control);
+  padding: 0;
+}
+
+/* A frame: anything that holds what you type or choose. Its outline turns to ink when it is in use. */
+.frame {
+  --water-fill: var(--water-sheet);
+  --water-edge: var(--water-bound);
+  box-sizing: border-box;
+  height: var(--water-control);
+  margin: 0;
+  padding: 0 0.75rem;
+  border: 1px solid var(--water-edge);
+  border-radius: var(--water-round);
+  background-color: var(--water-fill);
+  color: var(--water-ink);
+  font-family: var(--water-font);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    --water-fill var(--water-quick) linear,
+    --water-edge var(--water-quick) linear,
+    var(--water-ring-move);
+
+  @media (any-pointer: coarse) {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  &::placeholder {
+    color: var(--water-faint);
+  }
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled], :disabled, [data-invalid]) {
+      --water-edge: var(--water-ink);
+    }
+  }
+
+  &:focus-visible:not([data-invalid]),
+  &:has(input:focus-visible):not([data-invalid]),
+  &[data-popup-open]:not([data-invalid]) {
+    --water-edge: var(--water-ink);
+  }
+
+  /* The outline stays red while the value is wrong. The focus ring is still ink. */
+  &[data-invalid] {
+    --water-edge: var(--water-signal);
+  }
+
+  &:focus-visible,
+  &:has(input:focus-visible) {
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+
+  &[data-disabled],
+  &:disabled {
+    --water-fill: var(--water-wash);
+    --water-edge: var(--water-rule);
+    color: var(--water-faint);
+  }
+}
+
+/* A sheet: anything that floats. A faint line, and a shadow under it. It grows out of its trigger. */
+.sheet {
+  box-sizing: border-box;
+  border: 1px solid var(--water-frame);
+  border-radius: var(--water-sheet-round);
+  background-color: var(--water-sheet);
+  box-shadow: var(--water-lift);
+  color: var(--water-ink);
+  font-family: var(--water-font);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  outline: 0;
+  transform-origin: var(--transform-origin);
+  transition:
+    opacity var(--water-flow) var(--water-ease),
+    scale var(--water-flow) var(--water-ease);
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    opacity: 0;
+    scale: 0.9;
+  }
+
+  &[data-ending-style] {
+    transition-duration: var(--water-exit);
+  }
+}
+
+/*
+ * A sheet in the middle of the screen has no trigger to grow from, so it swells into place, and a
+ * ripple crosses it as it does.
+ */
+.panel {
+  --water-arrives: 1;
+  box-sizing: border-box;
+  border: 1px solid var(--water-frame);
+  border-radius: var(--water-sheet-round);
+  background-color: var(--water-sheet);
+  box-shadow: var(--water-lift-high);
+  color: var(--water-ink);
+  font-family: var(--water-font);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  outline: 0;
+  transition:
+    opacity var(--water-flow) var(--water-ease),
+    scale var(--water-flow) var(--water-ease);
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    opacity: 0;
+    scale: 0.95;
+  }
+
+  &[data-ending-style] {
+    transition-duration: var(--water-exit);
+  }
+}
+
+.veil {
+  position: fixed;
+  inset: 0;
+  background-color: var(--water-veil);
+  transition: opacity var(--water-flow) linear;
+
+  /* iOS 26+: Ensure the backdrop covers the entire visible viewport. */
+  @supports (-webkit-touch-callout: none) {
+    position: absolute;
+    min-height: 100dvh;
+  }
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    opacity: 0;
+  }
+
+  &[data-ending-style] {
+    transition-duration: var(--water-exit);
+  }
+}
+
+/*
+ * A pool: a list whose rows share one blob of ink. The blob sits under the current row. When
+ * another row becomes current it reaches for it at once and its tail follows, so it stretches from
+ * the one to the other and gathers there. Both parts are quick, because a pointer crosses a menu
+ * faster than it crosses a row of tabs. It only stretches so far: on a longer jump the head drags
+ * the tail along, so the rows in between are covered for a moment and no longer. A blob that was
+ * away appears in place.
+ *
+ * The blob lies over the rows and turns what is under it from light to dark and dark to light, so
+ * the words are knocked out of the ink exactly where the ink is, however it is stretched. That
+ * needs something solid under it, so a pool has the sheet's colour itself. A browser that can't
+ * do this gets a plain grey blob.
+ */
+.pool {
+  --water-pool: 1;
+  --water-row-fill: transparent;
+  --water-row-words: currentColor;
+  position: relative;
+  isolation: isolate;
+  background-color: var(--water-sheet);
+
+  &::before {
+    --water-fast: var(--water-row-top, 0px);
+    --water-slow: var(--water-row-top, 0px);
+    --water-fast-x: var(--water-row-left, 0px);
+    --water-slow-x: var(--water-row-left, 0px);
+    --water-span: var(--water-row-width, 0px);
+    --water-stretch: max(var(--water-fast) - var(--water-slow), var(--water-slow) - var(--water-fast));
+    --water-stretch-x: max(var(--water-fast-x) - var(--water-slow-x), var(--water-slow-x) - var(--water-fast-x));
+    --water-reach: calc(var(--water-control) * 1.5);
+    --water-thin: min(var(--water-stretch) * 0.08, 0.1875rem);
+    --water-head: calc(var(--water-quick) * var(--water-row-moving, 1));
+    --water-tail: calc(var(--water-flow) * var(--water-row-moving, 1));
+    content: '';
+    position: absolute;
+    z-index: 1;
+    top: max(min(var(--water-fast), var(--water-slow)), var(--water-fast) - var(--water-reach));
+    left: calc(
+      max(min(var(--water-fast-x), var(--water-slow-x)), var(--water-fast-x) - var(--water-reach)) +
+        var(--water-thin)
+    );
+    width: calc(
+      var(--water-span) + min(var(--water-stretch-x), var(--water-reach)) - var(--water-thin) * 2
+    );
+    height: calc(var(--water-row-height, 0px) + min(var(--water-stretch), var(--water-reach)));
+    border-radius: var(--water-round);
+    -webkit-backdrop-filter: var(--water-knock);
+    backdrop-filter: var(--water-knock);
+    opacity: var(--water-row-on, 0);
+    pointer-events: none;
+
+    @supports not ((backdrop-filter: invert(1)) or (-webkit-backdrop-filter: invert(1))) {
+      background-color: var(--water-wash-strong);
+      z-index: -1;
+    }
+
+    transition:
+      --water-fast var(--water-head) var(--water-ease),
+      --water-slow var(--water-tail) var(--water-cling),
+      --water-fast-x var(--water-head) var(--water-ease),
+      --water-slow-x var(--water-tail) var(--water-cling),
+      --water-span var(--water-head) var(--water-ease),
+      opacity var(--water-quick) linear;
+  }
+}
+
+/*
+ * A row in a menu or list. In a pool, the pool's blob is its highlight, and the row itself doesn't
+ * change. Anywhere else, it fills with ink itself, at once, and fades when you leave it.
+ */
+.row {
+  --water-row: 1;
+  box-sizing: border-box;
+  min-height: var(--water-control);
+  margin-inline: 0.25rem;
+  padding: 0.25rem 0.875rem 0.25rem 0.625rem;
+  border-radius: var(--water-round);
+  outline: 0;
+  color: var(--water-ink);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  transition:
+    background-color var(--water-flow) linear,
+    color var(--water-quick) linear;
+
+  &[data-popup-open] {
+    background-color: var(--water-wash-strong);
+  }
+
+  &[data-highlighted] {
+    background-color: var(--water-row-fill, var(--water-ink));
+    color: var(--water-row-words, var(--water-on-ink));
+    transition-duration: 0s;
+  }
+
+  &[data-disabled] {
+    color: var(--water-faint);
+    cursor: default;
+  }
+}
+
+/*
+ * A cell: something you switch on. Ink wells up from the point you touched until it fills the
+ * cell, and drains back to that point when you switch it off.
+ */
+.cell {
+  composes: ripple;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  isolation: isolate;
+  width: var(--water-control);
+  height: var(--water-control);
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: var(--water-round);
+  background-color: transparent;
+  color: var(--water-dim);
+  font-family: var(--water-font);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  -webkit-user-select: none;
+  user-select: none;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    background-color var(--water-quick) linear,
+    color var(--water-quick) linear,
+    scale var(--water-flow) var(--water-ease),
+    var(--water-ring-move);
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background-color: var(--water-ink);
+    clip-path: circle(0% at var(--water-x, 50%) var(--water-y, 50%));
+    transition: clip-path var(--water-lag) var(--water-ease);
+  }
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled], [data-pressed]) {
+      background-color: var(--water-wash-strong);
+      color: var(--water-ink);
+    }
+  }
+
+  &[data-pressed] {
+    color: var(--water-on-ink);
+
+    &::before {
+      clip-path: circle(150% at var(--water-x, 50%) var(--water-y, 50%));
+    }
+  }
+
+  &[data-disabled] {
+    color: var(--water-faint);
+  }
+
+  &[data-disabled][data-pressed]::before {
+    background-color: var(--water-wash-strong);
+  }
+
+  &:focus-visible {
+    z-index: 1;
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+}
+
+/* Type. One face, three weights and three sizes. */
+.label {
+  color: var(--water-ink);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+}
+
+.note {
+  margin: 0;
+  color: var(--water-dim);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+}
+
+.alarm {
+  color: var(--water-signal-text);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+}
+
+.title {
+  margin: 0;
+  color: var(--water-ink);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.minor {
+  color: var(--water-dim);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1rem;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.link {
+  cursor: pointer;
+  color: var(--water-ink);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--water-bound);
+  text-underline-offset: 3px;
+  border-radius: 0.25rem;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    text-decoration-color var(--water-quick) linear,
+    var(--water-ring-move);
+
+  @media (hover: hover) {
+    &:hover {
+      text-decoration-color: var(--water-ink);
+    }
+  }
+
+  /* A link sits in a line of words, so its ring stays close. */
+  &:focus-visible {
+    outline-color: var(--water-ink);
+    outline-offset: 1px;
+  }
+}
+
+/* A bare icon button. Nothing shows until the pointer arrives, and then it is a drop. */
+.ghost {
+  composes: ripple;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--water-control);
+  height: var(--water-control);
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: var(--water-round);
+  background-color: transparent;
+  color: var(--water-ink);
+  -webkit-user-select: none;
+  user-select: none;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    background-color var(--water-quick) linear,
+    color var(--water-quick) linear,
+    scale var(--water-flow) var(--water-ease),
+    var(--water-ring-move);
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled], :disabled) {
+      background-color: var(--water-wash-strong);
+      /* One that fills a part of a frame sets --water-swell to 1, because it has no room to grow. */
+      scale: var(--water-swell, 1.08);
+    }
+  }
+
+  &[data-popup-open] {
+    background-color: var(--water-wash-strong);
+  }
+
+  &:active:not([data-disabled], :disabled) {
+    background-color: var(--water-wash-strong);
+    transition-duration: var(--water-quick);
+  }
+
+  &[data-disabled],
+  &:disabled {
+    color: var(--water-faint);
+  }
+
+  &:focus-visible {
+    z-index: 1;
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+}
+
+.ghostSmall {
+  composes: ghost;
+  width: var(--water-control-small);
+  height: var(--water-control-small);
+  border-radius: calc(var(--water-control-small) / 2);
+
+  /* It sits inside a field, so its ring stays inside its own edge. */
+  &:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
+/* The notch that ties a sheet to its trigger. */
+.arrow {
+  --water-arrow-fill: var(--water-sheet);
+  --water-arrow-line: var(--water-frame);
+  display: block;
+  position: relative;
+  width: 12px;
+  height: 6px;
+  overflow: clip;
+
+  &[data-side='top'] {
+    bottom: -6px;
+    rotate: 180deg;
+  }
+
+  &[data-side='bottom'] {
+    top: -6px;
+    rotate: 0deg;
+  }
+
+  &[data-side='left'] {
+    right: -9px;
+    rotate: 90deg;
+  }
+
+  &[data-side='right'] {
+    left: -9px;
+    rotate: -90deg;
+  }
+
+  &::before {
+    content: '';
+    display: block;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    box-sizing: border-box;
+    width: calc(6px * sqrt(2));
+    height: calc(6px * sqrt(2));
+    background-color: var(--water-arrow-fill);
+    border: 1px solid var(--water-arrow-line);
+    transform: translate(-50%, 50%) rotate(45deg);
+  }
+}
+
+.arrowInk {
+  composes: arrow;
+  --water-arrow-fill: var(--water-ink);
+  --water-arrow-line: var(--water-ink);
+}
+
+/* A frame round an input and its buttons. It takes the input's focus as its own. */
+.frameGroup {
+  composes: frame;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  /* A button in it ripples inside the outline, and is cut off there, so it never crosses it. */
+  overflow: clip;
+}
+
+/* A frame that grows as chips fill it. */
+.frameWrap {
+  composes: frame;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.125rem;
+  height: auto;
+  min-height: var(--water-control);
+  padding: 0.1875rem 0.625rem;
+  cursor: text;
+  overflow: clip;
+}
+
+/* An input inside one of those frames. The frame does the drawing. */
+.bare {
+  box-sizing: border-box;
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+  padding: 0 0.75rem;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  color: inherit;
+  font-family: var(--water-font);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+
+  @media (any-pointer: coarse) {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  &::placeholder {
+    color: var(--water-faint);
+  }
+
+  &:focus {
+    outline: none;
+  }
+
+  /* Hides the browser's autofill tint, which would stop short of the buttons. */
+  &:autofill {
+    background-clip: text;
+  }
+}

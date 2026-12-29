@@ -1,0 +1,123 @@
+/* Structure from the Base UI v1.10.0 docs example "toolbar/hero" (MIT, see LICENSE-base-ui). */
+.Toolbar {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+  border: 1px solid var(--water-bound);
+  border-radius: calc(var(--water-round) + var(--water-inset) + 1px);
+  background-color: var(--water-sheet);
+  /* A cell ripples inside the outline, and is cut off there, so it never crosses it. */
+  overflow: clip;
+  padding: var(--water-inset);
+  width: 37.5rem;
+}
+
+.Group {
+  display: flex;
+  gap: 0.125rem;
+}
+
+/*
+ * Three kinds of control share this class. A plain button is a bare drop. A toggle fills with ink
+ * from the point you touched. A select holds a value, so it only shows a wash while it is open.
+ */
+.Button {
+  composes: ripple from './theme.module.css';
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  isolation: isolate;
+  min-width: var(--water-control);
+  height: var(--water-control);
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: var(--water-round);
+  background-color: transparent;
+  color: var(--water-ink);
+  -webkit-user-select: none;
+  user-select: none;
+  font-family: var(--water-font);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    background-color var(--water-quick) linear,
+    color var(--water-quick) linear,
+    var(--water-ring-move);
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled], [data-pressed]) {
+      background-color: var(--water-wash-strong);
+    }
+  }
+
+  &[aria-pressed] {
+    padding: 0 0.75rem;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      border-radius: inherit;
+      background-color: var(--water-ink);
+      clip-path: circle(0% at var(--water-x, 50%) var(--water-y, 50%));
+      transition: clip-path var(--water-lag) var(--water-ease);
+    }
+  }
+
+  &[data-pressed] {
+    color: var(--water-on-ink);
+
+    &::before {
+      clip-path: circle(150% at var(--water-x, 50%) var(--water-y, 50%));
+    }
+  }
+
+  &[role='combobox'] {
+    min-width: 8rem;
+    justify-content: space-between;
+    padding: 0 0.625rem;
+
+    &[data-pressed] {
+      background-color: var(--water-wash-strong);
+      color: var(--water-ink);
+    }
+
+    &::before {
+      content: none;
+    }
+  }
+
+  &[data-disabled] {
+    color: var(--water-faint);
+  }
+
+  /* The ring stays between the button and the toolbar's outline. */
+  &:focus-visible {
+    z-index: 1;
+    outline-color: var(--water-ink);
+    outline-offset: 1px;
+  }
+}
+
+.Separator {
+  width: 1px;
+  height: 1rem;
+  margin: 0.25rem;
+  background-color: var(--water-rule);
+}
+
+.Link {
+  composes: link from './theme.module.css';
+  align-self: center;
+  flex: 0 0 auto;
+  margin-inline: auto 0.75rem;
+}

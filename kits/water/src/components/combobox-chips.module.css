@@ -1,0 +1,86 @@
+/* Structure from the Base UI v1.10.0 docs example "combobox/multiple" (MIT, see LICENSE-base-ui). */
+.InputGroup {
+  composes: frameWrap from './theme.module.css';
+  width: 16rem;
+
+  @media (min-width: 32rem) {
+    width: 22rem;
+  }
+}
+
+.InputGroup:has(.Chip) {
+  padding-inline: 0.1875rem;
+}
+
+.Chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.1875rem;
+  width: 100%;
+}
+
+/* A chip is a value being held: a small grey blob that never moves. */
+.Chip {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  min-height: calc(1.5rem - 2px);
+  border-radius: 0.6875rem;
+  background-color: var(--water-wash-strong);
+  color: var(--water-ink);
+  font-size: 0.875rem;
+  line-height: 1;
+  padding: 0 0.1875rem 0 0.5625rem;
+  overflow: hidden;
+  gap: 0.25rem;
+  outline: 0;
+  cursor: default;
+  transition:
+    background-color var(--water-quick) linear,
+    color var(--water-quick) linear;
+
+  &:focus-within {
+    background-color: var(--water-ink);
+    color: var(--water-on-ink);
+  }
+
+  @media (hover: hover) {
+    &[data-highlighted] {
+      background-color: var(--water-ink);
+      color: var(--water-on-ink);
+    }
+  }
+}
+
+.ChipRemove {
+  box-sizing: border-box;
+  width: 1rem;
+  height: 1rem;
+  padding: 0;
+  border: none;
+  border-radius: 100%;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+  transition: background-color var(--water-quick) linear;
+
+  @media (hover: hover) {
+    &:hover {
+      background-color: color-mix(in oklab, currentcolor 22%, transparent);
+    }
+  }
+}
+
+.Input {
+  composes: bare from './theme.module.css';
+  flex: 1;
+}
+
+.InputGroup .Input {
+  min-width: 3rem;
+  height: calc(1.5rem - 2px);
+  padding: 0;
+}

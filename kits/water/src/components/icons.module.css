@@ -1,0 +1,48 @@
+/*
+ * How much of an icon is drawn, from 0 to 1. It inherits, so anything that holds an icon can set it
+ * or move it, and the icon inside draws itself to match.
+ */
+@property --water-icon-drawn {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 1;
+}
+
+.Icon {
+  flex-shrink: 0;
+  overflow: visible;
+  stroke-width: var(--water-icon-line, 1.25px);
+}
+
+/*
+ * Each stroke is one unit long, whatever its real length, and is one dash of that length. The
+ * strokes of an icon take turns: the first is drawn, then the second, and so on. A stroke that
+ * hasn't started is held a little short of its start, or its round end would show as a dot.
+ */
+.Icon path {
+  --water-icon-shown: clamp(
+    0,
+    var(--water-icon-drawn) * var(--water-icon-strokes, 1) - var(--water-icon-stroke, 0),
+    1
+  );
+  stroke-dasharray: 1px 2px;
+  stroke-dashoffset: calc(1.02px - var(--water-icon-shown) * 1.02px);
+}
+
+/* An icon that draws itself when it appears. Its inside, if it has one, fills as the line closes. */
+.Draw {
+  animation: draw var(--water-lag, 240ms) var(--water-ease, ease-out) both;
+}
+
+@keyframes draw {
+  from {
+    --water-icon-drawn: 0;
+    fill-opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Draw {
+    animation: none;
+  }
+}

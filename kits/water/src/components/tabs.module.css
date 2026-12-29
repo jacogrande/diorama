@@ -1,0 +1,154 @@
+/* Structure from the Base UI v1.10.0 docs example "tabs/hero" (MIT, see LICENSE-base-ui). */
+.Root {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 20rem;
+}
+
+/* One blob of ink sits under the current tab. */
+.List {
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  gap: 0.125rem;
+}
+
+.Tab {
+  cursor: pointer;
+
+  &[data-disabled],
+  &:disabled,
+  &:has([data-disabled]) {
+    cursor: default;
+  }
+
+  box-sizing: border-box;
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  height: var(--water-control);
+  padding: 0 0.75rem;
+  border: 0;
+  border-radius: var(--water-round);
+  margin: 0;
+  background-color: transparent;
+  color: var(--water-ink);
+  font-family: var(--water-font);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  -webkit-user-select: none;
+  user-select: none;
+  white-space: nowrap;
+  word-break: keep-all;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    background-color var(--water-quick) linear,
+    color var(--water-quick) linear,
+    var(--water-ring-move);
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled], [data-active]) {
+      background-color: var(--water-wash-strong);
+    }
+  }
+
+  /* The word waits for the blob's leading edge before it changes colour. */
+  &[data-active] {
+    color: var(--water-on-ink);
+    transition:
+      background-color var(--water-quick) linear,
+      color var(--water-quick) linear 70ms,
+      var(--water-ring-move);
+  }
+
+  &[data-disabled] {
+    color: var(--water-faint);
+  }
+
+  &:focus-visible {
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+}
+
+/* Without an indicator there is no blob, so the tab holds the ink itself. */
+.List:not(:has(.Indicator)) .Tab[data-active] {
+  background-color: var(--water-ink);
+}
+
+/*
+ * The blob, moving as the one in a switch does. Each of its two edges follows the current tab
+ * twice, once quickly and once slowly. The blob runs from the edge that is furthest behind to the
+ * edge that is furthest ahead. So the side it is leaving stays where it was until the tail lets go,
+ * and never reaches back past it, and the side it is going to arrives at once. While it is
+ * stretched it thins. A last follower trails the tail: while the tail is rushing in, the gap
+ * between those two makes the blob fatter and narrower than the tab, as a drop is when it gathers,
+ * and it eases back as the gap closes.
+ */
+.Indicator {
+  --water-fast: var(--active-tab-left);
+  --water-slow: var(--active-tab-left);
+  --water-late: var(--active-tab-left);
+  --water-fast-end: calc(var(--active-tab-left) + var(--active-tab-width));
+  --water-slow-end: calc(var(--active-tab-left) + var(--active-tab-width));
+  --water-stretch: max(var(--water-fast) - var(--water-slow), var(--water-slow) - var(--water-fast));
+  --water-thin: min(var(--water-stretch) * 0.05, 0.3125rem);
+  --water-swell: min(max(var(--water-slow) - var(--water-late), var(--water-late) - var(--water-slow)) * 0.1, 0.1875rem);
+  --water-near: min(var(--water-fast), var(--water-slow));
+  --water-far: max(var(--water-fast-end), var(--water-slow-end));
+  box-sizing: border-box;
+  position: absolute;
+  top: calc(var(--active-tab-top) + var(--water-thin) - var(--water-swell));
+  left: calc(var(--water-near) + var(--water-swell) * 1.5);
+  width: calc(var(--water-far) - var(--water-near) - var(--water-swell) * 3);
+  height: calc(var(--active-tab-height) - var(--water-thin) * 2 + var(--water-swell) * 2);
+  border-radius: var(--water-control);
+  background-color: var(--water-ink);
+  transition:
+    --water-fast var(--water-flow) var(--water-ease),
+    --water-slow var(--water-goo) var(--water-cling),
+    --water-late calc(var(--water-goo) * 1.5) var(--water-cling),
+    --water-fast-end var(--water-flow) var(--water-ease),
+    --water-slow-end var(--water-goo) var(--water-cling);
+}
+
+.PanelViewport {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  min-height: 6rem;
+}
+
+.Panel {
+  box-sizing: border-box;
+  grid-area: 1 / 1;
+  width: 100%;
+  margin-top: 0.375rem;
+  padding-block: 0.375rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: var(--water-ink);
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: var(--water-ring-move);
+
+  &:focus-visible {
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+    z-index: 1;
+  }
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.Paragraph {
+  margin: 0;
+}
