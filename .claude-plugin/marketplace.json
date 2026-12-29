@@ -1,0 +1,12 @@
+{
+  "name": "diorama",
+  "owner": { "name": "jacogrande" },
+  "description": "UI skills that every project shares.",
+  "plugins": [
+    {
+      "name": "ui-skills",
+      "source": "./ui-skills",
+      "description": "Skills for designing and writing interfaces."
+    }
+  ]
+}

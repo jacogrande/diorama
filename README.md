@@ -24,6 +24,8 @@ and dark with the **sun/moon** button. The **Linter rules** page edits the chose
 - `storybook`: the viewer, with the component examples and demo pages that all kits share.
 - `.agents/skills/unslop-kit`: our design rules, as a skill for Codex and Claude. Claude reads it
   through a link in `.claude/skills`.
+- `ui-skills/skills/<name>`: UI skills that every project shares. See "Shared skills" below.
+- `.claude-plugin/marketplace.json`: what lets Claude Code install those skills from this repo.
 
 ## Add a kit
 
@@ -41,6 +43,35 @@ and dark with the **sun/moon** button. The **Linter rules** page edits the chose
 
 A page of the kit's own goes in `src/pages`. To show it, add a story like
 `storybook/stories/crayon.stories.tsx`, and restart Storybook.
+
+## Shared skills
+
+The skills in `ui-skills/skills` aren't for this repo alone. Claude Code installs them from here
+into every project on a machine, and fetches new versions as they are pushed to `main`.
+
+| Skill                                                              | What it does                                |
+| ------------------------------------------------------------------ | ------------------------------------------- |
+| [improve-microcopy](./ui-skills/skills/improve-microcopy/SKILL.md) | Writes and reviews the text of an interface |
+
+Set it up once on each machine:
+
+```sh
+claude plugin marketplace add jacogrande/diorama
+claude plugin install ui-skills@diorama
+```
+
+Both commands work for every project unless you pass `--scope`. Then turn on updates: run
+`/plugin`, open **Marketplaces**, choose `diorama` and enable auto-update. It is off by default for
+any marketplace that isn't Anthropic's. From then on Claude Code checks this repo a few minutes
+into a session and takes whatever has changed. `/reload-plugins` loads it into a session that is
+already running, and `claude plugin update ui-skills@diorama` fetches it at once.
+
+A skill is called by its name after the plugin's, as in `/ui-skills:improve-microcopy`, and Claude
+also picks one up by itself when its description fits the task.
+
+To add a skill, make `ui-skills/skills/<name>/SKILL.md` with a `name` and a `description` at the
+top, add a row to the table above, and run `claude plugin validate .`. Don't give the plugin a
+`version`: without one, every commit counts as a new version, so a push is all an update takes.
 
 ## Linter rules
 
