@@ -37,9 +37,11 @@ To install it, the project needs React 18 or 19, a bundler that reads CSS module
 2. Install the whole kit, or only what the task needs. Shared files come along with any one component.
 
    ```sh
-   npx shadcn@latest add @diorama/water
-   npx shadcn@latest add @diorama/water-button @diorama/water-dialog
+   bunx shadcn@latest add @diorama/water
+   bunx shadcn@latest add @diorama/water-button @diorama/water-dialog
    ```
+
+   Use the project's own runner: `npx` and `pnpm dlx` work in place of `bunx`.
 
 3. The install prints a few lines for `.oxlintrc.json`. Add them, so that the kit's linter rules run.
 

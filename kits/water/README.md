@@ -5,7 +5,7 @@ control on it is a round drop of ink that behaves as a drop does: it swells when
 ring crosses it when you press it, and it stretches thin before it gathers again.
 
 ```sh
-npx shadcn@latest add @diorama/water
+bunx shadcn@latest add @diorama/water
 ```
 
 ```tsx

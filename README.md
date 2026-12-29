@@ -9,8 +9,8 @@ A directory of design kits built on [Base UI](https://base-ui.com).
 | [water](./kits/water)       | A cool sheet where ink moves like drops of water     |
 
 ```sh
-pnpm install
-pnpm storybook   # http://localhost:6006
+bun install
+bun run storybook   # http://localhost:6006
 ```
 
 One Storybook shows every kit. In its toolbar, pick a **kit** from the menu and switch between light
@@ -44,9 +44,11 @@ for its source folder. It doesn't need Tailwind.
 2. Install a whole kit by its name, or one component as `<kit>-<component>`:
 
    ```sh
-   npx shadcn@latest add @diorama/water
-   npx shadcn@latest add @diorama/water-button
+   bunx shadcn@latest add @diorama/water
+   bunx shadcn@latest add @diorama/water-button
    ```
+
+   `npx` and `pnpm dlx` work in place of `bunx`.
 
 3. Add the lines it prints to `.oxlintrc.json`. See
    [In a project that installs a kit](#in-a-project-that-installs-a-kit).
@@ -57,7 +59,7 @@ project's root.
 
 The registry is on GitHub Pages, beside this repo's Storybook at
 <https://jacogrande.github.io/diorama>. The **Publish** workflow builds both on every push to
-`main`: `pnpm build-site` builds Storybook, then `shadcn build` writes one JSON file for each item
+`main`: `bun run build-site` builds Storybook, then `shadcn build` writes one JSON file for each item
 to `r/`. For this to work, Pages must be on in the repo's settings, with **GitHub Actions** as its
 source.
 
@@ -78,12 +80,12 @@ source.
    `@diorama/<name>`.
 2. Replace its `oxlint.json` with `{ "extends": ["../baseline/oxlint.json"] }`, so it starts from the
    baseline rules, and delete its `oxlint-plugin-baseline.mjs`.
-3. Run `pnpm install` and restart Storybook. The kit appears in the toolbar menu.
+3. Run `bun install` and restart Storybook. The kit appears in the toolbar menu.
 4. Restyle the CSS, following the `unslop-kit` skill. For dark mode, use
    `@media (prefers-color-scheme: dark)`; the viewer's mode button controls it.
-5. Run `pnpm typecheck` and `pnpm lint`. The first fails if the kit is missing a component that the
+5. Run `bun run typecheck` and `bun run lint`. The first fails if the kit is missing a component that the
    examples use.
-6. Run `pnpm registry` to write the kit's `registry.json`, which is what the shadcn CLI installs
+6. Run `bun run registry` to write the kit's `registry.json`, which is what the shadcn CLI installs
    from, and add that file to `include` in the root `registry.json`.
 
 A page of the kit's own goes in `src/pages`. To show it, add a story like
@@ -138,8 +140,8 @@ named `oxlint-plugin-<kit>.mjs`, and load it with a `./` path in `jsPlugins`. Ke
 To change a kit's rules, open **Linter rules** in Storybook and pick the kit in the toolbar. Set the
 rules you want, copy the prompt and paste it into Claude Code in this repo.
 
-After any change, run `pnpm lint`, which checks each kit's components against its own rules, and
-`pnpm registry`. If a kit extends another, `pnpm registry` also copies the inherited rules to
+After any change, run `bun run lint`, which checks each kit's components against its own rules, and
+`bun run registry`. If a kit extends another, `bun run registry` also copies the inherited rules to
 `kits/<name>/inherited`. Commit those copies, but don't edit them.
 
 ### In a project that installs a kit
@@ -161,14 +163,14 @@ shadcn CLI can't edit an existing config, so it prints the lines to add to `.oxl
 
 GitHub runs these on every pull request and on `main`. To run them yourself:
 
-| Check                  | Command                                          |
-| ---------------------- | ------------------------------------------------ |
-| Registry is up to date | `pnpm registry`, then commit any file it changes |
-| Typecheck              | `pnpm typecheck`                                 |
-| Lint                   | `pnpm lint`                                      |
-| Storybook build        | `pnpm build-storybook`                           |
-| Test install           | `pnpm test:install`                              |
-| Formatting             | `pnpm format:check`, or `pnpm format` to fix it  |
+| Check                  | Command                                               |
+| ---------------------- | ----------------------------------------------------- |
+| Registry is up to date | `bun run registry`, then commit any file it changes   |
+| Typecheck              | `bun run typecheck`                                   |
+| Lint                   | `bun run lint`                                        |
+| Storybook build        | `bun run build-storybook`                             |
+| Test install           | `bun run test:install`                                |
+| Formatting             | `bun run format:check`, or `bun run format` to fix it |
 
 The test install puts a component from each kit into an empty app and checks that the kit's linter
 rules work there. If a kit has none of the rules it tests, add a mistake that breaks one of them to

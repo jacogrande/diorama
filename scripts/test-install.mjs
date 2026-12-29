@@ -1,6 +1,6 @@
 // Installs a component from every kit into an empty app, as the shadcn CLI would, and checks that
 // the kit's linter rules came with it and work there.
-// Usage: pnpm test:install
+// Usage: bun run test:install
 import { execFile } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';

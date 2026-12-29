@@ -162,7 +162,7 @@ export function toPrompt({ kit, configs, rules, parent, settings, newRules }: Re
   }
 
   sections.push(
-    'Then run `pnpm registry`, so installs get the new rules, and `pnpm lint`. If the linter reports something, show me and suggest a fix. Don’t change a component, turn off a rule or add a disable comment to make it pass.',
+    'Then run `bun run registry`, so installs get the new rules, and `bun run lint`. If the linter reports something, show me and suggest a fix. Don’t change a component, turn off a rule or add a disable comment to make it pass.',
   );
   return `${sections.join('\n\n')}\n`;
 }
