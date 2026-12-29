@@ -1,0 +1,2645 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "items": [
+    {
+      "name": "crayon",
+      "type": "registry:item",
+      "title": "crayon kit",
+      "description": "Every component in the crayon kit.",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/accordion.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/accordion.module.css"
+        },
+        {
+          "path": "src/components/accordion.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/accordion.tsx"
+        },
+        {
+          "path": "src/components/alert-dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/alert-dialog.module.css"
+        },
+        {
+          "path": "src/components/alert-dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/alert-dialog.tsx"
+        },
+        {
+          "path": "src/components/autocomplete.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/autocomplete.module.css"
+        },
+        {
+          "path": "src/components/autocomplete.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/autocomplete.tsx"
+        },
+        {
+          "path": "src/components/avatar.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/avatar.module.css"
+        },
+        {
+          "path": "src/components/avatar.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/avatar.tsx"
+        },
+        {
+          "path": "src/components/button.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/button.module.css"
+        },
+        {
+          "path": "src/components/button.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/button.tsx"
+        },
+        {
+          "path": "src/components/checkbox-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/checkbox-group.module.css"
+        },
+        {
+          "path": "src/components/checkbox-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/checkbox-group.tsx"
+        },
+        {
+          "path": "src/components/checkbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/checkbox.module.css"
+        },
+        {
+          "path": "src/components/checkbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/checkbox.tsx"
+        },
+        {
+          "path": "src/components/collapsible.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/collapsible.module.css"
+        },
+        {
+          "path": "src/components/collapsible.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/collapsible.tsx"
+        },
+        {
+          "path": "src/components/combobox-chips.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/combobox-chips.module.css"
+        },
+        {
+          "path": "src/components/combobox.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/combobox.module.css"
+        },
+        {
+          "path": "src/components/combobox.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/combobox.tsx"
+        },
+        {
+          "path": "src/components/context-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/context-menu.module.css"
+        },
+        {
+          "path": "src/components/context-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/context-menu.tsx"
+        },
+        {
+          "path": "src/components/dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/dialog.module.css"
+        },
+        {
+          "path": "src/components/dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/dialog.tsx"
+        },
+        {
+          "path": "src/components/drawer.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/drawer.module.css"
+        },
+        {
+          "path": "src/components/drawer.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/drawer.tsx"
+        },
+        {
+          "path": "src/components/field.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/field.module.css"
+        },
+        {
+          "path": "src/components/field.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/field.tsx"
+        },
+        {
+          "path": "src/components/fieldset.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/fieldset.module.css"
+        },
+        {
+          "path": "src/components/fieldset.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/fieldset.tsx"
+        },
+        {
+          "path": "src/components/form.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/form.module.css"
+        },
+        {
+          "path": "src/components/form.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/form.tsx"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/icons.tsx"
+        },
+        {
+          "path": "src/components/input.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/input.module.css"
+        },
+        {
+          "path": "src/components/input.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/input.tsx"
+        },
+        {
+          "path": "src/components/listbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/listbox.module.css"
+        },
+        {
+          "path": "src/components/listbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/listbox.tsx"
+        },
+        {
+          "path": "src/components/menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/menu.module.css"
+        },
+        {
+          "path": "src/components/menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/menu.tsx"
+        },
+        {
+          "path": "src/components/menubar.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/menubar.module.css"
+        },
+        {
+          "path": "src/components/menubar.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/menubar.tsx"
+        },
+        {
+          "path": "src/components/meter.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/meter.module.css"
+        },
+        {
+          "path": "src/components/meter.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/meter.tsx"
+        },
+        {
+          "path": "src/components/navigation-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/navigation-menu.module.css"
+        },
+        {
+          "path": "src/components/navigation-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/navigation-menu.tsx"
+        },
+        {
+          "path": "src/components/number-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/number-field.module.css"
+        },
+        {
+          "path": "src/components/number-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/number-field.tsx"
+        },
+        {
+          "path": "src/components/otp-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/otp-field.module.css"
+        },
+        {
+          "path": "src/components/otp-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/otp-field.tsx"
+        },
+        {
+          "path": "src/components/password-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/password-field.module.css"
+        },
+        {
+          "path": "src/components/password-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/password-field.tsx"
+        },
+        {
+          "path": "src/components/picture.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/picture.module.css"
+        },
+        {
+          "path": "src/components/picture.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/picture.tsx"
+        },
+        {
+          "path": "src/components/popover.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/popover.module.css"
+        },
+        {
+          "path": "src/components/popover.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/popover.tsx"
+        },
+        {
+          "path": "src/components/preview-card.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/preview-card.module.css"
+        },
+        {
+          "path": "src/components/preview-card.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/preview-card.tsx"
+        },
+        {
+          "path": "src/components/progress.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/progress.module.css"
+        },
+        {
+          "path": "src/components/progress.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/progress.tsx"
+        },
+        {
+          "path": "src/components/radio-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/radio-group.module.css"
+        },
+        {
+          "path": "src/components/radio-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/radio-group.tsx"
+        },
+        {
+          "path": "src/components/scroll-area.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/scroll-area.module.css"
+        },
+        {
+          "path": "src/components/scroll-area.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/scroll-area.tsx"
+        },
+        {
+          "path": "src/components/select.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/select.module.css"
+        },
+        {
+          "path": "src/components/select.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/select.tsx"
+        },
+        {
+          "path": "src/components/separator.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/separator.module.css"
+        },
+        {
+          "path": "src/components/separator.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/separator.tsx"
+        },
+        {
+          "path": "src/components/slider-labeled.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/slider-labeled.module.css"
+        },
+        {
+          "path": "src/components/slider.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/slider.module.css"
+        },
+        {
+          "path": "src/components/slider.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/slider.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/switch.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/switch.module.css"
+        },
+        {
+          "path": "src/components/switch.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/switch.tsx"
+        },
+        {
+          "path": "src/components/tabs.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/tabs.module.css"
+        },
+        {
+          "path": "src/components/tabs.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/tabs.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "src/components/toast.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/toast.module.css"
+        },
+        {
+          "path": "src/components/toast.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/toast.tsx"
+        },
+        {
+          "path": "src/components/toggle-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/toggle-group.module.css"
+        },
+        {
+          "path": "src/components/toggle-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/toggle-group.tsx"
+        },
+        {
+          "path": "src/components/toggle.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/toggle.module.css"
+        },
+        {
+          "path": "src/components/toggle.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/toggle.tsx"
+        },
+        {
+          "path": "src/components/toolbar.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/toolbar.module.css"
+        },
+        {
+          "path": "src/components/toolbar.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/toolbar.tsx"
+        },
+        {
+          "path": "src/components/tooltip.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/tooltip.module.css"
+        },
+        {
+          "path": "src/components/tooltip.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/tooltip.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-accordion",
+      "type": "registry:item",
+      "title": "crayon accordion",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/accordion.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/accordion.module.css"
+        },
+        {
+          "path": "src/components/accordion.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/accordion.tsx"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/icons.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-alert-dialog",
+      "type": "registry:item",
+      "title": "crayon alert-dialog",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/alert-dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/alert-dialog.module.css"
+        },
+        {
+          "path": "src/components/alert-dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/alert-dialog.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-autocomplete",
+      "type": "registry:item",
+      "title": "crayon autocomplete",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/autocomplete.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/autocomplete.module.css"
+        },
+        {
+          "path": "src/components/autocomplete.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/autocomplete.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-avatar",
+      "type": "registry:item",
+      "title": "crayon avatar",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/avatar.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/avatar.module.css"
+        },
+        {
+          "path": "src/components/avatar.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/avatar.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-button",
+      "type": "registry:item",
+      "title": "crayon button",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/button.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/button.module.css"
+        },
+        {
+          "path": "src/components/button.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/button.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-checkbox-group",
+      "type": "registry:item",
+      "title": "crayon checkbox-group",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/checkbox-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/checkbox-group.module.css"
+        },
+        {
+          "path": "src/components/checkbox-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/checkbox-group.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-checkbox",
+      "type": "registry:item",
+      "title": "crayon checkbox",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/checkbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/checkbox.module.css"
+        },
+        {
+          "path": "src/components/checkbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/checkbox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-collapsible",
+      "type": "registry:item",
+      "title": "crayon collapsible",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/collapsible.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/collapsible.module.css"
+        },
+        {
+          "path": "src/components/collapsible.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/collapsible.tsx"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/icons.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-combobox",
+      "type": "registry:item",
+      "title": "crayon combobox",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/combobox-chips.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/combobox-chips.module.css"
+        },
+        {
+          "path": "src/components/combobox.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/combobox.module.css"
+        },
+        {
+          "path": "src/components/combobox.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/combobox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-context-menu",
+      "type": "registry:item",
+      "title": "crayon context-menu",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/context-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/context-menu.module.css"
+        },
+        {
+          "path": "src/components/context-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/context-menu.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-dialog",
+      "type": "registry:item",
+      "title": "crayon dialog",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/dialog.module.css"
+        },
+        {
+          "path": "src/components/dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/dialog.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-drawer",
+      "type": "registry:item",
+      "title": "crayon drawer",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/drawer.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/drawer.module.css"
+        },
+        {
+          "path": "src/components/drawer.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/drawer.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-field",
+      "type": "registry:item",
+      "title": "crayon field",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/field.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/field.module.css"
+        },
+        {
+          "path": "src/components/field.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-fieldset",
+      "type": "registry:item",
+      "title": "crayon fieldset",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/fieldset.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/fieldset.module.css"
+        },
+        {
+          "path": "src/components/fieldset.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/fieldset.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-form",
+      "type": "registry:item",
+      "title": "crayon form",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/form.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/form.module.css"
+        },
+        {
+          "path": "src/components/form.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/form.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-input",
+      "type": "registry:item",
+      "title": "crayon input",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/input.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/input.module.css"
+        },
+        {
+          "path": "src/components/input.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/input.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-listbox",
+      "type": "registry:item",
+      "title": "crayon listbox",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/listbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/listbox.module.css"
+        },
+        {
+          "path": "src/components/listbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/listbox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-menu",
+      "type": "registry:item",
+      "title": "crayon menu",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/menu.module.css"
+        },
+        {
+          "path": "src/components/menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/menu.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-menubar",
+      "type": "registry:item",
+      "title": "crayon menubar",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/menubar.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/menubar.module.css"
+        },
+        {
+          "path": "src/components/menubar.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/menubar.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-meter",
+      "type": "registry:item",
+      "title": "crayon meter",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/meter.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/meter.module.css"
+        },
+        {
+          "path": "src/components/meter.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/meter.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-navigation-menu",
+      "type": "registry:item",
+      "title": "crayon navigation-menu",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/navigation-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/navigation-menu.module.css"
+        },
+        {
+          "path": "src/components/navigation-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/navigation-menu.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-number-field",
+      "type": "registry:item",
+      "title": "crayon number-field",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/number-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/number-field.module.css"
+        },
+        {
+          "path": "src/components/number-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/number-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-otp-field",
+      "type": "registry:item",
+      "title": "crayon otp-field",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/otp-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/otp-field.module.css"
+        },
+        {
+          "path": "src/components/otp-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/otp-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-password-field",
+      "type": "registry:item",
+      "title": "crayon password-field",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/password-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/password-field.module.css"
+        },
+        {
+          "path": "src/components/password-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/password-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-picture",
+      "type": "registry:item",
+      "title": "crayon picture",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/picture.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/picture.module.css"
+        },
+        {
+          "path": "src/components/picture.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/picture.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-popover",
+      "type": "registry:item",
+      "title": "crayon popover",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/popover.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/popover.module.css"
+        },
+        {
+          "path": "src/components/popover.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/popover.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-preview-card",
+      "type": "registry:item",
+      "title": "crayon preview-card",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/preview-card.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/preview-card.module.css"
+        },
+        {
+          "path": "src/components/preview-card.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/preview-card.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-progress",
+      "type": "registry:item",
+      "title": "crayon progress",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/progress.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/progress.module.css"
+        },
+        {
+          "path": "src/components/progress.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/progress.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-radio-group",
+      "type": "registry:item",
+      "title": "crayon radio-group",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/radio-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/radio-group.module.css"
+        },
+        {
+          "path": "src/components/radio-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/radio-group.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-scroll-area",
+      "type": "registry:item",
+      "title": "crayon scroll-area",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/scroll-area.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/scroll-area.module.css"
+        },
+        {
+          "path": "src/components/scroll-area.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/scroll-area.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-select",
+      "type": "registry:item",
+      "title": "crayon select",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/select.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/select.module.css"
+        },
+        {
+          "path": "src/components/select.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/select.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-separator",
+      "type": "registry:item",
+      "title": "crayon separator",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/separator.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/separator.module.css"
+        },
+        {
+          "path": "src/components/separator.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/separator.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-slider",
+      "type": "registry:item",
+      "title": "crayon slider",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/slider-labeled.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/slider-labeled.module.css"
+        },
+        {
+          "path": "src/components/slider.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/slider.module.css"
+        },
+        {
+          "path": "src/components/slider.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/slider.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-switch",
+      "type": "registry:item",
+      "title": "crayon switch",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/switch.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/switch.module.css"
+        },
+        {
+          "path": "src/components/switch.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/switch.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-tabs",
+      "type": "registry:item",
+      "title": "crayon tabs",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/tabs.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/tabs.module.css"
+        },
+        {
+          "path": "src/components/tabs.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/tabs.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-toast",
+      "type": "registry:item",
+      "title": "crayon toast",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "src/components/toast.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/toast.module.css"
+        },
+        {
+          "path": "src/components/toast.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/toast.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-toggle-group",
+      "type": "registry:item",
+      "title": "crayon toggle-group",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "src/components/toggle-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/toggle-group.module.css"
+        },
+        {
+          "path": "src/components/toggle-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/toggle-group.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-toggle",
+      "type": "registry:item",
+      "title": "crayon toggle",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "src/components/toggle.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/toggle.module.css"
+        },
+        {
+          "path": "src/components/toggle.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/toggle.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-toolbar",
+      "type": "registry:item",
+      "title": "crayon toolbar",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "src/components/toolbar.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/toolbar.module.css"
+        },
+        {
+          "path": "src/components/toolbar.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/toolbar.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-tooltip",
+      "type": "registry:item",
+      "title": "crayon tooltip",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "src/components/tooltip.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/tooltip.module.css"
+        },
+        {
+          "path": "src/components/tooltip.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/tooltip.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+/* Structure from the Base UI v1.10.0 docs example "drawer/hero" (MIT, see LICENSE-base-ui). */
+.Button {
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 2.5rem;
+  padding: 0 1rem;
+  margin: 0;
+  border: none;
+  border-radius: var(--crayon-cut-button);
+  background-color: var(--crayon-paper);
+  box-shadow: 3px 4px 0 var(--crayon-slip);
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  -webkit-user-select: none;
+  user-select: none;
+  transition:
+    translate var(--crayon-quick) var(--crayon-ease),
+    box-shadow var(--crayon-quick) var(--crayon-ease),
+    background-color var(--crayon-quick) var(--crayon-ease);
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      background-color: var(--crayon-layer);
+      box-shadow: 4px 6px 0 var(--crayon-slip);
+    }
+  }
+
+  &:active:not([data-disabled]) {
+    translate: 2px 3px;
+    box-shadow: 1px 1px 0 var(--crayon-slip);
+  }
+
+  &[data-popup-open] {
+    background-color: var(--crayon-layer);
+  }
+
+  &[data-disabled] {
+    background-color: var(--crayon-off);
+    box-shadow: none;
+    color: var(--crayon-muted);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: 5px;
+  }
+}
+
+.Backdrop {
+  --backdrop-opacity: 0.6;
+  position: fixed;
+  inset: 0;
+  background-color: var(--crayon-dim);
+
+  /* iOS 26+: Ensure the backdrop covers the entire visible viewport. */
+  @supports (-webkit-touch-callout: none) {
+    position: absolute;
+    min-height: 100dvh;
+  }
+  opacity: calc(var(--backdrop-opacity) * (1 - var(--drawer-swipe-progress)));
+  transition: opacity var(--crayon-slow) var(--crayon-ease);
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    opacity: 0;
+  }
+
+  &[data-swiping] {
+    transition-duration: 0ms;
+  }
+
+  &[data-ending-style] {
+    transition-duration: calc(var(--drawer-swipe-strength) * var(--crayon-slow));
+  }
+}
+
+.Viewport {
+  --viewport-padding: 0px;
+  display: flex;
+  position: fixed;
+  inset: 0;
+  justify-content: flex-end;
+  padding: var(--viewport-padding);
+
+  @supports (-webkit-touch-callout: none) {
+    --viewport-padding: 0.625rem;
+  }
+}
+
+.Popup {
+  --bleed: 3rem;
+  box-sizing: border-box;
+  width: calc(22rem + var(--bleed));
+  max-width: calc(100% - 3rem + var(--bleed));
+  height: 100%;
+  margin-right: calc(-1 * var(--bleed));
+  padding: 2rem calc(1.5rem + var(--bleed)) 2rem 2rem;
+  border-radius: var(--crayon-cut-sheet);
+  outline: 0;
+  background-color: var(--crayon-sheet);
+  box-shadow: -8px 6px 0 var(--crayon-slip-main);
+  color: var(--crayon-ink);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: auto;
+  transform: translateX(var(--drawer-swipe-movement-x));
+  transition: transform var(--crayon-slow) var(--crayon-ease);
+  will-change: transform;
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    transform: translateX(calc(100% - var(--bleed) + var(--viewport-padding) + 10px));
+  }
+
+  &[data-ending-style] {
+    transition-duration: calc(var(--drawer-swipe-strength) * var(--crayon-slow));
+  }
+
+  @supports (-webkit-touch-callout: none) {
+    --bleed: 0px;
+    max-width: calc(100vw - 3rem);
+    margin-right: 0;
+  }
+}
+
+.Content {
+  width: 100%;
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.Title {
+  margin: 0;
+  font-family: var(--crayon-display);
+  font-size: 1.625rem;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.75rem;
+  text-wrap: balance;
+  margin-bottom: 0.375rem;
+}
+
+.Description {
+  margin: 0;
+  color: var(--crayon-muted);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.Actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}

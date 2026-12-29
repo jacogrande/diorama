@@ -1,0 +1,289 @@
+/*
+ * The text and the picture have a grid area each, so they can't touch at any window size. The text
+ * takes what it needs, and the picture gets the rest.
+ */
+.Page {
+  --size: clamp(4.5rem, min(10vw, 26vh), 12.5rem);
+  --gutter: clamp(1.5rem, 4vw, 4rem);
+  box-sizing: border-box;
+  display: grid;
+  grid-template: 'logo stage' auto 'text stage' 1fr 'next stage' auto / max-content minmax(0, 1fr);
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  background-color: var(--page);
+  color: var(--ink);
+
+  /* The picture's own colours, the same in light and dark. */
+  &[data-scene='open'] {
+    --page: #f0a81c;
+    --ink: #460205;
+    --top: #8284c4;
+    --under: #d53927;
+    --label: #460205;
+  }
+
+  &[data-scene='gather'] {
+    --page: #28717b;
+    --ink: #f2f2e5;
+    --top: #f0a81c;
+    --under: #d53927;
+    --label: #253b53;
+  }
+
+  &[data-scene='grow'] {
+    --page: #8284c4;
+    --ink: #460205;
+    --top: #199d48;
+    --under: #ebcd70;
+    --label: #460205;
+  }
+}
+
+.Logo {
+  grid-area: logo;
+  margin: 0;
+  padding: var(--gutter) 0 0 var(--gutter);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.Text {
+  grid-area: text;
+  align-self: end;
+  padding: 1.5rem 1.5rem 1.75rem var(--gutter);
+}
+
+.Headline {
+  margin: 0;
+  font-size: var(--size);
+  font-weight: 400;
+  font-variation-settings: 'opsz' 30;
+  letter-spacing: -0.06em;
+  line-height: 0.84;
+}
+
+.Word {
+  display: block;
+  white-space: nowrap;
+}
+
+.Letter {
+  display: inline-block;
+}
+
+.Spoken {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.Line {
+  max-width: 21rem;
+  margin: 1.75rem 0 0;
+  font-size: 1.25rem;
+  line-height: 1.6rem;
+  text-wrap: balance;
+}
+
+.Stage {
+  grid-area: stage;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+
+  /* Out of the flow, so the canvas can't hold the grid open when the window gets smaller. */
+  > canvas {
+    position: absolute;
+    inset: 0;
+  }
+}
+
+/* The outline is the button, so the kit's own shape steps aside. */
+.Page .Next {
+  grid-area: next;
+  position: relative;
+  width: 15.125rem;
+  height: 5.125rem;
+  margin: 0 0 var(--gutter) var(--gutter);
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--label);
+  font-size: 1.125rem;
+
+  &:hover:not([data-disabled]) {
+    background: none;
+    box-shadow: none;
+  }
+
+  &:hover .Under {
+    transform: translate(11px, 11px);
+  }
+
+  &:active:not([data-disabled]) {
+    translate: none;
+    box-shadow: none;
+
+    .Top,
+    .Label {
+      transform: translate(4px, 4px);
+    }
+  }
+
+  &:focus-visible {
+    outline-color: var(--ink);
+  }
+}
+
+.Shape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.Top,
+.Under,
+.Label {
+  transition: transform var(--crayon-quick) var(--crayon-ease);
+}
+
+.Top {
+  fill: var(--top);
+}
+
+.Under {
+  fill: var(--under);
+  transform: translate(7px, 8px);
+}
+
+.Label {
+  position: relative;
+}
+
+@media (max-width: 44rem), (max-aspect-ratio: 1/1) {
+  .Page {
+    --size: clamp(4.5rem, 15vw, 9rem);
+    grid-template: 'logo' auto 'text' auto 'next' auto 'stage' minmax(20rem, 1fr) / minmax(0, 1fr);
+  }
+
+  .Text {
+    padding-block: 2rem 1.25rem;
+  }
+
+  .Line {
+    margin-top: 1.25rem;
+    font-size: 1.125rem;
+    line-height: 1.45rem;
+  }
+
+  .Page .Next {
+    margin-bottom: 0.75rem;
+  }
+}
+
+/* The type makes the same move as the picture: it opens, gathers or grows. */
+@media (prefers-reduced-motion: no-preference) {
+  .Letter,
+  .Line,
+  .Shape,
+  .Label {
+    animation: 1.4s cubic-bezier(0.5, 1, 0.89, 1) calc(var(--index) * 0.05s) backwards paused;
+  }
+
+  .Line {
+    --index: 12;
+    transform-origin: left bottom;
+  }
+
+  .Shape {
+    --index: 15;
+    transform-origin: left center;
+  }
+
+  .Label {
+    --index: 17;
+  }
+
+  .Page[data-ready] :is(.Letter, .Line, .Shape, .Label) {
+    animation-play-state: running;
+  }
+
+  /* Each name is written out, because CSS Modules can't rename one that is in a variable. */
+  .Page[data-scene='open'] {
+    .Letter,
+    .Line,
+    .Shape,
+    .Label {
+      animation-name: open;
+    }
+
+    .Letter {
+      transform-origin: left 80%;
+    }
+  }
+
+  .Page[data-scene='gather'] {
+    .Letter,
+    .Line,
+    .Shape,
+    .Label {
+      animation-name: gather;
+    }
+
+    .Letter:nth-child(3n + 1) {
+      --from: -0.3em, 0.7em;
+      --tilt: -50deg;
+    }
+
+    .Letter:nth-child(3n + 2) {
+      --from: 0.1em, -0.9em;
+      --tilt: 40deg;
+    }
+
+    .Letter:nth-child(3n) {
+      --from: -0.2em, 1em;
+      --tilt: 70deg;
+    }
+  }
+
+  .Page[data-scene='grow'] {
+    .Letter,
+    .Line,
+    .Shape,
+    .Label {
+      animation-name: grow;
+    }
+
+    .Letter {
+      transform-origin: center 80%;
+    }
+  }
+}
+
+@keyframes open {
+  from {
+    transform: rotate(-88deg) scale(0);
+  }
+  45% {
+    transform: rotate(7deg);
+  }
+}
+
+@keyframes gather {
+  from {
+    transform: translate(var(--from, -1rem, 2rem)) rotate(var(--tilt, 0deg)) scale(0);
+  }
+}
+
+@keyframes grow {
+  from {
+    transform: scaleY(0);
+  }
+}

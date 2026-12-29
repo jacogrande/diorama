@@ -1,0 +1,6 @@
+/* The canvas fills its parent, so the parent decides where a picture may go. */
+.Picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

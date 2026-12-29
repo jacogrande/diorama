@@ -1,0 +1,129 @@
+/* Structure from the Base UI v1.10.0 docs example "number-field/hero" (MIT, see LICENSE-base-ui). */
+.Field {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 0.375rem;
+}
+
+.ScrubArea {
+  cursor: ew-resize;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.ScrubAreaCursor {
+  color: var(--crayon-ink);
+}
+
+.Label {
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  font-weight: 600;
+  cursor: ew-resize;
+}
+
+/* One strip of paper, with the buttons at its ends. */
+.Group {
+  box-sizing: border-box;
+  margin: 0;
+  border: none;
+  border-radius: var(--crayon-cut-field);
+  background-color: var(--crayon-paper);
+  box-shadow: 0 3px 0 var(--crayon-slip);
+  color: var(--crayon-ink);
+  display: flex;
+  height: 2.5rem;
+
+  &:has(.Input:focus) {
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: 5px;
+  }
+}
+
+.Input {
+  box-sizing: border-box;
+  width: 7ch;
+  height: 100%;
+  margin: 0;
+  padding: 0 0.25rem;
+  border: none;
+  background-color: transparent;
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+
+  @media (any-pointer: coarse) {
+    font-size: 1rem;
+  }
+
+  &::placeholder {
+    color: var(--crayon-muted);
+  }
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.Decrement,
+.Increment {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: var(--crayon-cut-small);
+  background-color: transparent;
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  -webkit-user-select: none;
+  user-select: none;
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      background-color: var(--crayon-layer);
+    }
+  }
+
+  &:active:not([data-disabled]) {
+    background-color: var(--crayon-sheet);
+  }
+
+  &[data-disabled] {
+    color: var(--crayon-muted);
+    text-decoration: line-through;
+  }
+
+  &:focus-visible {
+    position: relative;
+    z-index: 1;
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: -3px;
+  }
+  width: 2.5rem;
+  height: 100%;
+}
+
+.Decrement {
+  border-radius: 0.5rem 0 0 0.35rem / 0.35rem 0 0 0.5rem;
+}
+
+.Increment {
+  border-radius: 0 0.3rem 0.6rem 0 / 0 0.55rem 0.3rem 0;
+}

@@ -1,0 +1,89 @@
+/* Structure from the Base UI v1.10.0 docs example "button/hero" (MIT, see LICENSE-base-ui). */
+.Button {
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 2.5rem;
+  padding: 0 1rem;
+  margin: 0;
+  border: none;
+  border-radius: var(--crayon-cut-button);
+  background-color: var(--crayon-paper);
+  box-shadow: 3px 4px 0 var(--crayon-slip);
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  -webkit-user-select: none;
+  user-select: none;
+  transition:
+    translate var(--crayon-quick) var(--crayon-ease),
+    box-shadow var(--crayon-quick) var(--crayon-ease),
+    background-color var(--crayon-quick) var(--crayon-ease);
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      background-color: var(--crayon-layer);
+      box-shadow: 4px 6px 0 var(--crayon-slip);
+    }
+  }
+
+  &:active:not([data-disabled]) {
+    translate: 2px 3px;
+    box-shadow: 1px 1px 0 var(--crayon-slip);
+  }
+
+  &[data-popup-open] {
+    background-color: var(--crayon-layer);
+  }
+
+  &[data-disabled] {
+    background-color: var(--crayon-off);
+    box-shadow: none;
+    color: var(--crayon-muted);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: 5px;
+  }
+  background-color: var(--crayon-main);
+  box-shadow: 3px 4px 0 var(--crayon-slip-main);
+  color: var(--crayon-on-main);
+  font-weight: 600;
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      background-color: var(--crayon-main-hover);
+      box-shadow: 4px 6px 0 var(--crayon-slip-main);
+    }
+  }
+
+  &:active:not([data-disabled]) {
+    box-shadow: 1px 1px 0 var(--crayon-slip-main);
+  }
+
+  /* Every button after the main one. */
+  &[data-tone='quiet']:not([data-disabled]) {
+    background-color: var(--crayon-paper);
+    box-shadow: 3px 4px 0 var(--crayon-slip);
+    color: var(--crayon-ink);
+    font-weight: 500;
+
+    @media (hover: hover) {
+      &:hover {
+        background-color: var(--crayon-layer);
+        box-shadow: 4px 6px 0 var(--crayon-slip);
+      }
+    }
+
+    &:active {
+      box-shadow: 1px 1px 0 var(--crayon-slip);
+    }
+  }
+}

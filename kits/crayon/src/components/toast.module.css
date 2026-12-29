@@ -1,0 +1,217 @@
+/* Structure from the Base UI v1.10.0 docs example "toast/hero" (MIT, see LICENSE-base-ui). */
+.Viewport {
+  position: fixed;
+  z-index: 1;
+  top: auto;
+  right: 1rem;
+  bottom: 1rem;
+  left: auto;
+  width: calc(100vw - 2rem);
+  margin: 0 auto;
+
+  @media (min-width: 500px) {
+    right: 2rem;
+    bottom: 2rem;
+    width: 23rem;
+  }
+}
+
+/* Toasts are the one sheet cut from ink, so they stand apart from the page and every layer. */
+.Toast {
+  --gap: 0.875rem;
+  --peek: 0.75rem;
+  --scale: calc(max(0, 1 - (var(--toast-index) * 0.1)));
+  --shrink: calc(1 - var(--scale));
+  --height: var(--toast-frontmost-height, var(--toast-height));
+  --offset-y: calc(
+    var(--toast-offset-y) * -1 + (var(--toast-index) * var(--gap) * -1) +
+      var(--toast-swipe-movement-y)
+  );
+  box-sizing: border-box;
+  position: absolute;
+  z-index: calc(1000 - var(--toast-index));
+  right: 0;
+  bottom: 0;
+  left: auto;
+  width: 100%;
+  height: var(--height);
+  margin: 0;
+  border-radius: var(--crayon-cut-sheet);
+  background-color: var(--crayon-ink);
+  box-shadow: 5px 6px 0 var(--crayon-slip-main);
+  color: var(--crayon-on-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  cursor: default;
+  -webkit-user-select: none;
+  user-select: none;
+  transform: translateX(var(--toast-swipe-movement-x))
+    translateY(
+      calc(
+        var(--toast-swipe-movement-y) - (var(--toast-index) * var(--peek)) -
+          (var(--shrink) * var(--height))
+      )
+    )
+    scale(var(--scale));
+  transform-origin: bottom center;
+  transition:
+    transform var(--crayon-slow) var(--crayon-ease),
+    opacity var(--crayon-slow) var(--crayon-ease),
+    height var(--crayon-quick) var(--crayon-ease);
+
+  &[data-expanded] {
+    height: var(--toast-height);
+    transform: translateX(var(--toast-swipe-movement-x)) translateY(var(--offset-y));
+  }
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    transform: translateY(150%) rotate(3deg);
+  }
+
+  &[data-limited] {
+    opacity: 0;
+  }
+
+  &[data-ending-style] {
+    opacity: 0;
+
+    &[data-swipe-direction='up'] {
+      transform: translateY(calc(var(--toast-swipe-movement-y) - 150%));
+    }
+    &[data-swipe-direction='left'] {
+      transform: translateX(calc(var(--toast-swipe-movement-x) - 150%)) translateY(var(--offset-y));
+    }
+    &[data-swipe-direction='right'] {
+      transform: translateX(calc(var(--toast-swipe-movement-x) + 150%)) translateY(var(--offset-y));
+    }
+    &[data-swipe-direction='down'] {
+      transform: translateY(calc(var(--toast-swipe-movement-y) + 150%));
+    }
+  }
+
+  /* Keeps the stack open while the pointer crosses the gap between two toasts. */
+  &::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: calc(var(--gap) + 1px);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: 5px;
+  }
+}
+
+.Content {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.875rem 1.125rem 1rem;
+  overflow: hidden;
+  transition: opacity var(--crayon-quick) var(--crayon-ease);
+
+  &[data-behind] {
+    opacity: 0;
+  }
+
+  &[data-expanded] {
+    opacity: 1;
+  }
+}
+
+.Text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.Title {
+  margin: 0;
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+
+.Description {
+  margin: 0;
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+}
+
+/* From the "toast/hero" and "toast/undo" examples. */
+.Close,
+.UndoButton {
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 2.5rem;
+  padding: 0 1rem;
+  margin: 0;
+  border: none;
+  border-radius: var(--crayon-cut-button);
+  background-color: var(--crayon-paper);
+  box-shadow: 3px 4px 0 var(--crayon-slip);
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  -webkit-user-select: none;
+  user-select: none;
+  transition:
+    translate var(--crayon-quick) var(--crayon-ease),
+    box-shadow var(--crayon-quick) var(--crayon-ease),
+    background-color var(--crayon-quick) var(--crayon-ease);
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      background-color: var(--crayon-layer);
+      box-shadow: 4px 6px 0 var(--crayon-slip);
+    }
+  }
+
+  &:active:not([data-disabled]) {
+    translate: 2px 3px;
+    box-shadow: 1px 1px 0 var(--crayon-slip);
+  }
+
+  &[data-popup-open] {
+    background-color: var(--crayon-layer);
+  }
+
+  &[data-disabled] {
+    background-color: var(--crayon-off);
+    box-shadow: none;
+    color: var(--crayon-muted);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: 5px;
+  }
+  box-shadow: 3px 4px 0 var(--crayon-slip-main);
+
+  &:focus-visible {
+    outline-color: var(--crayon-on-ink);
+  }
+}

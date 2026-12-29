@@ -1,0 +1,55 @@
+/* Structure from the Base UI v1.10.0 docs example "slider/hero" (MIT, see LICENSE-base-ui). */
+.Control {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  width: 16rem;
+  padding-block: 0.875rem;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.Track {
+  width: 100%;
+  height: 0.75rem;
+  border-radius: var(--crayon-cut-small);
+  background-color: var(--crayon-paper);
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.Indicator {
+  -webkit-user-select: none;
+  user-select: none;
+
+  /* Wax runs a little over the edges of the track. The thumb covers its end. */
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -3px 0 -3px -2px;
+    background: var(--crayon-wax-ticks) left center / 160px 100% repeat-x var(--crayon-wax);
+    mask: var(--crayon-wax-bar) left / 160px 100% repeat-x;
+  }
+}
+
+.Thumb {
+  box-sizing: border-box;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 100%;
+  background-color: var(--crayon-ink);
+  box-shadow: 2px 3px 0 var(--crayon-slip-main);
+  -webkit-user-select: none;
+  user-select: none;
+
+  &[data-disabled] {
+    background-color: var(--crayon-off-mark);
+    box-shadow: none;
+  }
+
+  &:has(:focus-visible) {
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: 5px;
+  }
+}

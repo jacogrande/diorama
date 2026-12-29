@@ -1,0 +1,103 @@
+/* Structure from the Base UI v1.10.0 docs example "collapsible/hero" (MIT, see LICENSE-base-ui). */
+.Collapsible {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 14rem;
+  min-height: 10rem;
+  color: var(--crayon-ink);
+}
+
+.Icon {
+  transition: transform var(--crayon-quick) var(--crayon-ease);
+}
+
+.Trigger {
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 2.5rem;
+  padding: 0 1rem;
+  margin: 0;
+  border: none;
+  border-radius: var(--crayon-cut-button);
+  background-color: var(--crayon-paper);
+  box-shadow: 3px 4px 0 var(--crayon-slip);
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  -webkit-user-select: none;
+  user-select: none;
+  transition:
+    translate var(--crayon-quick) var(--crayon-ease),
+    box-shadow var(--crayon-quick) var(--crayon-ease),
+    background-color var(--crayon-quick) var(--crayon-ease);
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      background-color: var(--crayon-layer);
+      box-shadow: 4px 6px 0 var(--crayon-slip);
+    }
+  }
+
+  &:active:not([data-disabled]) {
+    translate: 2px 3px;
+    box-shadow: 1px 1px 0 var(--crayon-slip);
+  }
+
+  &[data-popup-open] {
+    background-color: var(--crayon-layer);
+  }
+
+  &[data-disabled] {
+    background-color: var(--crayon-off);
+    box-shadow: none;
+    color: var(--crayon-muted);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: 5px;
+  }
+  justify-content: space-between;
+
+  &[data-panel-open] .Icon {
+    transform: rotate(90deg);
+  }
+}
+
+.Panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  height: var(--collapsible-panel-height);
+  overflow: hidden;
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  transition: height var(--crayon-slow) var(--crayon-ease);
+
+  &[hidden]:not([hidden='until-found']) {
+    display: none;
+  }
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    height: 0;
+  }
+}
+
+.Content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 1rem 0.5rem;
+}

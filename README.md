@@ -5,6 +5,7 @@ A directory of design kits built on [Base UI](https://base-ui.com).
 | Kit                         | What it is                                           |
 | --------------------------- | ---------------------------------------------------- |
 | [baseline](./kits/baseline) | Base UI with the stock styles from its docs examples |
+| [crayon](./kits/crayon)     | Cut paper and wax crayon, with animated pictures     |
 
 ```sh
 pnpm install
@@ -17,6 +18,7 @@ and dark with the **sun/moon** button. The **Linter rules** page edits the chose
 ## Layout
 
 - `kits/<name>/src/components`: a kit's components and styles.
+- `kits/<name>/src/pages`: pages that only this kit has. Optional, and they don't install with it.
 - `kits/<name>/oxlint.json`: the linter rules that install with the kit.
 - `storybook`: the viewer, with the component examples and demo pages that all kits share.
 - `.agents/skills/unslop-kit`: our design rules, as a skill for Codex and Claude. Claude reads it
@@ -35,6 +37,9 @@ and dark with the **sun/moon** button. The **Linter rules** page edits the chose
    examples use.
 6. Run `pnpm registry` to write the kit's `registry.json`, which is what the shadcn CLI installs
    from, and add that file to `include` in the root `registry.json`.
+
+A page of the kit's own goes in `src/pages`. To show it, add a story like
+`storybook/stories/crayon.stories.tsx`, and restart Storybook.
 
 ## Linter rules
 

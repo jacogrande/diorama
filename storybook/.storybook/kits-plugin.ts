@@ -12,21 +12,32 @@ export function findKits() {
     .sort();
 }
 
-/** Every example and demo page, as a path without its extension, like `examples/select/hero`. */
-function findPages() {
-  return ['examples', 'demos'].flatMap((folder) =>
-    fs
-      .readdirSync(path.join(viewer, folder), { recursive: true, encoding: 'utf8' })
-      .filter((file) => file.endsWith('.tsx'))
-      .map((file) => path.posix.join(folder, file.split(path.sep).join('/').slice(0, -4))),
-  );
+/** Every page in a folder, as a path without its extension, like `examples/select/hero`. */
+function findPages(root: string, folder: string) {
+  if (!fs.existsSync(path.join(root, folder))) return [];
+  return fs
+    .readdirSync(path.join(root, folder), { recursive: true, encoding: 'utf8' })
+    .filter((file) => file.endsWith('.tsx'))
+    .map((file) => path.posix.join(folder, file.split(path.sep).join('/').slice(0, -4)));
+}
+
+/** The examples and demos that all kits share, then the kit's own `src/pages`. Name to file. */
+function findKitPages(kit: string) {
+  const own = path.join(kitsDir, kit, 'src');
+  return [
+    ...['examples', 'demos'].flatMap((folder) =>
+      findPages(viewer, folder).map((page) => [page, path.join(viewer, page)]),
+    ),
+    ...findPages(own, 'pages').map((page) => [page, path.join(own, page)]),
+  ];
 }
 
 /**
  * Lets one set of examples run against every kit.
  *
  * `virtual:kits` exports each page once per kit, loaded as `page.tsx?kit=<name>`. Inside such a
- * page, `@kit/select` resolves to that kit's `select.tsx`.
+ * page, `@kit/select` resolves to that kit's `select.tsx`. A kit can also have pages of its own, in
+ * `kits/<name>/src/pages`.
  */
 export function kitsPlugin(): Plugin {
   const virtualId = '\0virtual:kits';
@@ -64,8 +75,8 @@ export function kitsPlugin(): Plugin {
     load(id) {
       if (id !== virtualId) return null;
       const kits = findKits().map((kit) => {
-        const pages = findPages().map((page) => {
-          const file = JSON.stringify(`${path.join(viewer, page)}.tsx?kit=${kit}`);
+        const pages = findKitPages(kit).map(([page, source]) => {
+          const file = JSON.stringify(`${source}.tsx?kit=${kit}`);
           return `${JSON.stringify(page)}: () => import(${file})`;
         });
         return `${JSON.stringify(kit)}: {\n${pages.join(',\n')}\n}`;

@@ -1,0 +1,129 @@
+/* Structure from the Base UI v1.10.0 docs example "toolbar/hero" (MIT, see LICENSE-base-ui). */
+.Toolbar {
+  box-sizing: border-box;
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border-radius: var(--crayon-cut-field);
+  background-color: var(--crayon-paper);
+  align-items: center;
+  width: 40rem;
+}
+
+.Group {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.Button {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: var(--crayon-cut-small);
+  background-color: transparent;
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  -webkit-user-select: none;
+  user-select: none;
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      background-color: var(--crayon-layer);
+    }
+  }
+
+  &:active:not([data-disabled]) {
+    background-color: var(--crayon-sheet);
+  }
+
+  &[data-disabled] {
+    color: var(--crayon-muted);
+    text-decoration: line-through;
+  }
+
+  &:focus-visible {
+    position: relative;
+    z-index: 1;
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: -3px;
+  }
+  gap: 0.5rem;
+  min-width: 2.25rem;
+  height: 2.25rem;
+  white-space: nowrap;
+
+  &[aria-pressed] {
+    padding: 0 0.75rem;
+  }
+
+  &[data-pressed]:not([data-disabled], [role='combobox']) {
+    position: relative;
+    isolation: isolate;
+    background-color: transparent;
+    color: var(--crayon-on-main);
+
+    /* On means coloured in. */
+    &::before {
+      content: '';
+      position: absolute;
+      z-index: -1;
+      inset: -1px;
+      background-color: var(--crayon-main);
+      mask: var(--crayon-wax-box) center / 100% 100% no-repeat;
+    }
+  }
+
+  &[role='combobox'] {
+    justify-content: space-between;
+    min-width: 8rem;
+    padding: 0 0.625rem;
+
+    &[data-popup-open] {
+      background-color: var(--crayon-layer);
+    }
+  }
+}
+
+.Separator {
+  width: 2px;
+  height: 1.25rem;
+  margin: 0.25rem;
+  border-radius: 1px;
+  background-color: var(--crayon-ink);
+}
+
+.Link {
+  flex: 0 0 auto;
+  align-self: center;
+  margin-inline: auto 0.875rem;
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  color: var(--crayon-ink);
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+
+  @media (hover: hover) {
+    &:hover {
+      text-decoration-color: var(--crayon-wax);
+      text-decoration-thickness: 4px;
+    }
+  }
+
+  &:focus-visible {
+    border-radius: var(--crayon-cut-small);
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: 2px;
+  }
+}

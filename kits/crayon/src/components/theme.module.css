@@ -1,0 +1,103 @@
+/*
+ * The crayon box: every colour, cut, slip and timing in the kit. styled.tsx loads it, so it comes
+ * with every component.
+ */
+:root {
+  color-scheme: light dark;
+
+  --crayon-text: 'Inter Variable', sans-serif;
+  --crayon-display: 'Newsreader Variable', serif;
+
+  /* The page is one crayon and the writing is another. Dark mode swaps the two. */
+  --crayon-page: #f0a81c;
+  --crayon-ink: #460205;
+  --crayon-on-ink: #f2f2e5;
+  --crayon-muted: color-mix(in oklab, var(--crayon-ink) 80%, transparent);
+
+  /* Sheets of paper, by what they are for: things you use, menus and hover, dialogs. */
+  --crayon-paper: #f2f2e5;
+  --crayon-layer: #b9e2e6;
+  --crayon-sheet: #ebcd70;
+  --crayon-off: color-mix(in oklab, var(--crayon-ink) 14%, transparent);
+  --crayon-off-mark: color-mix(in oklab, var(--crayon-ink) 45%, transparent);
+
+  --crayon-main: #116048;
+  --crayon-main-hover: #0c4e3a;
+  --crayon-on-main: #f2f2e5;
+  --crayon-ring: #116048;
+  --crayon-dim: #460205;
+
+  /* The crayon red, a shade darker so small text on it is easy to read. */
+  --crayon-danger: #bd2d1c;
+  --crayon-on-danger: #f2f2e5;
+
+  /* The second sheet, which slips out from behind anything that lifts or presses. */
+  --crayon-slip: #460205;
+  --crayon-slip-main: #d53927;
+
+  /* Corners cut by hand, so no two on a piece match. */
+  --crayon-cut-button: 1.1rem 0.8rem 1.25rem 0.7rem / 0.9rem 1.2rem 0.8rem 1.1rem;
+  --crayon-cut-field: 0.5rem 0.3rem 0.6rem 0.35rem / 0.35rem 0.55rem 0.3rem 0.5rem;
+  --crayon-cut-sheet: 1.1rem 0.6rem 1.3rem 0.7rem / 0.7rem 1.2rem 0.6rem 1.1rem;
+  --crayon-cut-small: 0.35rem 0.2rem 0.4rem 0.25rem / 0.25rem 0.4rem 0.2rem 0.35rem;
+
+  --crayon-quick: 120ms;
+  --crayon-slow: 240ms;
+  --crayon-ease: cubic-bezier(0.5, 1, 0.89, 1);
+
+  /* Wax, for what has been coloured in. Shapes are masks, so any colour can fill them. */
+  --crayon-wax: #d53927;
+  --crayon-wax-ticks: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='20' viewBox='0 0 160 20'%3E%3Cpath d='M3 5.6l8.4 -1.4M10.7 8.1l5.1 -1.4M15.5 5.9l5.1 -0.4M20.4 10.5l10.1 -1.1M29.2 8.3l6.4 -1.2M39 9.2l11 -0.1M47.5 8.1l4.7 -0.8M56.2 5.2l5.1 1.4M63.7 9.9l5 -1.5M71.1 12.8l10.8 0.6M80.4 6.5l6.6 0.9M88.6 8l9.5 -0.9M99.9 12.7l10.9 1M112 7l9.2 0.1M120.8 5.3l4.2 -0.7M126.4 13.6l8.8 -0.2M138 13.6l10.9 -0.4' fill='none' stroke='%23F0A81C' stroke-width='1.6'/%3E%3C/svg%3E");
+  --crayon-wax-bar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='20' preserveAspectRatio='none' viewBox='0 0 160 20'%3E%3Cpath d='M0 1.8L3 1.1L5.9 2.9L8.9 0.9L11.9 2.5L14.8 1.9L17.8 0.8L20.7 2.4L23.7 0.7L26.7 2.2L29.6 0.9L32.6 0.9L35.6 2.1L38.5 3.6L41.5 1L44.4 1.4L47.4 2.9L50.4 4L53.3 2.7L56.3 2L59.3 4.1L62.2 0.8L65.2 3.7L68.1 1.6L71.1 1.1L74.1 1L77 1.7L80 3.5L83 1.3L85.9 2.7L88.9 2.9L91.9 1.9L94.8 2.6L97.8 0.8L100.7 0.8L103.7 1.3L106.7 3L109.6 2.1L112.6 1.7L115.6 2.7L118.5 2.2L121.5 1.7L124.4 3.5L127.4 3.1L130.4 1.5L133.3 2.7L136.3 2.5L139.3 3.8L142.2 3.2L145.2 1.6L148.1 4.1L151.1 1L154.1 2.1L157 3.3L160 1.8L160 17.6L157 17.1L154.1 17.3L151.1 15.8L148.1 16.7L145.2 17.9L142.2 17.5L139.3 16.6L136.3 16.6L133.3 16.4L130.4 16.3L127.4 19.2L124.4 19L121.5 17.1L118.5 17.3L115.6 16.8L112.6 18.9L109.6 18.7L106.7 19L103.7 17.8L100.7 17.4L97.8 16.1L94.8 18.9L91.9 17.2L88.9 16.7L85.9 16.3L83 18.6L80 16L77 16.2L74.1 16.4L71.1 17.5L68.1 15.9L65.2 18.2L62.2 17.2L59.3 16.8L56.3 18.8L53.3 19.4L50.4 18.1L47.4 18.3L44.4 16L41.5 18.2L38.5 17.5L35.6 19.2L32.6 18.8L29.6 17.4L26.7 17.9L23.7 17.9L20.7 18.3L17.8 16.9L14.8 19L11.9 17.9L8.9 18.6L5.9 18.2L3 15.9L0 17.6z'/%3E%3C/svg%3E");
+  --crayon-wax-end: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='20' preserveAspectRatio='none' viewBox='0 0 10 20'%3E%3Cpath d='M0 1.8L7.3 2.5L6.2 3.8L5.6 5L6.4 6.2L7 7.5L4 8.8L8.7 10L7.8 11.2L8 12.5L7.3 13.8L4.9 15L4.7 16.2L2.9 17.5L0 16.8z'/%3E%3C/svg%3E");
+  --crayon-wax-box: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' preserveAspectRatio='none' viewBox='0 0 28 28'%3E%3Cpath d='M1.6 5.3L2.2 24L8 4.4L8 24.1L13.1 1.2L13.6 24.9L18.5 3.2L18.6 22.6L23.8 1.2L24.5 25.1' fill='none' stroke='%23000' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E");
+
+  @media (prefers-color-scheme: dark) {
+    --crayon-page: #460205;
+    --crayon-ink: #f2f2e5;
+    --crayon-on-ink: #460205;
+    --crayon-muted: color-mix(in oklab, var(--crayon-ink) 92%, transparent);
+
+    --crayon-paper: #116048;
+    --crayon-layer: #28717b;
+    --crayon-sheet: #253b53;
+    --crayon-off: color-mix(in oklab, var(--crayon-ink) 18%, transparent);
+
+    --crayon-main: #f0a81c;
+    --crayon-main-hover: #ebcd70;
+    --crayon-on-main: #460205;
+    --crayon-ring: #f2f2e5;
+    --crayon-dim: #1a0102;
+
+    --crayon-slip: #4bbda5;
+
+    --crayon-wax: #f06004;
+    --crayon-wax-ticks: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='20' viewBox='0 0 160 20'%3E%3Cpath d='M3 5.6l8.4 -1.4M10.7 8.1l5.1 -1.4M15.5 5.9l5.1 -0.4M20.4 10.5l10.1 -1.1M29.2 8.3l6.4 -1.2M39 9.2l11 -0.1M47.5 8.1l4.7 -0.8M56.2 5.2l5.1 1.4M63.7 9.9l5 -1.5M71.1 12.8l10.8 0.6M80.4 6.5l6.6 0.9M88.6 8l9.5 -0.9M99.9 12.7l10.9 1M112 7l9.2 0.1M120.8 5.3l4.2 -0.7M126.4 13.6l8.8 -0.2M138 13.6l10.9 -0.4' fill='none' stroke='%23F0A81C' stroke-width='1.6'/%3E%3C/svg%3E");
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    --crayon-quick: 0ms;
+    --crayon-slow: 0ms;
+  }
+}
+
+body {
+  background-color: var(--crayon-page);
+  color: var(--crayon-ink);
+  caret-color: var(--crayon-wax);
+  font-family: var(--crayon-text);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+h1,
+h2 {
+  font-family: var(--crayon-display);
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+::selection {
+  background-color: var(--crayon-main);
+  color: var(--crayon-on-main);
+}

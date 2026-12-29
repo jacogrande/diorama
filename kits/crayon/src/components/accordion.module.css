@@ -1,0 +1,100 @@
+/* Structure from the Base UI v1.10.0 docs example "accordion/hero" (MIT, see LICENSE-base-ui). */
+.Accordion {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  width: 100%;
+  max-width: 22rem;
+  color: var(--crayon-ink);
+}
+
+/* Each item is its own strip of paper. */
+.Item {
+  border-radius: var(--crayon-cut-field);
+  background-color: var(--crayon-paper);
+
+  &:nth-child(even) {
+    border-radius: var(--crayon-cut-sheet);
+  }
+}
+
+.Header {
+  margin: 0;
+}
+
+.Trigger {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: inherit;
+  background-color: transparent;
+  color: inherit;
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  font-weight: 600;
+  text-align: start;
+  -webkit-user-select: none;
+  user-select: none;
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      background-color: var(--crayon-layer);
+    }
+  }
+
+  &:focus-visible {
+    position: relative;
+    z-index: 1;
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: -3px;
+  }
+
+  &[data-disabled] {
+    color: var(--crayon-muted);
+    text-decoration: line-through;
+  }
+}
+
+.Item:nth-child(n) > .Header {
+  border-radius: inherit;
+}
+
+.Icon {
+  flex-shrink: 0;
+  transition: transform var(--crayon-quick) var(--crayon-ease);
+
+  [data-panel-open] > & {
+    transform: rotate(45deg);
+  }
+}
+
+.Panel {
+  box-sizing: border-box;
+  height: var(--accordion-panel-height);
+  overflow: hidden;
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+  transition: height var(--crayon-slow) var(--crayon-ease);
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    height: 0;
+  }
+}
+
+.Content {
+  padding: 0.25rem 1rem 1rem;
+}
