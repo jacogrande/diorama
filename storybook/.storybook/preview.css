@@ -10,9 +10,14 @@ body {
 }
 
 @media (prefers-color-scheme: dark) {
-  body,
-  .docs-story {
+  body {
     background: oklch(14.5% 0 0deg);
     color: white;
   }
+}
+
+/* On a docs page, a story's card has the page colours of the chosen kit. mode.ts sets these. */
+.docs-story {
+  background: var(--viewer-page, transparent);
+  color: var(--viewer-text, inherit);
 }
