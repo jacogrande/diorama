@@ -3,3 +3,6 @@ storybook-static
 dist
 .DS_Store
 *.log
+
+# Vercetti may not be passed on in public (Licence Amicale), so its files stay out of the repo.
+kits/water/src/pages/faces/vercetti-*

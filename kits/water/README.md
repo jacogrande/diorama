@@ -72,10 +72,10 @@ import { Button } from '@diorama/water';
   `data-tone="quiet"` for the rest, and `data-color="red"` for one that deletes. In an alert dialog,
   the red button that goes through with it is the filled one.
 
-Three pages in Storybook belong to this kit. **Motion**, `src/pages/motion.tsx`, has each of these
+Four pages in Storybook belong to this kit. **Motion**, `src/pages/motion.tsx`, has each of these
 to try. **States**, `src/pages/states.tsx`, shows what the component examples leave out: disabled,
 wrong, waiting, and the kinds of toast. **Icons**, `src/pages/icon-set.tsx`, has the whole set, and
-lets you draw the icons and turn one into another.
+lets you draw the icons and turn one into another. **Fonts**, `src/pages/fonts.tsx`, sets the faces and pairs that could replace Uncut Sans, and lets you try one across the kit. Most load from Google Fonts while that page is open. Three are files in `src/pages/faces`, each beside its licence. Vercetti's licence doesn't let it be passed on in public, so git ignores its file, and the page says where to get it when the file is missing.
 
 ## Colour and type
 

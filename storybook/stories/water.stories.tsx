@@ -11,3 +11,4 @@ export default {
 export const Motion = page('pages/motion');
 export const States = page('pages/states');
 export const Icons = page('pages/icon-set');
+export const Fonts = page('pages/fonts');
