@@ -183,7 +183,7 @@ these as a fault by itself:
   user and leave it alone unless they ask.
 - `storybook/.storybook/preview.css` sets the system font and the page background. Set the kit's own
   typeface in the kit, or it will show the system one.
-- `pnpm registry` adds a shared file to a single component's install only if that component's `.tsx`
+- `bun run registry` adds a shared file to a single component's install only if that component's `.tsx`
   imports it with `from './file'`. It doesn't follow `import './file.css'` or CSS `@import`. After
   adding a shared colour or type file, check that `registry.json` lists it for each component.
 

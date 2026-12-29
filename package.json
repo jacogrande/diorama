@@ -1,12 +1,20 @@
 {
   "name": "diorama",
   "private": true,
-  "packageManager": "pnpm@10.12.2",
+  "packageManager": "bun@1.4.2",
+  "workspaces": [
+    "kits/*",
+    "storybook"
+  ],
+  "trustedDependencies": [
+    "esbuild"
+  ],
   "scripts": {
-    "storybook": "pnpm --filter @diorama/storybook dev",
-    "build-storybook": "pnpm --filter @diorama/storybook build",
-    "lint": "pnpm -r lint",
-    "typecheck": "pnpm -r typecheck",
+    "storybook": "bun run --filter @diorama/storybook dev",
+    "build-storybook": "bun run --filter @diorama/storybook build",
+    "build-site": "bun run build-storybook && shadcn build --output storybook/storybook-static/r",
+    "lint": "bun run --filter './kits/*' lint",
+    "typecheck": "bun run --filter './kits/*' --filter ./storybook typecheck",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test:install": "node scripts/test-install.mjs",

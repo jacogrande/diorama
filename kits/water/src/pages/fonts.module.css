@@ -1,0 +1,109 @@
+/* One face: what it is on the left, and the same sample set in it on the right. */
+.Face {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  gap: 1.25rem 2.5rem;
+  padding: 1.5rem 0 2.25rem;
+  border-top: 1px solid var(--water-rule);
+
+  &:first-of-type {
+    border-top-color: var(--water-ink);
+  }
+
+  @media (max-width: 52rem) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.About {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.Name {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  letter-spacing: 0;
+}
+
+.Note {
+  margin: 0 0 0.5rem;
+  color: var(--water-dim);
+  text-wrap: pretty;
+}
+
+/* Everything in here is set in the face on show. The kit's own controls follow --water-font. */
+.Sample {
+  font-family: var(--water-font);
+  /* A face with one weight is shown as it is, and not thickened by the browser. */
+  font-synthesis-weight: none;
+}
+
+.Absent {
+  max-width: 34rem;
+  margin: 0;
+  color: var(--water-dim);
+
+  code {
+    color: var(--water-ink);
+    font-family: inherit;
+    overflow-wrap: anywhere;
+  }
+}
+
+.Headline {
+  max-width: 16em;
+  margin: 0;
+  font-family: var(--heading-font);
+  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+  font-weight: var(--heading-weight);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.Body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 3rem;
+  margin-top: 1.5rem;
+}
+
+.Reading {
+  flex: 1 1 18rem;
+  max-width: 26rem;
+}
+
+.Text {
+  margin: 0;
+  color: var(--water-dim);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  text-wrap: pretty;
+}
+
+/* The letters and numbers that are easiest to mistake for one another. */
+.Glyphs {
+  margin: 1rem 0 0;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 2rem;
+}
+
+.Controls {
+  display: flex;
+  flex: 0 1 16rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.Buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

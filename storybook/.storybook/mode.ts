@@ -34,6 +34,12 @@ function apply() {
       // Stylesheets from other origins can't be read.
     }
   }
+  // A kit colours the page through `body`, but a docs page covers that with Storybook's own
+  // background. So the kit's page colours are copied to variables, and preview.css gives them to
+  // each story's card on a docs page.
+  const page = getComputedStyle(document.body);
+  document.documentElement.style.setProperty('--viewer-page', page.backgroundColor);
+  document.documentElement.style.setProperty('--viewer-text', page.color);
 }
 
 export function setMode(mode: Mode) {

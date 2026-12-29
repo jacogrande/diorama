@@ -1,6 +1,6 @@
 // Writes kits/<kit>/registry.json: one item for the whole kit and one per component. Every item also
 // installs the kit's linter rules.
-// Usage: pnpm registry
+// Usage: bun run registry
 import fs from 'node:fs';
 import path from 'node:path';
 

@@ -1,0 +1,138 @@
+/* Structure from the Base UI v1.10.0 docs example "accordion/hero" (MIT, see LICENSE-base-ui). */
+
+/*
+ * A ruled list: one ink rule at the head, then a hairline under each item. It has a width of its
+ * own, a measure for the answers to be read at, so that opening an item never changes how wide the
+ * list is. In a narrower place it takes the width there is.
+ */
+.Accordion {
+  --water-mark: 1.5rem;
+  box-sizing: border-box;
+  display: flex;
+  width: 24rem;
+  max-width: 100%;
+  flex-direction: column;
+  border-top: 1px solid var(--water-ink);
+  color: var(--water-ink);
+}
+
+.Item {
+  border-bottom: 1px solid var(--water-rule);
+}
+
+.Header {
+  margin: 0;
+}
+
+.Trigger {
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  margin: 0;
+  border: none;
+  border-radius: 0.25rem;
+  background-color: transparent;
+  color: var(--water-ink);
+  font-family: var(--water-font);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  text-align: left;
+  text-wrap: balance;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: var(--water-ring-move);
+
+  &[data-disabled] {
+    color: var(--water-faint);
+    cursor: default;
+  }
+
+  &:focus-visible {
+    position: relative;
+    z-index: 1;
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+}
+
+/*
+ * The mark at the end of a row is a plus, and while the panel is open the upright of the plus
+ * shrinks away and leaves a minus. The mark stays the colour of ink on a pale ground the whole
+ * time, so that you can see it change. Point at the row and a drop of wash fills in behind it.
+ */
+.Icon {
+  box-sizing: content-box;
+  flex-shrink: 0;
+  padding: calc((var(--water-mark) - 1rem) / 2);
+  border-radius: 100%;
+  color: var(--water-dim);
+  transition:
+    background-color var(--water-quick) linear,
+    color var(--water-quick) linear;
+
+  [data-panel-open] > & {
+    color: var(--water-ink);
+  }
+
+  @media (hover: hover) {
+    :hover:not([data-disabled]) > & {
+      background-color: var(--water-wash-strong);
+      color: var(--water-ink);
+    }
+  }
+
+  [data-disabled] > & {
+    color: var(--water-faint);
+  }
+}
+
+/*
+ * The panel opens at the speed of any other change of size, and closes a little faster. The words
+ * in it come up with it: they start a little high and clear, and settle as the panel reaches its
+ * height, so the text isn't simply uncovered.
+ */
+.Panel {
+  box-sizing: border-box;
+  height: var(--accordion-panel-height);
+  overflow: hidden;
+  color: var(--water-dim);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  transition: height var(--water-flow) var(--water-ease);
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    height: 0;
+  }
+
+  &[data-ending-style] {
+    transition-duration: var(--water-exit);
+  }
+}
+
+/* The answer keeps clear of the column the marks are in, so its right edge lines up with the titles'. */
+.Content {
+  padding: 0 calc(var(--water-mark) + 1rem) 0.75rem 0;
+  text-wrap: pretty;
+  transition:
+    opacity var(--water-flow) linear,
+    translate var(--water-flow) var(--water-ease);
+
+  [data-starting-style] > &,
+  [data-ending-style] > & {
+    opacity: 0;
+    translate: 0 -0.375rem;
+  }
+
+  [data-ending-style] > & {
+    transition-duration: var(--water-exit);
+  }
+}

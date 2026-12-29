@@ -1,0 +1,9 @@
+{
+  "$schema": "../../node_modules/oxlint/configuration_schema.json",
+  "extends": ["./oxlint.json"],
+  "settings": {
+    "outtrue": {
+      "primitives": "src/components"
+    }
+  }
+}

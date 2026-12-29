@@ -1,0 +1,85 @@
+/* Structure from the Base UI v1.10.0 docs example "slider/hero" (MIT, see LICENSE-base-ui). */
+.Control {
+  cursor: pointer;
+
+  &[data-disabled],
+  &:disabled,
+  &:has([data-disabled]) {
+    cursor: default;
+  }
+
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  width: 14rem;
+  padding-block: 0.75rem;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* The same channel as a meter, with ink in it up to a drop that you can move. */
+.Track {
+  width: 100%;
+  height: var(--water-channel);
+  border-radius: calc(var(--water-channel) / 2);
+  background-color: var(--water-wash-strong);
+  -webkit-user-select: none;
+  user-select: none;
+
+  &[data-disabled] {
+    background-color: var(--water-wash);
+  }
+}
+
+.Indicator {
+  border-radius: calc(var(--water-channel) / 2);
+  background-color: var(--water-ink);
+  -webkit-user-select: none;
+  user-select: none;
+
+  &[data-disabled] {
+    background-color: var(--water-faint);
+  }
+}
+
+.Thumb {
+  box-sizing: border-box;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 100%;
+
+  /* A finger needs more to aim at. */
+  @media (any-pointer: coarse) {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+  background-color: var(--water-ink);
+  -webkit-user-select: none;
+  user-select: none;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    scale var(--water-flow) var(--water-ease),
+    var(--water-ring-move);
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      scale: 1.15;
+    }
+  }
+
+  /* While it is held, the drop swells. */
+  &[data-dragging] {
+    scale: 1.35;
+  }
+
+  &[data-disabled] {
+    background-color: var(--water-faint);
+  }
+
+  &:has(:focus-visible) {
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+}

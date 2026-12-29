@@ -1,0 +1,62 @@
+/* Structure from the Base UI v1.10.0 docs example "context-menu/hero" (MIT, see LICENSE-base-ui). */
+.Trigger {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 16rem;
+  aspect-ratio: 5 / 3;
+  outline: 0;
+  border: 1px dashed var(--water-bound);
+  border-radius: var(--water-sheet-round);
+  background-color: transparent;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: var(--water-dim);
+  -webkit-user-select: none;
+  user-select: none;
+  transition:
+    border-color var(--water-quick) linear,
+    color var(--water-quick) linear;
+
+  &[data-popup-open] {
+    border-color: var(--water-ink);
+    color: var(--water-ink);
+  }
+}
+
+.Positioner {
+  outline: 0;
+}
+
+.Popup {
+  composes: sheet pool from './theme.module.css';
+  padding-block: 0.25rem;
+}
+
+.Item {
+  composes: row from './theme.module.css';
+  display: flex;
+  align-items: center;
+}
+
+.Separator {
+  margin-block: 0.25rem;
+  height: 1px;
+  background-color: var(--water-rule);
+}
+
+/* From the "context-menu/submenu" example. */
+.SubmenuPopup {
+  composes: sheet pool from './theme.module.css';
+  padding-block: 0.25rem;
+}
+
+.SubmenuTrigger {
+  composes: row from './theme.module.css';
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}

@@ -1,0 +1,117 @@
+/* Structure from the Base UI v1.10.0 docs example "collapsible/hero" (MIT, see LICENSE-base-ui). */
+.Collapsible {
+  display: flex;
+  width: 12rem;
+  min-height: 9rem;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--water-ink);
+}
+
+.Icon {
+  box-sizing: content-box;
+  flex-shrink: 0;
+  padding: 0.25rem;
+  border-radius: 100%;
+  color: var(--water-dim);
+  transition:
+    rotate var(--water-flow) var(--water-ease),
+    background-color var(--water-quick) linear,
+    color var(--water-quick) linear;
+}
+
+/* One item of an accordion: an ink rule above, a hairline below, and the same drop round the icon. */
+.Trigger {
+  cursor: pointer;
+
+  &[data-disabled],
+  &:disabled,
+  &:has([data-disabled]) {
+    cursor: default;
+  }
+
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid var(--water-ink);
+  border-bottom: 1px solid var(--water-rule);
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--water-ink);
+  font-family: var(--water-font);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  -webkit-user-select: none;
+  user-select: none;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: var(--water-ring-move);
+
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) .Icon {
+      background-color: var(--water-ink);
+      color: var(--water-on-ink);
+    }
+  }
+
+  &:focus-visible {
+    border-radius: 0.25rem;
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+
+  &[data-panel-open] {
+    border-bottom-color: transparent;
+  }
+
+  &[data-panel-open] .Icon {
+    rotate: 90deg;
+    color: var(--water-ink);
+  }
+
+  &[data-disabled] {
+    border-top-color: var(--water-rule);
+    color: var(--water-faint);
+  }
+}
+
+.Panel {
+  box-sizing: border-box;
+  display: flex;
+  height: var(--collapsible-panel-height);
+  flex-direction: column;
+  justify-content: end;
+  overflow: hidden;
+  border-bottom: 1px solid var(--water-rule);
+  color: var(--water-dim);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  transition: height var(--water-flow) var(--water-ease);
+
+  &[hidden]:not([hidden='until-found']) {
+    display: none;
+  }
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    height: 0;
+  }
+
+  &[data-ending-style] {
+    transition-duration: var(--water-exit);
+  }
+}
+
+.Content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding: 0 0 0.75rem;
+}

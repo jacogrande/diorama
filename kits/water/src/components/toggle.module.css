@@ -1,0 +1,19 @@
+/* Structure from the Base UI v1.10.0 docs example "toggle/hero" (MIT, see LICENSE-base-ui). */
+.Panel {
+  display: flex;
+  padding: var(--water-inset);
+  border: 1px solid var(--water-bound);
+  border-radius: calc(var(--water-round) + var(--water-inset) + 1px);
+  background-color: var(--water-sheet);
+  /* A cell ripples inside the outline, and is cut off there, so it never crosses it. */
+  overflow: clip;
+}
+
+.Button {
+  composes: cell from './theme.module.css';
+}
+
+/* In a panel, the ring stays between the cell and the panel's outline. */
+.Panel .Button:focus-visible {
+  outline-offset: 1px;
+}

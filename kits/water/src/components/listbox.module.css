@@ -1,0 +1,85 @@
+/* Structure from the Base UI v1.10.0 docs example "listbox/hero" (MIT, see LICENSE-base-ui). */
+
+/* A list that stays on the page has the grey line of a field. */
+.Panel {
+  box-sizing: border-box;
+  width: 16rem;
+  overflow: hidden;
+  border: 1px solid var(--water-bound);
+  border-radius: var(--water-sheet-round);
+  background-color: var(--water-sheet);
+  color: var(--water-ink);
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    border-color var(--water-quick) linear,
+    var(--water-ring-move);
+
+  &:has(.List:focus-visible) {
+    border-color: var(--water-ink);
+    outline-color: var(--water-ink);
+    outline-offset: 3px;
+  }
+}
+
+.Header {
+  padding: 0.5rem 0.875rem;
+  border-bottom: 1px solid var(--water-rule);
+}
+
+.Label {
+  composes: label from './theme.module.css';
+  cursor: default;
+}
+
+.List {
+  box-sizing: border-box;
+  max-height: 18rem;
+  overflow-y: auto;
+  padding-block: 0.25rem;
+  outline: 0;
+}
+
+.Item {
+  composes: row from './theme.module.css';
+  display: grid;
+  grid-template-columns: 1rem 1fr;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (hover: hover) {
+  .Item:hover:not([data-disabled], [data-highlighted]) {
+    background-color: var(--water-wash-strong);
+  }
+}
+
+.Item:focus-visible:not([data-disabled]) {
+  background-color: var(--water-ink);
+  color: var(--water-on-ink);
+  transition-duration: 0s;
+}
+
+.ItemIndicator {
+  grid-column-start: 1;
+  color: inherit;
+}
+
+.ItemText {
+  grid-column-start: 2;
+}
+
+/* From the "listbox/grouped" example. */
+.Group {
+  padding-bottom: 0.25rem;
+
+  &:last-child {
+    padding-bottom: 0;
+  }
+}
+
+.GroupLabel {
+  composes: minor from './theme.module.css';
+  box-sizing: border-box;
+  padding: 0.375rem 0.875rem 0.25rem;
+}
