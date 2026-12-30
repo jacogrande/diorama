@@ -54,7 +54,7 @@
   width: calc(20rem + var(--bleed));
   max-width: calc(100% - 3rem + var(--bleed));
   height: 100%;
-  padding: 1.25rem;
+  padding: var(--water-space-7);
   padding-right: calc(1.25rem + var(--bleed));
   margin-right: calc(-1 * var(--bleed));
   border: 1px solid var(--water-frame);
@@ -105,11 +105,11 @@
 }
 
 .Content .Description {
-  margin: 0.375rem 0 1.5rem;
+  margin: var(--water-space-3) 0 var(--water-space-8);
 }
 
 .Actions {
   display: flex;
   justify-content: flex-end;
-  gap: 0.5rem;
+  gap: var(--water-space-4);
 }

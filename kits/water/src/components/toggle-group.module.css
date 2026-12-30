@@ -1,7 +1,7 @@
 /* Structure from the Base UI v1.10.0 docs example "toggle-group/hero" (MIT, see LICENSE-base-ui). */
 .Panel {
   display: flex;
-  gap: 0.125rem;
+  gap: var(--water-space-1);
   padding: var(--water-inset);
   border: 1px solid var(--water-bound);
   border-radius: calc(var(--water-round) + var(--water-inset) + 1px);

@@ -14,8 +14,8 @@
   width: min-content;
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-  padding: 0.5rem;
+  gap: var(--water-space-4);
+  padding: var(--water-space-4);
   box-sizing: border-box;
 }
 
@@ -32,8 +32,8 @@
 
 .Paragraph {
   margin: 0;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
   color: var(--water-ink);
   text-wrap: balance;
 }

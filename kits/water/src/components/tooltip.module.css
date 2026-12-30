@@ -1,7 +1,7 @@
 /* Structure from the Base UI v1.10.0 docs example "tooltip/hero" (MIT, see LICENSE-base-ui). */
 .Panel {
   display: flex;
-  gap: 0.125rem;
+  gap: var(--water-space-1);
   padding: var(--water-inset);
   border: 1px solid var(--water-bound);
   border-radius: calc(var(--water-round) + var(--water-inset) + 1px);
@@ -29,15 +29,15 @@
   display: flex;
   flex-direction: column;
   position: relative;
-  padding: 0.25rem 0.625rem;
+  padding: var(--water-space-2) 0.625rem;
   border: 0;
   border-radius: 0.75rem;
   background-color: var(--water-ink);
   color: var(--water-on-ink);
   font-family: var(--water-font);
-  font-size: 0.75rem;
-  font-weight: 500;
-  line-height: 1rem;
+  font-size: var(--water-text-small);
+  font-weight: var(--water-weight-label);
+  line-height: var(--water-leading-small);
   transform-origin: var(--transform-origin);
   transition:
     opacity var(--water-flow) var(--water-ease),

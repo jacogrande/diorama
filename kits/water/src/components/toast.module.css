@@ -174,8 +174,8 @@
   box-sizing: border-box;
   display: flex;
   align-items: center;
-  gap: 1rem;
-  padding: 0.75rem 0.75rem 0.75rem 1rem;
+  gap: var(--water-space-6);
+  padding: var(--water-space-5) var(--water-space-5) var(--water-space-5) var(--water-space-6);
   overflow: hidden;
   transition: opacity var(--water-flow) var(--water-ease);
 
@@ -191,15 +191,15 @@
 .Text {
   display: flex;
   flex-direction: column;
-  gap: 0.125rem;
+  gap: var(--water-space-1);
   min-width: 0;
   flex: 1;
 }
 
 .Title {
-  font-weight: 600;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--water-weight-title);
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
   margin: 0;
 }
 

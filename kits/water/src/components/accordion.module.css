@@ -9,7 +9,7 @@
   --water-mark: 1.5rem;
   box-sizing: border-box;
   display: flex;
-  width: 24rem;
+  width: var(--water-column);
   max-width: 100%;
   flex-direction: column;
   border-top: 1px solid var(--water-ink);
@@ -30,17 +30,17 @@
   width: 100%;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  padding: 0.5rem 0;
+  gap: var(--water-space-6);
+  padding: var(--water-space-4) 0;
   margin: 0;
   border: none;
   border-radius: 0.25rem;
   background-color: transparent;
   color: var(--water-ink);
   font-family: var(--water-font);
-  font-size: 0.875rem;
-  font-weight: 500;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  font-weight: var(--water-weight-label);
+  line-height: var(--water-leading);
   text-align: left;
   text-wrap: balance;
   cursor: pointer;
@@ -104,8 +104,8 @@
   height: var(--accordion-panel-height);
   overflow: hidden;
   color: var(--water-dim);
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
   transition: height var(--water-flow) var(--water-ease);
 
   &[data-starting-style],

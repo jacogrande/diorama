@@ -2,7 +2,7 @@
 .Meter {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  row-gap: 0.5rem;
+  row-gap: var(--water-space-4);
   width: 15rem;
   max-width: 100%;
 }
@@ -12,8 +12,8 @@
 }
 
 .Value {
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
   font-variant-numeric: tabular-nums;
   color: var(--water-dim);
   text-align: right;
