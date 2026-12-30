@@ -1,0 +1,185 @@
+/* The first heading follows the lead, which already leaves a section's gap under it. */
+.First {
+  composes: title from '../components/theme.module.css';
+  margin-bottom: var(--water-space-4);
+}
+
+.Steps {
+  composes: Sheet from './motion.module.css';
+
+  code {
+    font-family: inherit;
+    font-weight: var(--water-weight-label);
+    white-space: nowrap;
+  }
+
+  td {
+    vertical-align: middle;
+    font-variant-numeric: tabular-nums;
+  }
+
+  td:nth-child(2) {
+    width: auto;
+    color: var(--water-ink);
+  }
+
+  td:last-child {
+    color: var(--water-dim);
+  }
+}
+
+/* A step of space, drawn as the gap itself between two ink ends. */
+.Gap {
+  display: block;
+  box-sizing: content-box;
+  height: var(--water-space-5);
+  border-inline: 1px solid var(--water-ink);
+  background-color: var(--water-wash);
+}
+
+.Type {
+  composes: Steps;
+
+  td:first-child {
+    width: 36%;
+
+    @media (max-width: 52rem) {
+      width: auto;
+    }
+  }
+}
+
+.Display {
+  composes: display from '../components/theme.module.css';
+}
+
+.Headline {
+  composes: headline from '../components/theme.module.css';
+}
+
+.TitleStep {
+  composes: title from '../components/theme.module.css';
+}
+
+.Text {
+  color: var(--water-ink);
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
+}
+
+.Small {
+  color: var(--water-dim);
+  font-size: var(--water-text-small);
+  line-height: var(--water-leading-small);
+}
+
+.Widths {
+  display: grid;
+  gap: var(--water-space-6);
+  margin: 0;
+  padding: var(--water-space-6) 0 0;
+  border-top: 1px solid var(--water-ink);
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: 13rem 1fr;
+    gap: var(--water-space-2) var(--water-space-8);
+    color: var(--water-dim);
+
+    @media (max-width: 52rem) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  code {
+    color: var(--water-ink);
+    font-family: inherit;
+    font-weight: var(--water-weight-label);
+  }
+}
+
+.Span {
+  grid-column: 1 / -1;
+  height: var(--water-space-2);
+  border-radius: var(--water-space-1);
+  background-color: var(--water-ink);
+}
+
+/* A screen built only from the steps above. */
+.Screen {
+  padding-top: var(--water-space-8);
+  border-top: 1px solid var(--water-ink);
+}
+
+.ScreenTitle {
+  composes: headline from '../components/theme.module.css';
+}
+
+.ScreenLead {
+  max-width: var(--water-measure);
+  margin: var(--water-space-4) 0 0;
+  color: var(--water-dim);
+}
+
+.Section {
+  margin-top: var(--water-space-10);
+  padding-top: var(--water-space-6);
+  border-top: 1px solid var(--water-rule);
+}
+
+.SectionTitle {
+  composes: title from '../components/theme.module.css';
+}
+
+.SectionNote {
+  max-width: var(--water-measure);
+  margin: var(--water-space-4) 0 0;
+  color: var(--water-dim);
+}
+
+.Fields {
+  display: grid;
+  gap: var(--water-space-6);
+  margin-top: var(--water-space-8);
+}
+
+.Rows {
+  display: grid;
+  justify-items: start;
+  gap: var(--water-space-5);
+  margin-top: var(--water-space-6);
+}
+
+.Actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--water-space-4);
+  margin-top: var(--water-space-10);
+}
+
+.Key {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: var(--water-space-10) 0 0;
+  border-top: 1px solid var(--water-ink);
+
+  div {
+    padding: var(--water-space-5) var(--water-space-8) var(--water-space-5) 0;
+    border-bottom: 1px solid var(--water-rule);
+  }
+
+  dt {
+    color: var(--water-dim);
+  }
+
+  dd {
+    margin: var(--water-space-2) 0 0;
+    font-weight: var(--water-weight-label);
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (max-width: 52rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
