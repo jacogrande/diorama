@@ -11,7 +11,7 @@
 
 .Popup {
   composes: sheet pool from './theme.module.css';
-  padding-block: 0.25rem;
+  padding-block: var(--water-space-2);
 }
 
 .Item {
@@ -21,7 +21,7 @@
 }
 
 .Separator {
-  margin-block: 0.25rem;
+  margin-block: var(--water-space-2);
   height: 1px;
   background-color: var(--water-rule);
 }
@@ -35,7 +35,7 @@
 .CheckboxItem {
   composes: row from './theme.module.css';
   display: grid;
-  gap: 0.5rem;
+  gap: var(--water-space-4);
   align-items: center;
   grid-template-columns: 1rem 1fr;
 }
@@ -53,7 +53,7 @@
 .RadioItem {
   composes: row from './theme.module.css';
   display: grid;
-  gap: 0.5rem;
+  gap: var(--water-space-4);
   align-items: center;
   grid-template-columns: 1rem 1fr;
 }
@@ -73,11 +73,11 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: var(--water-space-6);
 }
 
 /* From the "menu/group-labels" example. */
 .GroupLabel {
   composes: minor from './theme.module.css';
-  padding: 0.375rem 0.875rem 0.25rem;
+  padding: var(--water-space-3) 0.875rem var(--water-space-2);
 }

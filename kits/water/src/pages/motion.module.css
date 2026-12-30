@@ -1,30 +1,30 @@
 /* A ruled sheet, set flush left on three columns. */
 .Page {
   box-sizing: border-box;
-  max-width: 72rem;
+  max-width: var(--water-page-width);
   min-height: 100vh;
   margin: 0 auto;
-  padding: 3rem 1.5rem 4rem;
+  padding: var(--water-space-10) var(--water-space-8) var(--water-space-11);
   color: var(--water-ink);
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
 }
 
 .Title {
   max-width: 14em;
   margin: 0;
-  font-size: clamp(2.25rem, 5.5vw, 4.25rem);
-  font-weight: 600;
+  font-size: var(--water-text-display);
+  font-weight: var(--water-weight-title);
   line-height: 1;
-  letter-spacing: -0.035em;
+  letter-spacing: var(--water-tracking-display);
 }
 
 .Lead {
-  max-width: 34rem;
-  margin: 1.5rem 0 3rem;
+  max-width: var(--water-measure);
+  margin: var(--water-space-8) 0 var(--water-space-10);
   color: var(--water-dim);
-  font-size: 1.125rem;
-  line-height: 1.5rem;
+  font-size: var(--water-text-title);
+  line-height: var(--water-leading-title);
   text-wrap: pretty;
 }
 
@@ -36,28 +36,28 @@
 
   th,
   td {
-    padding: 1rem 1.5rem 1rem 0;
+    padding: var(--water-space-6) var(--water-space-8) var(--water-space-6) 0;
     border-bottom: 1px solid var(--water-rule);
-    font-weight: 400;
+    font-weight: var(--water-weight-text);
     text-align: start;
     vertical-align: top;
   }
 
   thead th {
-    padding-block: 0.5rem;
+    padding-block: var(--water-space-4);
     border-bottom-color: var(--water-ink);
     color: var(--water-dim);
-    font-size: 0.75rem;
-    line-height: 1rem;
+    font-size: var(--water-text-small);
+    line-height: var(--water-leading-small);
   }
 
   tbody th {
     width: 13rem;
-    font-weight: 600;
+    font-weight: var(--water-weight-title);
   }
 
   td:nth-child(2) {
-    width: 24rem;
+    width: var(--water-column);
     color: var(--water-dim);
     text-wrap: pretty;
   }
@@ -74,7 +74,7 @@
 
     tr {
       display: block;
-      padding-block: 1rem;
+      padding-block: var(--water-space-6);
       border-bottom: 1px solid var(--water-rule);
     }
 
@@ -84,7 +84,7 @@
     td:nth-child(2) {
       display: block;
       width: auto;
-      padding: 0 0 0.5rem;
+      padding: 0 0 var(--water-space-4);
       border-bottom: 0;
     }
   }
@@ -94,15 +94,15 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem 1rem;
+  gap: var(--water-space-5) var(--water-space-6);
   min-height: 2rem;
 }
 
 .Heading {
-  margin: 3rem 0 0.5rem;
-  font-size: 1.125rem;
-  font-weight: 600;
-  line-height: 1.5rem;
+  margin: var(--water-space-10) 0 var(--water-space-4);
+  font-size: var(--water-text-title);
+  font-weight: var(--water-weight-title);
+  line-height: var(--water-leading-title);
 }
 
 .Timings {
@@ -112,7 +112,7 @@
   border-top: 1px solid var(--water-ink);
 
   div {
-    padding: 0.75rem 1.5rem 0.75rem 0;
+    padding: var(--water-space-5) var(--water-space-8) var(--water-space-5) 0;
     border-bottom: 1px solid var(--water-rule);
   }
 
@@ -121,10 +121,10 @@
   }
 
   dd {
-    margin: 0.25rem 0 0;
-    font-size: 1.125rem;
-    font-weight: 600;
-    line-height: 1.5rem;
+    margin: var(--water-space-2) 0 0;
+    font-size: var(--water-text-title);
+    font-weight: var(--water-weight-title);
+    line-height: var(--water-leading-title);
     font-variant-numeric: tabular-nums;
   }
 
@@ -134,7 +134,7 @@
 }
 
 .Note {
-  max-width: 34rem;
-  margin: 1rem 0 0;
+  max-width: var(--water-measure);
+  margin: var(--water-space-6) 0 0;
   color: var(--water-dim);
 }

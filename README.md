@@ -22,6 +22,27 @@ A kit installs into a project with the [shadcn CLI](https://ui.shadcn.com/docs/c
 its files in. The project needs React 18 or 19, a bundler that reads CSS modules, and an `@/` alias
 for its source folder. It doesn't need Tailwind.
 
+One command sets a project up and installs a kit. Run it in the project's root. It works in a
+project that has never used the shadcn CLI:
+
+```sh
+curl -fsSL https://jacogrande.github.io/diorama/init.js | node - water
+```
+
+It does four things, and only what is missing:
+
+- writes `components.json`, or adds the registry to the one that is there
+- adds the `@/` alias to `tsconfig.json`, `tsconfig.app.json` and a Vite config
+- installs the kit with the project's own package manager
+- adds the kit's linter rules to `.oxlintrc.json`
+
+Then it lists what it changed, and anything it left for you, such as a Vite config that it could
+not edit safely. Add `--dry-run` to see that list and change nothing. To install only some
+components, name them in place of the kit: `node - water-button water-dialog`. The script is
+[`scripts/init.cjs`](scripts/init.cjs), and it has no dependencies.
+
+To do the same by hand:
+
 1. Add `components.json` at the project's root, or add the `registries` entry to the one it has:
 
    ```json
@@ -60,7 +81,7 @@ project's root.
 The registry is on GitHub Pages, beside this repo's Storybook at
 <https://jacogrande.github.io/diorama>. The **Publish** workflow builds both on every push to
 `main`: `bun run build-site` builds Storybook, then `shadcn build` writes one JSON file for each item
-to `r/`. For this to work, Pages must be on in the repo's settings, with **GitHub Actions** as its
+to `r/`, and `scripts/init.cjs` is copied in as `init.js`. For this to work, Pages must be on in the repo's settings, with **GitHub Actions** as its
 source.
 
 ## Layout

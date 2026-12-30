@@ -11,8 +11,8 @@
   border: 1px dashed var(--water-bound);
   border-radius: var(--water-sheet-round);
   background-color: transparent;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
   color: var(--water-dim);
   -webkit-user-select: none;
   user-select: none;
@@ -32,7 +32,7 @@
 
 .Popup {
   composes: sheet pool from './theme.module.css';
-  padding-block: 0.25rem;
+  padding-block: var(--water-space-2);
 }
 
 .Item {
@@ -42,7 +42,7 @@
 }
 
 .Separator {
-  margin-block: 0.25rem;
+  margin-block: var(--water-space-2);
   height: 1px;
   background-color: var(--water-rule);
 }
@@ -50,7 +50,7 @@
 /* From the "context-menu/submenu" example. */
 .SubmenuPopup {
   composes: sheet pool from './theme.module.css';
-  padding-block: 0.25rem;
+  padding-block: var(--water-space-2);
 }
 
 .SubmenuTrigger {
@@ -58,5 +58,5 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: var(--water-space-6);
 }

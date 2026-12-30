@@ -1,7 +1,7 @@
 /* Structure from the Base UI v1.10.0 docs example "combobox/multiple" (MIT, see LICENSE-base-ui). */
 .InputGroup {
   composes: frameWrap from './theme.module.css';
-  width: 16rem;
+  width: var(--water-field-width);
 
   @media (min-width: 32rem) {
     width: 22rem;
@@ -29,11 +29,11 @@
   border-radius: 0.6875rem;
   background-color: var(--water-wash-strong);
   color: var(--water-ink);
-  font-size: 0.875rem;
+  font-size: var(--water-text);
   line-height: 1;
   padding: 0 0.1875rem 0 0.5625rem;
   overflow: hidden;
-  gap: 0.25rem;
+  gap: var(--water-space-2);
   outline: 0;
   cursor: default;
   transition:

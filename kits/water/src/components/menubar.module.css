@@ -2,7 +2,7 @@
 .Menubar {
   display: flex;
   align-items: center;
-  gap: 0.125rem;
+  gap: var(--water-space-1);
 }
 
 /* A button in a row. It fills when the pointer arrives, and stays full of ink while its menu is open. */
@@ -10,16 +10,16 @@
   composes: ripple from './theme.module.css';
   box-sizing: border-box;
   height: var(--water-control);
-  padding: 0 0.75rem;
+  padding: 0 var(--water-space-5);
   margin: 0;
   border: 0;
   border-radius: var(--water-round);
   background-color: transparent;
   color: var(--water-ink);
   font-family: var(--water-font);
-  font-size: 0.875rem;
-  font-weight: 400;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  font-weight: var(--water-weight-text);
+  line-height: var(--water-leading);
   -webkit-user-select: none;
   user-select: none;
   outline: 2px solid transparent;
@@ -57,7 +57,7 @@
 
 .MenuPopup {
   composes: sheet pool from './theme.module.css';
-  padding-block: 0.25rem;
+  padding-block: var(--water-space-2);
 }
 
 .MenuPopup[data-instant] {
@@ -69,7 +69,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: var(--water-space-6);
 }
 
 .SubmenuTrigger {
@@ -77,11 +77,11 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: var(--water-space-6);
 }
 
 .MenuSeparator {
-  margin-block: 0.25rem;
+  margin-block: var(--water-space-2);
   height: 1px;
   background-color: var(--water-rule);
 }

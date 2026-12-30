@@ -123,6 +123,49 @@
   --water-inset: 0.25rem;
 
   /*
+   * Space. One scale for every gap, padding and margin, so that what belongs together sits close
+   * and what doesn't sits apart by a step you can see. The README says which step goes where. A few
+   * gaps inside a control are set by eye, and those are not on the scale.
+   */
+  --water-space-1: 0.125rem;
+  --water-space-2: 0.25rem;
+  --water-space-3: 0.375rem;
+  --water-space-4: 0.5rem;
+  --water-space-5: 0.75rem;
+  --water-space-6: 1rem;
+  --water-space-7: 1.25rem;
+  --water-space-8: 1.5rem;
+  --water-space-9: 2rem;
+  --water-space-10: 3rem;
+  --water-space-11: 4rem;
+
+  /*
+   * Type. Five sizes, each with its own line height, and three weights. Controls and sheets use the
+   * first three sizes. The last two are for the title of a screen and the opening line of a page.
+   */
+  --water-text-small: 0.75rem;
+  --water-leading-small: 1rem;
+  --water-text: 0.875rem;
+  --water-leading: 1.25rem;
+  --water-text-title: 1.125rem;
+  --water-leading-title: 1.5rem;
+  --water-text-headline: 1.75rem;
+  --water-leading-headline: 2rem;
+  --water-text-display: clamp(2.25rem, 5.5vw, 4.25rem);
+  --water-leading-display: 1;
+  --water-weight-text: 400;
+  --water-weight-label: 500;
+  --water-weight-title: 600;
+  --water-tracking-title: -0.02em;
+  --water-tracking-display: -0.035em;
+
+  /* Widths. A field, a column such as a dialog, the longest line of text, and a whole page. */
+  --water-field-width: 16rem;
+  --water-column: 24rem;
+  --water-measure: 34rem;
+  --water-page-width: 72rem;
+
+  /*
    * One hue tints every neutral: page, sheet, washes, ink, greys, lines, shadows and the veil.
    * 240 is the blue of still water under a pale sky. Change this one number to move the whole kit.
    * Nothing is plain white or plain black: the page is an off white, and ink is an off black, the
@@ -247,7 +290,7 @@ h1,
 h2,
 h3 {
   font-family: var(--water-font);
-  letter-spacing: -0.02em;
+  letter-spacing: var(--water-tracking-title);
   text-wrap: balance;
 }
 
@@ -284,18 +327,18 @@ h3 {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  gap: 0.375rem;
+  gap: var(--water-space-3);
   height: var(--water-control);
-  padding: 0 0.75rem;
+  padding: 0 var(--water-space-5);
   margin: 0;
   border: 1px solid var(--water-edge);
   border-radius: var(--water-round);
   background-color: var(--water-fill);
   color: var(--water-on-ink);
   font-family: var(--water-font);
-  font-size: 0.875rem;
-  font-weight: 500;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  font-weight: var(--water-weight-label);
+  line-height: var(--water-leading);
   white-space: nowrap;
   -webkit-user-select: none;
   user-select: none;
@@ -368,7 +411,7 @@ h3 {
   --water-fill: var(--water-sheet);
   --water-edge: var(--water-bound);
   color: var(--water-ink);
-  font-weight: 400;
+  font-weight: var(--water-weight-text);
 
   @media (hover: hover) {
     &:hover:not([data-disabled]) {
@@ -423,15 +466,15 @@ h3 {
   box-sizing: border-box;
   height: var(--water-control);
   margin: 0;
-  padding: 0 0.75rem;
+  padding: 0 var(--water-space-5);
   border: 1px solid var(--water-edge);
   border-radius: var(--water-round);
   background-color: var(--water-fill);
   color: var(--water-ink);
   font-family: var(--water-font);
-  font-size: 0.875rem;
-  font-weight: 400;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  font-weight: var(--water-weight-text);
+  line-height: var(--water-leading);
   outline: 2px solid transparent;
   outline-offset: -2px;
   transition:
@@ -488,8 +531,8 @@ h3 {
   box-shadow: var(--water-lift);
   color: var(--water-ink);
   font-family: var(--water-font);
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
   outline: 0;
   transform-origin: var(--transform-origin);
   transition:
@@ -520,8 +563,8 @@ h3 {
   box-shadow: var(--water-lift-high);
   color: var(--water-ink);
   font-family: var(--water-font);
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
   outline: 0;
   transition:
     opacity var(--water-flow) var(--water-ease),
@@ -634,13 +677,13 @@ h3 {
   --water-row: 1;
   box-sizing: border-box;
   min-height: var(--water-control);
-  margin-inline: 0.25rem;
-  padding: 0.25rem 0.875rem 0.25rem 0.625rem;
+  margin-inline: var(--water-space-2);
+  padding: var(--water-space-2) 0.875rem var(--water-space-2) 0.625rem;
   border-radius: var(--water-round);
   outline: 0;
   color: var(--water-ink);
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
   cursor: pointer;
   -webkit-user-select: none;
   user-select: none;
@@ -685,8 +728,8 @@ h3 {
   background-color: transparent;
   color: var(--water-dim);
   font-family: var(--water-font);
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
   -webkit-user-select: none;
   user-select: none;
   outline: 2px solid transparent;
@@ -738,44 +781,66 @@ h3 {
   }
 }
 
-/* Type. One face, three weights and three sizes. */
+/* Type. One face. A class here is one step of the hierarchy, to take with `composes`. */
 .label {
   color: var(--water-ink);
-  font-size: 0.875rem;
-  font-weight: 500;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  font-weight: var(--water-weight-label);
+  line-height: var(--water-leading);
 }
 
 .note {
   margin: 0;
   color: var(--water-dim);
-  font-size: 0.875rem;
-  font-weight: 400;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  font-weight: var(--water-weight-text);
+  line-height: var(--water-leading);
 }
 
 .alarm {
   color: var(--water-signal-text);
-  font-size: 0.875rem;
-  font-weight: 400;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  font-weight: var(--water-weight-text);
+  line-height: var(--water-leading);
 }
 
 .title {
   margin: 0;
   color: var(--water-ink);
-  font-size: 1.125rem;
-  font-weight: 600;
-  line-height: 1.5rem;
-  letter-spacing: -0.02em;
+  font-size: var(--water-text-title);
+  font-weight: var(--water-weight-title);
+  line-height: var(--water-leading-title);
+  letter-spacing: var(--water-tracking-title);
+  text-wrap: balance;
+}
+
+/* The one title of a screen. */
+.headline {
+  margin: 0;
+  color: var(--water-ink);
+  font-size: var(--water-text-headline);
+  font-weight: var(--water-weight-title);
+  line-height: var(--water-leading-headline);
+  letter-spacing: var(--water-tracking-title);
+  text-wrap: balance;
+}
+
+/* The opening line of a page that has room for it. One to a page, at most. */
+.display {
+  margin: 0;
+  color: var(--water-ink);
+  font-size: var(--water-text-display);
+  font-weight: var(--water-weight-title);
+  line-height: var(--water-leading-display);
+  letter-spacing: var(--water-tracking-display);
   text-wrap: balance;
 }
 
 .minor {
   color: var(--water-dim);
-  font-size: 0.75rem;
-  font-weight: 400;
-  line-height: 1rem;
+  font-size: var(--water-text-small);
+  font-weight: var(--water-weight-text);
+  line-height: var(--water-leading-small);
   -webkit-user-select: none;
   user-select: none;
 }
@@ -783,8 +848,8 @@ h3 {
 .link {
   cursor: pointer;
   color: var(--water-ink);
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
   text-decoration-line: underline;
   text-decoration-thickness: 1px;
   text-decoration-color: var(--water-bound);
@@ -943,7 +1008,7 @@ h3 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.125rem;
+  gap: var(--water-space-1);
   height: auto;
   min-height: var(--water-control);
   padding: 0.1875rem 0.625rem;
@@ -957,15 +1022,15 @@ h3 {
   min-width: 0;
   height: 100%;
   margin: 0;
-  padding: 0 0.75rem;
+  padding: 0 var(--water-space-5);
   border: 0;
   border-radius: 0;
   background-color: transparent;
   color: inherit;
   font-family: var(--water-font);
-  font-size: 0.875rem;
-  font-weight: 400;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  font-weight: var(--water-weight-text);
+  line-height: var(--water-leading);
 
   @media (any-pointer: coarse) {
     font-size: 1rem;

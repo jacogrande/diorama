@@ -12,7 +12,7 @@
   "scripts": {
     "storybook": "bun run --filter @diorama/storybook dev",
     "build-storybook": "bun run --filter @diorama/storybook build",
-    "build-site": "bun run build-storybook && shadcn build --output storybook/storybook-static/r",
+    "build-site": "bun run build-storybook && shadcn build --output storybook/storybook-static/r && cp scripts/init.cjs storybook/storybook-static/init.js",
     "lint": "bun run --filter './kits/*' lint",
     "typecheck": "bun run --filter './kits/*' --filter ./storybook typecheck",
     "format": "prettier --write .",

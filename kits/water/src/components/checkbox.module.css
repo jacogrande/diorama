@@ -10,10 +10,10 @@
 
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  font-weight: 400;
+  gap: var(--water-space-4);
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
+  font-weight: var(--water-weight-text);
   color: var(--water-ink);
 
   &:has([data-disabled]) {

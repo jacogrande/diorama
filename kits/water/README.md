@@ -5,7 +5,7 @@ control on it is a round drop of ink that behaves as a drop does: it swells when
 ring crosses it when you press it, and it stretches thin before it gathers again.
 
 ```sh
-bunx shadcn@latest add @diorama/water
+curl -fsSL https://jacogrande.github.io/diorama/init.js | node - water
 ```
 
 ```tsx
@@ -15,7 +15,10 @@ import { Button } from '@/components/ui/water/button';
 <Button data-tone="quiet">Cancel</Button>
 ```
 
-[Install a kit](../../README.md#install-a-kit) has the setup that the first command needs. The
+The first command sets a project up and installs the kit, whether or not the project has used the
+shadcn CLI before. [Install a kit](../../README.md#install-a-kit) says what it does, and how to do it
+by hand. Every component has a comment above it that says what it is, how it works, and when to use
+it and when not to. Your editor shows it when you point at the component's name. The
 `use-water-kit` skill in [`ui-skills`](../../ui-skills/skills/use-water-kit/SKILL.md) tells Claude
 how to build with the kit in a project that has it.
 
@@ -80,10 +83,10 @@ how to build with the kit in a project that has it.
   `data-tone="quiet"` for the rest, and `data-color="red"` for one that deletes. In an alert dialog,
   the red button that goes through with it is the filled one.
 
-Four pages in Storybook belong to this kit. **Motion**, `src/pages/motion.tsx`, has each of these
+Five pages in Storybook belong to this kit. **Motion**, `src/pages/motion.tsx`, has each of these
 to try. **States**, `src/pages/states.tsx`, shows what the component examples leave out: disabled,
 wrong, waiting, and the kinds of toast. **Icons**, `src/pages/icon-set.tsx`, has the whole set, and
-lets you draw the icons and turn one into another. **Fonts**, `src/pages/fonts.tsx`, sets the faces and pairs that could replace Uncut Sans, and lets you try one across the kit. Most load from Google Fonts while that page is open. Three are files in `src/pages/faces`, each beside its licence. Vercetti's licence doesn't let it be passed on in public, so git ignores its file, and the page says where to get it when the file is missing.
+lets you draw the icons and turn one into another. **Fonts**, `src/pages/fonts.tsx`, sets the faces and pairs that could replace Uncut Sans, and lets you try one across the kit. Most load from Google Fonts while that page is open. Three are files in `src/pages/faces`, each beside its licence. Vercetti's licence doesn't let it be passed on in public, so git ignores its file, and the page says where to get it when the file is missing. **Layout**, `src/pages/layout.tsx`, shows the steps of space, type and width, and one screen laid out with them.
 
 ## Colour and type
 
@@ -104,7 +107,7 @@ in ink on the page has a contrast of 15 to 1.
 
 Dark mode is deep water: an off-black page with off-white ink. The red is lighter there and carries dark text.
 
-Uncut Sans sets everything, in three weights and three sizes. Of the faces free to ship with a kit,
+Uncut Sans sets everything, in three weights. Controls use three sizes, and a screen adds two for its titles: see "Layout". Of the faces free to ship with a kit,
 it is the plainest grotesque, so the type stays still while the controls move, and it installs with the kit from
 Fontsource. Numbers in columns are tabular.
 
@@ -125,6 +128,84 @@ Accordions, collapsibles and groups of fields are ruled, not boxed, which saves 
 would need. An accordion is 24rem wide, a measure to read its answers at, and narrower only
 where its place is. Opening an item never changes its width. The answer stops short of the column
 the marks are in, and comes up with the panel as it opens. A listbox and a scroll area keep a box, because they scroll and the box shows where.
+
+## Layout
+
+The kit has tokens for space, type and width, beside its colours in `theme.module.css`. Its own
+components are built from them, and so is anything you lay out with it. A length typed by hand is
+one that nobody chose. The **Layout** page in Storybook shows every step.
+
+### Space
+
+One scale, `--water-space-1` to `--water-space-11`, for every gap, padding and margin.
+
+| Token              | Size | What it goes between                                |
+| ------------------ | ---- | --------------------------------------------------- |
+| `--water-space-1`  | 2px  | Rows packed in a panel                              |
+| `--water-space-2`  | 4px  | A label and its control                             |
+| `--water-space-3`  | 6px  | An icon and its word. A title and the line under it |
+| `--water-space-4`  | 8px  | Controls side by side. A heading and its text       |
+| `--water-space-5`  | 12px | Rows in a list. A control and the note beside it    |
+| `--water-space-6`  | 16px | One field and the next                              |
+| `--water-space-7`  | 20px | The padding of a dialog                             |
+| `--water-space-8`  | 24px | Groups in a section. The side padding of a page     |
+| `--water-space-9`  | 32px | Parts of one section                                |
+| `--water-space-10` | 48px | One section and the next. The top of a page         |
+| `--water-space-11` | 64px | The foot of a page                                  |
+
+- **Space shows what belongs together.** The gap inside a group is at least one step smaller than
+  the gap round it: 4px from a label to its control, 16px to the next field, 32px to the next part,
+  48px to the next section.
+- **A heading sits on what it heads.** It has 8px under it and at least 32px over it.
+- **Rule, don't box.** A section starts with a one pixel line in `--water-rule`, and a list or a
+  table opens with one in `--water-ink`. Nothing is put in a card. Only what scrolls keeps a box.
+- **Flush left.** A page, a form and a block of text all start on one left edge. Nothing is centred
+  but a dialog. The buttons at the foot of a dialog sit at its right, with the main one last.
+- **Width goes to columns, not to fields.** On a wide screen a field is still 16rem and a line of
+  text still stops at the measure. The room left over becomes a second column, or stays empty.
+
+A few gaps inside a control, such as the padding of a row in a menu, are set by eye so that the
+words sit true in a pill. Those are not on the scale, and they are the only lengths that aren't.
+
+### Type
+
+Five steps, each a size with its own line height. Controls and sheets use the first three.
+
+| Step     | Token                   | Size and line | Weight     | What it sets                                   | Class           |
+| -------- | ----------------------- | ------------- | ---------- | ---------------------------------------------- | --------------- |
+| Small    | `--water-text-small`    | 12px on 16px  | 400        | A caption, a group's name in a menu, a tooltip | `minor`         |
+| Text     | `--water-text`          | 14px on 20px  | 400 or 500 | Everything else you read or press              | `note`, `label` |
+| Title    | `--water-text-title`    | 18px on 24px  | 600        | The title of a dialog or a section             | `title`         |
+| Headline | `--water-text-headline` | 28px on 32px  | 600        | The one title of a screen                      | `headline`      |
+| Display  | `--water-text-display`  | 36px to 68px  | 600        | The opening line of a page that has room       | `display`       |
+
+Each line height is the token with `leading` in place of `text`, as in `--water-leading-title`. The
+weights are `--water-weight-text`, 400, `--water-weight-label`, 500, and `--water-weight-title`, 600. The classes are in `theme.module.css`: take one with `composes`, and it sets size, line
+height, weight and colour together.
+
+- **One headline to a screen.** Sections under it have titles. Nothing goes more than three steps
+  deep.
+- **Rank with size, weight and ink.** What matters less is `--water-dim`, not smaller. Nothing is
+  ranked with capitals, a colour or an underline.
+- **500 is for what you press or fill in:** labels and the words on controls. **600 is for
+  titles.** Running text is 400 throughout, with no bold in the middle of a sentence.
+- **A line of text stops at the measure**, `--water-measure`, which is about seventy characters.
+- **Numbers in a column are tabular**, and line up on the right.
+
+### Shape and width
+
+| Token                 | Value | What it is                                     |
+| --------------------- | ----- | ---------------------------------------------- |
+| `--water-control`     | 28px  | The height of a button, a field and a row      |
+| `--water-round`       | 14px  | The corner of a control, which makes it a pill |
+| `--water-sheet-round` | 18px  | The corner of a menu, a dialog or a panel      |
+| `--water-field-width` | 16rem | A field, and so a form                         |
+| `--water-column`      | 24rem | A dialog, an accordion, a narrow column        |
+| `--water-measure`     | 34rem | The longest line of text                       |
+| `--water-page-width`  | 72rem | A whole page                                   |
+
+Lines are one pixel: `--water-rule` between things, `--water-bound` round a control. The two
+shadows, `--water-lift` and `--water-lift-high`, are only for what floats.
 
 ## Timings
 

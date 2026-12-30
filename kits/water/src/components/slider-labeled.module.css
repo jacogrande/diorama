@@ -11,8 +11,8 @@
 }
 
 .Value {
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--water-text);
+  line-height: var(--water-leading);
   font-variant-numeric: tabular-nums;
   text-align: end;
   color: var(--water-dim);
@@ -23,7 +23,7 @@
   display: flex;
   grid-column: span 2;
   align-items: center;
-  padding-block: 0.75rem;
+  padding-block: var(--water-space-5);
   touch-action: none;
   -webkit-user-select: none;
   user-select: none;
