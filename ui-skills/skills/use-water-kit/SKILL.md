@@ -1,6 +1,6 @@
 ---
 name: use-water-kit
-description: Build and review interfaces with the water kit, the Diorama design kit on Base UI. Use when a project has components in components/ui/water, when asked to install or use the water kit, or when adding screens, forms, menus or dialogs to a project that uses it. Covers installing, importing, choosing a component, and the kit's rules for buttons, colour, shadows, icons and motion.
+description: Build and review interfaces with the water kit, the Diorama design kit on Base UI. Use when a project has components in components/ui/water, when asked to install or use the water kit, or when adding screens, forms, menus or dialogs to a project that uses it. Covers installing, importing, choosing a component, its tokens for space, type and width, and the kit's rules for layout, buttons, colour, shadows, icons and motion.
 ---
 
 # Use the water kit
@@ -14,6 +14,16 @@ Its files are copied into the project, so they are the reference. Before you use
 Look for `components/ui/water` under the project's source folder. If it is there, skip to "Import".
 
 To install it, the project needs React 18 or 19, a bundler that reads CSS modules (Vite and Next.js both do), and an `@/` alias for its source folder in `tsconfig.json` and in the bundler.
+
+The quickest way is one command, run in the project's root. It works whether or not the project has used the shadcn CLI:
+
+```sh
+curl -fsSL https://jacogrande.github.io/diorama/init.js | node - water
+```
+
+It writes `components.json` or adds the registry to it, adds the `@/` alias to the tsconfig files and to a Vite config, installs the kit with the project's package manager, and adds the kit's linter rules to `.oxlintrc.json`. It prints what it changed and what it left for you, so read that and do what is left. Add `--dry-run` to see the list first. To install only some components, name them in place of the kit: `node - water-button water-dialog`.
+
+If you can't run it, do the same by hand:
 
 1. Add a `components.json` at the project's root, or add the `registries` entry to the one it has. The project doesn't need Tailwind, but the file needs the `tailwind` block, and `css` should name a stylesheet that exists.
 
@@ -92,6 +102,53 @@ To make a trigger look like a button of another tone, pass it through `render`: 
 
 There is no card. Group things with space and one ruled line, as the accordion and fieldset do.
 
+Every component has a comment above its export that says what it is, how it works, when to use it and when not to, with an example. Read it in `components/ui/water/<name>.tsx` before you use a component for the first time.
+
+## Lay out a screen
+
+The kit has tokens for space, type and width. Use them for everything you lay out, and never type a length by hand.
+
+**Space** is one scale. The gap inside a group is at least one step smaller than the gap round it.
+
+| Token              | Size | What it goes between                                |
+| ------------------ | ---- | --------------------------------------------------- |
+| `--water-space-1`  | 2px  | Rows packed in a panel                              |
+| `--water-space-2`  | 4px  | A label and its control                             |
+| `--water-space-3`  | 6px  | An icon and its word. A title and the line under it |
+| `--water-space-4`  | 8px  | Controls side by side. A heading and its text       |
+| `--water-space-5`  | 12px | Rows in a list. A control and the note beside it    |
+| `--water-space-6`  | 16px | One field and the next                              |
+| `--water-space-7`  | 20px | The padding of a dialog                             |
+| `--water-space-8`  | 24px | Groups in a section. The side padding of a page     |
+| `--water-space-9`  | 32px | Parts of one section                                |
+| `--water-space-10` | 48px | One section and the next. The top of a page         |
+| `--water-space-11` | 64px | The foot of a page                                  |
+
+**Type** has five steps. Each is a class in `theme.module.css` that sets size, line height, weight and colour together. Take it with `composes: headline from '<path>/theme.module.css'`, with the relative path to the kit's folder. Or set `font-size` and `line-height` from the tokens: the line height of `--water-text-title` is `--water-leading-title`, and so on.
+
+| Step     | Class           | Token                   | Size         | Weight     | What it sets                         |
+| -------- | --------------- | ----------------------- | ------------ | ---------- | ------------------------------------ |
+| Display  | `display`       | `--water-text-display`  | 36px to 68px | 600        | The opening line of a page with room |
+| Headline | `headline`      | `--water-text-headline` | 28px on 32px | 600        | The one title of a screen            |
+| Title    | `title`         | `--water-text-title`    | 18px on 24px | 600        | The title of a dialog or a section   |
+| Text     | `note`, `label` | `--water-text`          | 14px on 20px | 400 or 500 | Everything else you read or press    |
+| Small    | `minor`         | `--water-text-small`    | 12px on 16px | 400        | A caption, a group's name, a tooltip |
+
+The weights are `--water-weight-text`, 400, for running text, `--water-weight-label`, 500, for labels and the words on controls, and `--water-weight-title`, 600, for titles.
+
+**Width**: `--water-field-width`, 16rem, for a field and so a form. `--water-column`, 24rem, for a dialog or a narrow column. `--water-measure`, 34rem, for the longest line of text. `--water-page-width`, 72rem, for a whole page.
+
+The rules:
+
+- **One headline to a screen.** Sections under it have titles. Go no more than three steps deep.
+- **A page** is at most `--water-page-width` wide, with `--water-space-10` above it, `--water-space-8` at its sides and `--water-space-11` below.
+- **Rule, don't box.** Start a section with a one pixel line in `--water-rule`, and open a list or a table with one in `--water-ink`. Don't put content in cards. Only what scrolls keeps a box.
+- **Flush left.** A page, a form and a block of text start on one left edge. Centre nothing but a dialog. In a dialog the buttons sit at the right, with the main one last.
+- **A heading sits on what it heads:** `--water-space-4` under it, and at least `--water-space-9` over it.
+- **Fields stay 16rem wide** on any screen. Extra width becomes a second column or stays empty. Don't stretch a field across the page.
+- **Rank with size, weight and ink.** Make what matters less `--water-dim`. Don't rank with capitals, a colour or an underline, and don't put bold in the middle of a sentence.
+- **Text stops at the measure.** Give a paragraph `max-width: var(--water-measure)`.
+
 ## Rules to keep
 
 These are what make a screen read as this kit. Break one only when the person asks.
@@ -118,10 +175,11 @@ Write CSS modules, and take every colour, size and time from the kit's variables
 | `--water-rule`, `--water-bound`                 | A ruled line, and the outline of a control               |
 | `--water-signal`, `--water-signal-text`         | Red as a fill, and as text                               |
 | `--water-control`                               | The height of a button, field or row                     |
+| `--water-round`, `--water-sheet-round`          | The corner of a control, and of a panel                  |
 | `--water-quick`, `--water-flow`, `--water-exit` | A change of colour, a move, and leaving                  |
 | `--water-font`                                  | The typeface                                             |
 
-Text is 14px, in weights 400, 500 and 600. Headings take the kit's font by themselves. Use `font-variant-numeric: tabular-nums` for numbers in a column. Dark mode follows `prefers-color-scheme`, so don't build a theme switch unless asked.
+Space, type and width have tokens too: see "Lay out a screen". Headings take the kit's font by themselves. Use `font-variant-numeric: tabular-nums` for numbers in a column. Dark mode follows `prefers-color-scheme`, so don't build a theme switch unless asked.
 
 ## Icons
 
@@ -145,4 +203,4 @@ Sentence case everywhere. A button says what it does, as in "Save changes". No e
 
 ## Before you finish
 
-Run the project's linter, and fix what the kit's rules report. Check the screen in light and dark, and with a keyboard: every control should show the ink focus ring.
+Run the project's linter, and fix what the kit's rules report. Look through the styles you wrote for a length, a font size or a colour typed by hand, and put a token in its place. Check the screen in light and dark, and with a keyboard: every control should show the ink focus ring.
