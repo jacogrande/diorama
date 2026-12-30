@@ -3,6 +3,37 @@ import { ListboxPreview as Base } from '@base-ui/react/listbox';
 import { styled } from './styled';
 import s from './listbox.module.css';
 
+/**
+ * A list that is always open, from which you pick one row or several.
+ *
+ * How it works: `Listbox.Panel` is the box, `Listbox.Header` holds the `Label`, and `List` holds
+ * the `Item`s, each with an `ItemIndicator` for its tick and an `ItemText`. The box scrolls when
+ * the list is long. Base UI ships it as a preview, so its props may still change.
+ *
+ * Use it when there is room to show the options and seeing them helps: a playlist, a list of
+ * columns to show, about five to fifteen rows.
+ *
+ * Don't use it:
+ * - where space is tight. Use `Select`.
+ * - for actions. Use `Menu`.
+ *
+ * @example
+ * <Listbox.Root defaultValue="window">
+ *   <Listbox.Panel>
+ *     <Listbox.Header>
+ *       <Listbox.Label>Seat</Listbox.Label>
+ *     </Listbox.Header>
+ *     <Listbox.List>
+ *       <Listbox.Item value="window">
+ *         <Listbox.ItemIndicator>
+ *           <CheckIcon />
+ *         </Listbox.ItemIndicator>
+ *         <Listbox.ItemText>Window</Listbox.ItemText>
+ *       </Listbox.Item>
+ *     </Listbox.List>
+ *   </Listbox.Panel>
+ * </Listbox.Root>
+ */
 export const Listbox = {
   ...Base,
   Label: styled(Base.Label, s.Label),

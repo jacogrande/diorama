@@ -41,6 +41,37 @@ const Mark = React.forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 });
 Mark.displayName = 'AccordionIcon';
 
+/**
+ * A ruled list of headings, each of which opens a panel of text below it.
+ *
+ * How it works: each `Item` has a `Header` with a `Trigger`, and a `Panel`. `Accordion.Icon` is
+ * the mark at the end of a row: a plus that turns into a minus while the panel is open. The list
+ * is 24rem wide and never changes width as it opens. Put the panel's text in `Accordion.Content`,
+ * which fades and rises with the panel.
+ *
+ * Use it for several pieces of secondary detail that most people skip: questions and answers,
+ * terms, advanced settings.
+ *
+ * Don't use it:
+ * - for something everyone needs to read. Show it.
+ * - for one section alone. Use `Collapsible`.
+ * - to switch between views of one thing. Use `Tabs`.
+ *
+ * @example
+ * <Accordion.Root>
+ *   <Accordion.Item>
+ *     <Accordion.Header>
+ *       <Accordion.Trigger>
+ *         Can I change my seat?
+ *         <Accordion.Icon />
+ *       </Accordion.Trigger>
+ *     </Accordion.Header>
+ *     <Accordion.Panel>
+ *       <Accordion.Content>Yes, up to ten minutes before the train leaves.</Accordion.Content>
+ *     </Accordion.Panel>
+ *   </Accordion.Item>
+ * </Accordion.Root>
+ */
 export const Accordion = {
   ...Base,
   Root: styled(Base.Root, s.Accordion),
