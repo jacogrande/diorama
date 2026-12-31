@@ -32,12 +32,27 @@
   box-shadow: var(--pico-sink);
   color: var(--pico-on-accent);
   cursor: pointer;
-  transition:
-    background-color var(--pico-quick) var(--pico-ease),
-    box-shadow var(--pico-quick) var(--pico-ease);
+  /* No transition: the mark is white, so it can't be seen until the box behind it is filled. */
   &[data-checked] {
     background-color: var(--pico-accent);
     box-shadow: var(--pico-inked);
+  }
+  /* The label is part of the target, so pointing at it counts. */
+  @media (hover: hover) {
+    &:where(:hover, label:hover *):not([data-checked], [data-disabled]) {
+      background-color: var(--pico-wash);
+      box-shadow: inset 0 0 0 1px var(--pico-mark);
+    }
+    &:where(:hover, label:hover *)[data-checked]:not([data-disabled]) {
+      background-color: var(--pico-accent-hover);
+    }
+  }
+  &:where(:active, label:active *):not([data-checked], [data-disabled]) {
+    background-color: var(--pico-press);
+    box-shadow: inset 0 0 0 1px var(--pico-mark);
+  }
+  &:where(:active, label:active *)[data-checked]:not([data-disabled]) {
+    background-color: var(--pico-accent-side);
   }
   /* The ring is outside, so it also shows around a filled box. */
   &[data-invalid] {
@@ -49,9 +64,14 @@
     color: var(--pico-muted);
     cursor: default;
   }
+  /* The ring takes the place of an empty box's edge, as it does on a field. */
   &:focus-visible {
     outline: 2px solid var(--pico-focus);
-    outline-offset: 2px;
+    outline-offset: -1px;
+  }
+  /* A filled one needs a gap, or the ring would melt into it. */
+  &:focus-visible:is([data-checked]) {
+    outline-offset: 1px;
   }
 }
 .Indicator {

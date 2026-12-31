@@ -15,17 +15,18 @@ import { Button } from '@diorama/pico';
 
 ## Rules of the kit
 
-- **One ink.** Lines, outlines, grooves, shadows and the dim behind a dialog are all made from
-  `--pico-shade`, a dark violet blue. In dark mode, lines are made from its pale partner,
+- **One ink.** Lines, outlines, grooves and shadows are all made from `--pico-shade`, a dark violet
+  blue. The dim behind a dialog is the exception: it covers the whole window, so it's nearly neutral. In dark mode, lines are made from its pale partner,
   `--pico-gleam`. Never add a plain grey, a pure black or a pure white.
 - **Buttons are keys.** The face of a button is one flat colour, and two pixels of its side show
-  below it. Press it and the face drops onto the page, as a key does on a desk calculator. Only buttons do
-  this. A select is raised but doesn't travel, because it lines up with the fields around it.
+  below it. Press it and the face drops onto the page, as a key does on a desk calculator. A toggle
+  is a key that stays down, filled with ink, until you press it again. Only buttons do this. A select is raised but doesn't travel, because it lines up with the fields around it.
 - **Everything else is flat.** Depth is one fine line and one short shadow. Nothing glows, and only
   cards and what floats over the page cast a longer shadow.
 - **What you press stands up, and what you fill in is pressed down.** Buttons, selects and the
-  chosen tab are raised. Tabs, toolbars and menu bars are the one mix: a groove of flat choices, where
-  only the one in use stands up. Fields, tick boxes and tracks are sunk and tinted. A raised
+  chosen tab are raised. Tabs, toolbars, toggle groups and menu bars are a groove of flat choices. The
+  tab you're on stands up in it, and a toggle that's on is filled with ink.
+  A collapsible or an accordion is a card that opens, not a button. Fields, tick boxes and tracks are sunk and tinted. A raised
   control sinks while you hold it or while its menu is open.
 - **The strong colour means official or on.** It fills the main button, the `official` tag on a
   record and whatever is switched on. It also marks links, the chosen item and the section you are

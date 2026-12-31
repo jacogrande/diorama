@@ -1,42 +1,11 @@
 /* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+/* The rest comes from accordion.module.css. */
+/* Keeps the card from widening as it opens, when the title is shorter than what's inside. */
 .Collapsible {
-  display: flex;
-  width: 12rem;
-  flex-direction: column;
-  color: var(--pico-ink);
-}
-.Icon {
-  color: var(--pico-muted);
-  transition: transform var(--pico-slow) var(--pico-ease);
-}
-.Trigger {
-  justify-content: space-between;
-  padding: 0 0.5rem 0 0.75rem;
-  &[data-panel-open] .Icon {
-    transform: rotate(90deg);
-  }
-}
-.Panel {
-  box-sizing: border-box;
-  display: flex;
-  height: var(--collapsible-panel-height);
-  flex-direction: column;
-  justify-content: end;
-  overflow: hidden;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  transition: height var(--pico-slow) var(--pico-ease);
-  &[hidden]:not([hidden='until-found']) {
-    display: none;
-  }
-  &[data-starting-style],
-  &[data-ending-style] {
-    height: 0;
-  }
+  min-width: 12rem;
 }
 .Content {
   display: flex;
   flex-direction: column;
   gap: 0.375rem;
-  padding: 0.5rem 0.75rem;
 }

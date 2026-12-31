@@ -1,0 +1,5 @@
+/* A toggle on its own is a key that stays down. */
+.Toggle {
+  width: var(--pico-control);
+  padding: 0;
+}

@@ -430,6 +430,11 @@
           "target": "@ui/pico/toggle-group.tsx"
         },
         {
+          "path": "src/components/toggle.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/toggle.module.css"
+        },
+        {
           "path": "src/components/toggle.tsx",
           "type": "registry:file",
           "target": "@ui/pico/toggle.tsx"
@@ -989,6 +994,11 @@
       ],
       "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
+        {
+          "path": "src/components/accordion.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/accordion.module.css"
+        },
         {
           "path": "src/components/collapsible.module.css",
           "type": "registry:file",
@@ -2723,6 +2733,11 @@
           "path": "src/components/theme.module.css",
           "type": "registry:file",
           "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "src/components/toggle.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/toggle.module.css"
         },
         {
           "path": "src/components/toggle.tsx",

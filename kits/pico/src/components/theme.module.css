@@ -34,7 +34,8 @@
   /* The empty part of a bar. It has to show how far there is to go. */
   --pico-rail: rgb(var(--pico-shade) / 0.18);
   --pico-off: rgb(var(--pico-shade) / 0.09);
-  --pico-scrim: rgb(var(--pico-shade) / 0.38);
+  /* Nearly neutral. It covers the whole window, where the shade itself would turn the page purple. */
+  --pico-scrim: rgb(24 24 36 / 0.42);
 
   /* Stamp ink: a fill, small text and marks, and a wash behind the current place. */
   --pico-accent: #5c54f3;
@@ -73,13 +74,13 @@
   --pico-thumb: 0 0 0 1px rgb(var(--pico-shade) / 0.34), 0 1px 3px rgb(var(--pico-shade) / 0.28);
 
   /*
-   * Buttons are keys. The face is one flat colour with a line of light along its top, and two pixels
-   * of the side show below it. Pressing the key brings the face down over the side.
+   * Buttons are keys. The face is one flat colour, and two pixels of the side show below it. Pressing
+   * the key brings the face down over the side. Indigo and dark faces also catch a line of light along
+   * the top. A white one can't, and the line would show as soon as hover tints the face.
    */
   --pico-key-side: #c3c5e0;
   --pico-key:
-    inset 0 1px 0 var(--pico-raised), 0 2px 0 var(--pico-key-side),
-    0 0 0 1px rgb(var(--pico-shade) / 0.18), 0 2px 0 1px rgb(var(--pico-shade) / 0.16),
+    0 2px 0 var(--pico-key-side), 0 0 0 1px rgb(var(--pico-shade) / 0.18), 0 2px 0 1px rgb(var(--pico-shade) / 0.16),
     0 4px 5px -1px rgb(var(--pico-shade) / 0.18);
   --pico-key-down:
     0 0 0 1px rgb(var(--pico-shade) / 0.24), inset 0 1px 3px rgb(var(--pico-shade) / 0.16);
@@ -488,11 +489,26 @@ h3 {
   box-shadow: var(--pico-groove);
 }
 
-/* A bare control that can stay on. The chosen one stands up, and still shows when disabled. */
+/* A button that can stay on. While it is on, it is held down and filled with ink. */
 .Chosen[data-pressed] {
-  background-color: var(--pico-raised);
-  box-shadow: var(--pico-lift);
-  color: var(--pico-mark);
+  background-color: var(--pico-accent);
+  box-shadow: var(--pico-accent-key-down);
+  color: var(--pico-on-accent);
+
+  @media (hover: hover) {
+    &:hover {
+      background-color: var(--pico-accent-hover);
+    }
+  }
+
+  &:active {
+    background-color: var(--pico-accent-side);
+  }
+
+  /* Outside the fill, where the ring can be seen. */
+  &:focus-visible {
+    outline-offset: 2px;
+  }
 
   &[data-disabled] {
     background-color: var(--pico-press);
@@ -500,9 +516,12 @@ h3 {
     color: var(--pico-ink);
   }
 
+  /* Set through the variables, so that hover and press keep the system's colours too. */
   @media (forced-colors: active) {
-    background-color: Highlight;
-    color: HighlightText;
+    --pico-accent: Highlight;
+    --pico-accent-hover: Highlight;
+    --pico-accent-side: Highlight;
+    --pico-on-accent: HighlightText;
     forced-color-adjust: none;
   }
 }

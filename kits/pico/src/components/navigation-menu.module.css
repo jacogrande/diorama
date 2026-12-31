@@ -24,6 +24,9 @@
   justify-content: center;
   color: var(--pico-muted);
   transition: transform var(--pico-slow) var(--pico-ease);
+  @media (forced-colors: active) {
+    color: CanvasText;
+  }
   &[data-popup-open] {
     transform: rotate(180deg);
   }

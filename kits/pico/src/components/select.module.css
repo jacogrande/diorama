@@ -32,6 +32,9 @@
   svg {
     flex-shrink: 0;
     color: var(--pico-muted);
+    @media (forced-colors: active) {
+      color: CanvasText;
+    }
   }
   &[data-invalid][data-invalid][data-invalid] {
     box-shadow:
