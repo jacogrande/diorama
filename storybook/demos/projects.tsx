@@ -10,6 +10,7 @@ import { Menu } from '@kit/menu';
 import { Menubar, MenubarMenu } from '@kit/menubar';
 import { Meter } from '@kit/meter';
 import { Progress } from '@kit/progress';
+import { Table } from '@kit/table';
 import { Toast } from '@kit/toast';
 import { SelectField, Toasts } from './shared';
 import s from './demo.module.css';
@@ -163,25 +164,25 @@ function Projects() {
         <SelectField label="Status" items={filters} value={status} onValueChange={setStatus} />
       </div>
 
-      <div className={s.TableWrap}>
-        <table className={s.Table}>
-          <thead>
-            <tr>
-              <th scope="col">Name</th>
-              <th scope="col">Owner</th>
-              <th scope="col">Status</th>
-              <th scope="col">Progress</th>
-              <th scope="col">Actions</th>
-            </tr>
-          </thead>
-          <tbody>
+      <Table.Container className={s.Block}>
+        <Table.Root aria-label="Projects">
+          <Table.Header>
+            <Table.Row>
+              <Table.Head>Name</Table.Head>
+              <Table.Head>Owner</Table.Head>
+              <Table.Head>Status</Table.Head>
+              <Table.Head data-numeric>Progress</Table.Head>
+              <Table.Head>Actions</Table.Head>
+            </Table.Row>
+          </Table.Header>
+          <Table.Body>
             {visible.map((project) => (
-              <tr key={project.id}>
-                <th scope="row">{project.name}</th>
-                <td>{project.owner}</td>
-                <td>{statusLabels[project.status]}</td>
-                <td>{project.progress}%</td>
-                <td>
+              <Table.Row key={project.id}>
+                <Table.RowHead>{project.name}</Table.RowHead>
+                <Table.Cell>{project.owner}</Table.Cell>
+                <Table.Cell>{statusLabels[project.status]}</Table.Cell>
+                <Table.Cell data-numeric>{project.progress}%</Table.Cell>
+                <Table.Cell>
                   <Menu.Root>
                     <Menu.Trigger aria-label={`Actions for ${project.name}`}>
                       Actions <CaretDownIcon />
@@ -203,31 +204,29 @@ function Projects() {
                       </Menu.Positioner>
                     </Menu.Portal>
                   </Menu.Root>
-                </td>
-              </tr>
+                </Table.Cell>
+              </Table.Row>
             ))}
             {visible.length === 0 && (
-              <tr>
-                <td colSpan={5}>
-                  <div className={s.Row}>
-                    {projects.length === 0 ? (
-                      <>
-                        No projects yet.
-                        <Button onClick={() => setCreating(true)}>New project</Button>
-                      </>
-                    ) : (
-                      <>
-                        No projects match these filters.
-                        <Button onClick={clearFilters}>Clear filters</Button>
-                      </>
-                    )}
-                  </div>
-                </td>
-              </tr>
+              <Table.Empty colSpan={5}>
+                <div className={s.Row}>
+                  {projects.length === 0 ? (
+                    <>
+                      No projects yet.
+                      <Button onClick={() => setCreating(true)}>New project</Button>
+                    </>
+                  ) : (
+                    <>
+                      No projects match these filters.
+                      <Button onClick={clearFilters}>Clear filters</Button>
+                    </>
+                  )}
+                </div>
+              </Table.Empty>
             )}
-          </tbody>
-        </table>
-      </div>
+          </Table.Body>
+        </Table.Root>
+      </Table.Container>
 
       <Meter.Root value={projects.length} max={10}>
         <Meter.Label>Projects used</Meter.Label>

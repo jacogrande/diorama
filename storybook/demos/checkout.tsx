@@ -9,6 +9,7 @@ import { Form } from '@kit/form';
 import { CaretDownIcon, CheckIcon, MinusIcon, PlusIcon, XIcon } from '@kit/icons';
 import { NumberField } from '@kit/number-field';
 import { Radio, RadioGroup, RadioGroupCaption, RadioGroupItem } from '@kit/radio-group';
+import { Table } from '@kit/table';
 import s from './demo.module.css';
 
 const PRICE = 48;
@@ -168,20 +169,28 @@ export default function CheckoutDemo() {
               </NumberField.Increment>
             </NumberField.Group>
           </NumberField.Root>
-          <dl className={s.Summary}>
-            <div>
-              <dt>Subtotal</dt>
-              <dd>{money.format(subtotal)}</dd>
-            </div>
-            <div>
-              <dt>Shipping</dt>
-              <dd>{shipping === 0 ? 'Free' : money.format(shipping)}</dd>
-            </div>
-            <div className={s.Total}>
-              <dt>Total</dt>
-              <dd>{money.format(subtotal + shipping)}</dd>
-            </div>
-          </dl>
+          <Table.Container className={s.Full}>
+            <Table.Root aria-label="Order summary">
+              <Table.Body>
+                <Table.Row>
+                  <Table.RowHead>Subtotal</Table.RowHead>
+                  <Table.Cell data-numeric>{money.format(subtotal)}</Table.Cell>
+                </Table.Row>
+                <Table.Row>
+                  <Table.RowHead>Shipping</Table.RowHead>
+                  <Table.Cell data-numeric>
+                    {shipping === 0 ? 'Free' : money.format(shipping)}
+                  </Table.Cell>
+                </Table.Row>
+              </Table.Body>
+              <Table.Footer>
+                <Table.Row>
+                  <Table.RowHead>Total</Table.RowHead>
+                  <Table.Cell data-numeric>{money.format(subtotal + shipping)}</Table.Cell>
+                </Table.Row>
+              </Table.Footer>
+            </Table.Root>
+          </Table.Container>
           <Accordion.Root>
             {questions.map((question) => (
               <Accordion.Item key={question.title}>
