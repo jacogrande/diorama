@@ -127,3 +127,8 @@ import { Card, Code, Table, Tag } from '@diorama/pico';
 
 The **Pico** page in Storybook puts it all together on one screen, where a clerk publishes a meeting
 packet. The code is `src/pages/meetings.tsx`.
+
+## Same as baseline
+
+The API is Base UI's, with the same extra parts as the [baseline kit](../baseline/README.md). The
+linter rules extend baseline's.
