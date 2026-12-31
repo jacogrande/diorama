@@ -131,4 +131,7 @@ packet. The code is `src/pages/meetings.tsx`.
 ## Same as baseline
 
 The API is Base UI's, with the same extra parts as the [baseline kit](../baseline/README.md). The
-linter rules extend baseline's.
+linter rules extend baseline's and add one, `pico/known-tone`. It reports a `data-tone` that `Tag` or
+`Button` doesn't have, because a misspelled one looks like a neutral tag or a quiet button and nothing else says so. It can't
+follow a tone that comes from a variable. The rule is in `oxlint-plugin-pico.mjs`, with the list of
+tones.

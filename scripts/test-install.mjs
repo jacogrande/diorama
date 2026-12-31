@@ -13,11 +13,12 @@ const oxlint = path.resolve('node_modules/.bin/oxlint');
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'diorama-install-'));
 const registry = path.join(temp, 'registry');
 
-/** One mistake for each place the rules come from: Oxlint, Outtrue and our own plugin. */
+/** One mistake for each place the rules come from: Oxlint, Outtrue and our own plugins. */
 const mistakes = {
   'jsx-a11y/alt-text': '<img src="photo.png" />',
   'outtrue/no-rebuilt-primitives': '<button type="button">Save</button>',
   'baseline/no-em-dash': '<p>Save \u2014 then close</p>',
+  'pico/known-tone': '<Tag data-tone="offical">Published</Tag>',
 };
 
 const app = {

@@ -1,4 +1,8 @@
 {
   "$schema": "../../node_modules/oxlint/configuration_schema.json",
-  "extends": ["../baseline/oxlint.json"]
+  "extends": ["../baseline/oxlint.json"],
+  "jsPlugins": [{ "name": "pico", "specifier": "./oxlint-plugin-pico.mjs" }],
+  "rules": {
+    "pico/known-tone": "error"
+  }
 }
