@@ -1,0 +1,11 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Menubar {
+  align-items: center;
+}
+.MenuTrigger {
+  padding: 0 0.625rem;
+  &[data-popup-open] {
+    background-color: var(--pico-raised);
+    box-shadow: var(--pico-lift);
+  }
+}

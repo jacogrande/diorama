@@ -1,0 +1,8 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  width: 100%;
+  max-width: 16rem;
+}

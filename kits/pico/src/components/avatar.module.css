@@ -1,0 +1,33 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Root {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  vertical-align: middle;
+  width: 2rem;
+  height: 2rem;
+  overflow: hidden;
+  border: var(--pico-frame);
+  border-radius: 100%;
+  background-color: color-mix(in oklab, var(--pico-raised), var(--pico-focus) 16%);
+  box-shadow: var(--pico-lift);
+  color: var(--pico-ink);
+  font-family: var(--pico-font);
+  font-size: 0.8125rem;
+  font-weight: 620;
+  line-height: 1;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.Image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.Fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}

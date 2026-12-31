@@ -1,0 +1,10 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3125rem;
+}
+.Input {
+  width: 10rem;
+}

@@ -1,0 +1,40 @@
+/* Rows of records. Put it straight inside a Card, so its lines run to the card's edges. */
+.Table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--pico-ink);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  th,
+  td {
+    height: 2.375rem;
+    padding: 0.25rem 0.75rem 0.25rem 0;
+    box-sizing: border-box;
+    text-align: start;
+    vertical-align: middle;
+    &:first-child {
+      padding-left: 1rem;
+    }
+    &:last-child {
+      padding-right: 1rem;
+    }
+  }
+  thead th {
+    height: 2rem;
+    color: var(--pico-muted);
+    font-size: 0.8125rem;
+    font-weight: 560;
+    white-space: nowrap;
+  }
+  tbody th {
+    font-weight: 520;
+  }
+  tbody tr {
+    border-top: 1px solid var(--pico-line);
+  }
+  /* Numbers line up on the right. */
+  [data-numeric] {
+    font-variant-numeric: tabular-nums;
+    text-align: end;
+  }
+}

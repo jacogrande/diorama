@@ -51,6 +51,28 @@
         "react-dom": "^18.0.0 || ^19.0.0",
       },
     },
+    "kits/pico": {
+      "name": "@diorama/pico",
+      "version": "0.1.0",
+      "dependencies": {
+        "@base-ui/react": "1.10.0",
+        "@fontsource-variable/ibm-plex-sans": "^6.0.2",
+        "@fontsource/ibm-plex-mono": "^6.0.2",
+        "@phosphor-icons/react": "^2.1.10",
+      },
+      "devDependencies": {
+        "@types/react": "^19.3.4",
+        "@types/react-dom": "^19.0.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "typescript": "^7.1.2",
+        "vite": "^8.4.6",
+      },
+      "peerDependencies": {
+        "react": "^18.0.0 || ^19.0.0",
+        "react-dom": "^18.0.0 || ^19.0.0",
+      },
+    },
     "kits/water": {
       "name": "@diorama/water",
       "version": "0.1.0",
@@ -162,6 +184,8 @@
 
     "@diorama/crayon": ["@diorama/crayon@workspace:kits/crayon"],
 
+    "@diorama/pico": ["@diorama/pico@workspace:kits/pico"],
+
     "@diorama/storybook": ["@diorama/storybook@workspace:storybook"],
 
     "@diorama/water": ["@diorama/water@workspace:kits/water"],
@@ -236,11 +260,15 @@
 
     "@floating-ui/utils": ["@floating-ui/utils@0.2.13", "", {}, "sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg=="],
 
+    "@fontsource-variable/ibm-plex-sans": ["@fontsource-variable/ibm-plex-sans@6.0.2", "", {}, "sha512-wfWqqQ5O27vEkAUZedy5Nt50RHG07lzC+kM9fKwfjx+CUNEYEfiVmg1/2yFMyRod/EHsZnRn2RFqhFV7qvFgdw=="],
+
     "@fontsource-variable/inter": ["@fontsource-variable/inter@6.0.1", "", {}, "sha512-VFakf7imBMTVCdtuReS2pq/Bg7oD+aN6iEl50LgA9Xtw8+IiI94JDRfTNhzbtSrOB5a30GddSB0xLOxqvaa8Hw=="],
 
     "@fontsource-variable/newsreader": ["@fontsource-variable/newsreader@6.0.2", "", {}, "sha512-J/tEijqr59CT1pYd9BJm9T4//7VwRXf9xJWiJGX+6UNB4NFwPFhygn+LNa39tUslAWvBQKbL4AELk/3fY1NL5w=="],
 
     "@fontsource-variable/uncut-sans": ["@fontsource-variable/uncut-sans@6.0.0", "", {}, "sha512-OK0pn79qXBMWQIbE8CKfJce7vKUUf+siZpuiWVUvW/caQDMNJwIpgrWHqZb3o3hNTB8VRWCY/TGPWQz3ukh6KA=="],
+
+    "@fontsource/ibm-plex-mono": ["@fontsource/ibm-plex-mono@6.0.2", "", {}, "sha512-V/9XUpu/iwziyfqqoXkUIaj5ZtlEqXOazKImPg9WSL2vlx4GK1zUhSgnquJuv8S4f+FGAl9YdQCBsa16OR0sig=="],
 
     "@isaacs/nonrecursive-glob-match": ["@isaacs/nonrecursive-glob-match@1.1.13", "", {}, "sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ=="],
 
@@ -385,6 +413,8 @@
     "@oxlint/binding-win32-ia32-msvc": ["@oxlint/binding-win32-ia32-msvc@1.100.0", "", { "os": "win32", "cpu": "ia32" }, "sha512-qHtrj8M+hks0YBSsow8SUM/Tz3OXdPwsR7WQbKaf2t37r6oVZsoHYj/UIevLeHc7JfGzsL2YLibh+k0idgbb6A=="],
 
     "@oxlint/binding-win32-x64-msvc": ["@oxlint/binding-win32-x64-msvc@1.100.0", "", { "os": "win32", "cpu": "x64" }, "sha512-SZuxZpXZpK80I6aLa4YzV3U7CQwTpaw9yMLa0Gf7MDxD+qO3TMFbM2yZtAdiF/4SR00rYQbJN0jeg6JHf2jxCQ=="],
+
+    "@phosphor-icons/react": ["@phosphor-icons/react@2.1.10", "", { "peerDependencies": { "react": ">= 16.8", "react-dom": ">= 16.8" } }, "sha512-vt8Tvq8GLjheAZZYa+YG/pW7HDbov8El/MANW8pOAz4eGxrwhnbfrQZq0Cp4q8zBEu8NIhHdnr+r8thnfRSNYA=="],
 
     "@rolldown/binding-android-arm-eabi": ["@rolldown/binding-android-arm-eabi@1.6.0", "", { "os": "android", "cpu": "arm" }, "sha512-YMjMgmqf/nk+tzo2uKPmggduG4Ep9PU55Q9neFpo1b22ptLEl0+Ojww4pPh9uFaI7En7ylfX/RUh9WU6RBGq6w=="],
 

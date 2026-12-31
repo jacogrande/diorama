@@ -1,0 +1,36 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+/* The one dark surface, so a hint never looks like something to press. */
+.Popup {
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 0.1875rem 0.5rem;
+  border: var(--pico-frame);
+  border-radius: var(--pico-r-inner);
+  background-color: var(--pico-ink);
+  box-shadow:
+    0 1px 3px rgb(var(--pico-shade) / 0.3),
+    0 8px 18px -4px rgb(var(--pico-shade) / 0.5);
+  color: var(--pico-surface);
+  font-family: var(--pico-font);
+  font-size: 0.8125rem;
+  font-weight: 520;
+  line-height: 1.25rem;
+  transform-origin: var(--transform-origin);
+  transition:
+    scale var(--pico-quick) var(--pico-ease),
+    opacity var(--pico-quick) var(--pico-ease);
+  &[data-starting-style],
+  &[data-ending-style] {
+    opacity: 0;
+    scale: 0.97;
+  }
+  &[data-instant] {
+    transition: none;
+  }
+}
+.Arrow::before {
+  background-color: var(--pico-ink);
+  box-shadow: none;
+}

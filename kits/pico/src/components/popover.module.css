@@ -1,0 +1,31 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Popup {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  width: var(--popup-width, auto);
+  height: var(--popup-height, auto);
+  max-width: min(31.25rem, var(--available-width));
+  padding: 0.75rem 0.875rem;
+}
+.Title {
+  margin: 0;
+  padding-right: 2rem;
+  letter-spacing: normal;
+}
+.Link {
+  align-self: flex-start;
+}
+.Close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  height: 1.5rem;
+  min-width: 1.5rem;
+  color: var(--pico-muted);
+}
+.IconButton {
+  width: var(--pico-control);
+  padding: 0;
+}

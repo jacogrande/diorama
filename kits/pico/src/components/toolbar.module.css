@@ -1,0 +1,33 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Toolbar {
+  align-items: center;
+  flex-wrap: wrap;
+  width: min(37.5rem, 100vw - 2rem);
+  max-width: 100%;
+}
+.Group {
+  display: flex;
+  gap: 0.125rem;
+}
+.Button {
+  &[aria-pressed] {
+    padding: 0 0.625rem;
+  }
+  &[role='combobox'] {
+    min-width: 8rem;
+    justify-content: space-between;
+    padding: 0 0.5rem;
+  }
+}
+.Separator {
+  width: 1px;
+  height: 1rem;
+  margin: 0.25rem;
+  background-color: var(--pico-divide);
+}
+.Link {
+  flex: 0 0 auto;
+  align-self: center;
+  margin-inline: auto 0.625rem;
+  font-size: 0.8125rem;
+}

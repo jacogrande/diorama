@@ -1,0 +1,49 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+/* On top of the shared raised control. Without a tone, it is the main button. */
+.Button {
+  &:not([data-tone], [data-disabled]) {
+    background-color: var(--pico-accent);
+    box-shadow: var(--pico-accent-key);
+    color: var(--pico-on-accent);
+    font-weight: 620;
+    @media (hover: hover) {
+      &:hover {
+        background-color: var(--pico-accent-hover);
+      }
+    }
+    &:active,
+    &[data-popup-open] {
+      background-color: var(--pico-accent-hover);
+      box-shadow: var(--pico-accent-key-down);
+    }
+  }
+  /* For an action repeated down a list, where a column of raised keys would drown the records. */
+  &[data-tone='flat'] {
+    --travel: 0px;
+    box-shadow: none;
+    &:not(:hover, :active, [data-popup-open]) {
+      background-color: transparent;
+    }
+    @media (hover: hover) {
+      &:hover:not([data-disabled]) {
+        background-color: var(--pico-hover);
+      }
+    }
+    &:active:not([data-disabled]),
+    &[data-popup-open] {
+      background-color: var(--pico-press);
+    }
+  }
+  /* For what can't be undone. It stays quiet, so it never competes with the main button. */
+  &[data-tone='danger']:not([data-disabled]) {
+    color: var(--pico-bad);
+    @media (hover: hover) {
+      &:hover {
+        background-color: var(--pico-bad-wash);
+      }
+    }
+    &:active {
+      background-color: var(--pico-bad-wash);
+    }
+  }
+}

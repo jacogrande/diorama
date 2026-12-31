@@ -1,0 +1,75 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Root {
+  width: 100%;
+  max-width: 20rem;
+}
+.List {
+  position: relative;
+  margin-bottom: 0.75rem;
+}
+.Tab {
+  padding: 0 0.75rem;
+  color: var(--pico-muted);
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      background-color: transparent;
+      color: var(--pico-ink);
+    }
+  }
+  &[data-active] {
+    color: var(--pico-ink);
+  }
+}
+.Indicator {
+  box-sizing: border-box;
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  top: 0;
+  width: var(--active-tab-width);
+  height: var(--active-tab-height);
+  translate: var(--active-tab-left) var(--active-tab-top);
+  border: var(--pico-frame);
+  border-radius: var(--pico-r-inner);
+  background-color: var(--pico-raised);
+  box-shadow: var(--pico-lift);
+  transition:
+    translate var(--pico-slow) var(--pico-ease),
+    width var(--pico-slow) var(--pico-ease);
+}
+.PanelViewport {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  min-height: 8rem;
+  border: var(--pico-frame);
+  border-radius: var(--pico-r-card);
+  background-color: var(--pico-surface);
+  box-shadow: var(--pico-card);
+}
+.Panel {
+  box-sizing: border-box;
+  grid-area: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 1rem;
+  border-radius: var(--pico-r-card);
+  outline: 0;
+  color: var(--pico-ink);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  text-align: center;
+  &:focus-visible {
+    outline: 2px solid var(--pico-focus);
+    outline-offset: 2px;
+  }
+  &[hidden] {
+    display: none;
+  }
+}
+.Paragraph {
+  margin: 0;
+}

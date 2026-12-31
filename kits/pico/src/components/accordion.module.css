@@ -1,0 +1,81 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Accordion {
+  box-sizing: border-box;
+  display: flex;
+  max-width: 20rem;
+  width: 100%;
+  flex-direction: column;
+  border: var(--pico-frame);
+  border-radius: var(--pico-r-card);
+  background-color: var(--pico-surface);
+  box-shadow: var(--pico-card);
+  color: var(--pico-ink);
+}
+.Item {
+  & + & {
+    border-top: 1px solid var(--pico-line);
+  }
+}
+.Header {
+  margin: 0;
+  letter-spacing: normal;
+}
+.Trigger {
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0.875rem;
+  margin: 0;
+  border: none;
+  border-radius: var(--pico-r-card);
+  background-color: transparent;
+  color: inherit;
+  font-family: var(--pico-font);
+  font-size: 0.875rem;
+  font-weight: 520;
+  line-height: 1.25rem;
+  text-align: left;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  @media (hover: hover) {
+    &:hover:not([data-disabled]) {
+      color: var(--pico-mark);
+    }
+  }
+  &[data-disabled] {
+    color: var(--pico-muted);
+    cursor: default;
+  }
+  &:focus-visible {
+    outline: 2px solid var(--pico-focus);
+    outline-offset: -2px;
+  }
+}
+.Icon {
+  flex-shrink: 0;
+  color: var(--pico-muted);
+  transition: transform var(--pico-slow) var(--pico-ease);
+  [data-panel-open] > & {
+    transform: rotate(45deg);
+  }
+}
+.Panel {
+  box-sizing: border-box;
+  height: var(--accordion-panel-height);
+  overflow: hidden;
+  color: var(--pico-muted);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  transition: height var(--pico-slow) var(--pico-ease);
+  &[data-starting-style],
+  &[data-ending-style] {
+    height: 0;
+  }
+}
+.Content {
+  padding: 0 0.875rem 0.75rem;
+}

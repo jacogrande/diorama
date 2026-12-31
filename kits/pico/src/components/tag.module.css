@@ -1,0 +1,35 @@
+/*
+ * The state of a record. It always says the state in words, so colour is never the only sign. It is
+ * the only round-ended label, so it never looks like a button.
+ */
+.Tag {
+  display: inline-block;
+  padding: 0 0.5rem;
+  /* Barely there: a little of the text colour, so each tone gets its own. */
+  border: 1px solid color-mix(in oklab, currentColor 18%, transparent);
+  border-radius: 1rem;
+  background-color: var(--pico-off);
+  color: var(--pico-muted);
+  font-size: 0.8125rem;
+  font-weight: 560;
+  line-height: 1.125rem;
+  white-space: nowrap;
+  /* The ink that makes a record official: published, adopted, signed. */
+  &[data-tone='official'] {
+    border-color: var(--pico-accent-hover);
+    background-color: var(--pico-accent);
+    color: var(--pico-on-accent);
+  }
+  &[data-tone='ok'] {
+    background-color: var(--pico-ok-wash);
+    color: var(--pico-ok);
+  }
+  &[data-tone='warn'] {
+    background-color: var(--pico-warn-wash);
+    color: var(--pico-warn);
+  }
+  &[data-tone='bad'] {
+    background-color: var(--pico-bad-wash);
+    color: var(--pico-bad);
+  }
+}

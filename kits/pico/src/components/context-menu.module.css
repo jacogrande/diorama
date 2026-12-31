@@ -1,0 +1,21 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+/* The area to right-click. Its menu's own styles are in menu.module.css. */
+.Trigger {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 16rem;
+  aspect-ratio: 5 / 3;
+  border: var(--pico-frame);
+  border-radius: var(--pico-r-card);
+  outline: 0;
+  background-color: var(--pico-track);
+  box-shadow: var(--pico-groove);
+  color: var(--pico-muted);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  -webkit-user-select: none;
+  user-select: none;
+}

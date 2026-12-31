@@ -1,0 +1,592 @@
+/*
+ * Every colour, corner, shadow and timing in the kit, then the few surfaces that all components
+ * are made from. styled.tsx loads this file, so it comes with every component.
+ */
+:root {
+  color-scheme: light dark;
+
+  --pico-font: 'IBM Plex Sans Variable', sans-serif;
+  /* Only for codes. See code.tsx. */
+  --pico-code: 'IBM Plex Mono', monospace;
+
+  /*
+   * One hue, 283 degrees in OKLCH, runs through every white, grey and black. The tint is faint near
+   * white, strongest in the middle and dark tones, and never missing, so nothing looks yellow.
+   */
+  --pico-page: #f3f4fc;
+  --pico-surface: #fbfbff;
+  --pico-raised: #fefeff;
+  --pico-raised-hover: #f5f5fd;
+  --pico-field: #f5f6fd;
+  --pico-ink: #22223c;
+  --pico-muted: #53546f;
+
+  /* One shadow colour. Lines, outlines, tracks and shadows are all made from it. */
+  --pico-shade: 48 42 105;
+  /* Its pale partner: light along the top of a key, and every line in dark mode. */
+  --pico-gleam: 206 208 248;
+  --pico-line: rgb(var(--pico-shade) / 0.13);
+  --pico-edge: rgb(var(--pico-shade) / 0.58);
+  --pico-hover: rgb(var(--pico-shade) / 0.09);
+  --pico-press: rgb(var(--pico-shade) / 0.15);
+  --pico-divide: rgb(var(--pico-shade) / 0.24);
+  --pico-track: rgb(var(--pico-shade) / 0.1);
+  /* The empty part of a bar. It has to show how far there is to go. */
+  --pico-rail: rgb(var(--pico-shade) / 0.18);
+  --pico-off: rgb(var(--pico-shade) / 0.09);
+  --pico-scrim: rgb(var(--pico-shade) / 0.38);
+
+  /* Stamp ink: a fill, small text and marks, and a wash behind the current place. */
+  --pico-accent: #5c54f3;
+  --pico-accent-hover: #5145e1;
+  --pico-on-accent: #fdfdff;
+  --pico-mark: #4d41d8;
+  --pico-wash: #eaebfe;
+
+  --pico-focus: #4d41d8;
+
+  /*
+   * Status colours lean towards the same hue: teal for green, gold for amber, raspberry for red.
+   * Their washes have some of the kit's violet mixed in.
+   */
+  --pico-bad: #a00358;
+  --pico-bad-wash: #f9e5ef;
+  --pico-ok: #006655;
+  --pico-ok-wash: #d7f4f1;
+  --pico-warn: #785503;
+  --pico-warn-wash: #fcecc9;
+
+  /* Depth is one fine line and one short shadow. Only buttons are shaded. */
+  --pico-lift: 0 0 0 1px rgb(var(--pico-shade) / 0.15), 0 1px 2px rgb(var(--pico-shade) / 0.12);
+  --pico-card:
+    0 0 0 1px rgb(var(--pico-shade) / 0.1), 0 1px 3px rgb(var(--pico-shade) / 0.07),
+    0 10px 24px -8px rgb(var(--pico-shade) / 0.16);
+  --pico-float:
+    0 0 0 1px rgb(var(--pico-shade) / 0.1), 0 3px 8px rgb(var(--pico-shade) / 0.1),
+    0 18px 36px -8px rgb(var(--pico-shade) / 0.3);
+  --pico-sink: inset 0 0 0 1px var(--pico-edge), inset 0 1px 2px rgb(var(--pico-shade) / 0.07);
+  --pico-groove:
+    inset 0 0 0 1px rgb(var(--pico-shade) / 0.07), inset 0 1px 2px rgb(var(--pico-shade) / 0.08);
+  --pico-pushed:
+    inset 0 0 0 1px rgb(var(--pico-shade) / 0.2), inset 0 1px 2px rgb(var(--pico-shade) / 0.14);
+
+  --pico-thumb: 0 0 0 1px rgb(var(--pico-shade) / 0.34), 0 1px 3px rgb(var(--pico-shade) / 0.28);
+
+  /*
+   * Buttons are keys. The face is one flat colour with a line of light along its top, and two pixels
+   * of the side show below it. Pressing the key brings the face down over the side.
+   */
+  --pico-key-side: #c3c5e0;
+  --pico-key:
+    inset 0 1px 0 var(--pico-raised), 0 2px 0 var(--pico-key-side),
+    0 0 0 1px rgb(var(--pico-shade) / 0.18), 0 2px 0 1px rgb(var(--pico-shade) / 0.16),
+    0 4px 5px -1px rgb(var(--pico-shade) / 0.18);
+  --pico-key-down:
+    0 0 0 1px rgb(var(--pico-shade) / 0.24), inset 0 1px 3px rgb(var(--pico-shade) / 0.16);
+  --pico-accent-side: #392ea7;
+  --pico-accent-key:
+    inset 0 1px 0 rgb(var(--pico-gleam) / 0.38), 0 2px 0 var(--pico-accent-side),
+    0 0 0 1px rgb(57 46 167 / 0.7), 0 2px 0 1px rgb(57 46 167 / 0.6),
+    0 4px 5px -1px rgb(var(--pico-shade) / 0.3);
+  --pico-accent-key-down: 0 0 0 1px rgb(57 46 167 / 0.8), inset 0 1px 3px rgb(19 15 71 / 0.45);
+
+  /* The same ink pressed into the page, for whatever is switched on. */
+  --pico-inked: inset 0 0 0 1px rgb(57 46 167 / 0.35);
+
+  --pico-control: 2rem;
+  /* Corners: things inside a control, things in a groove, controls and rows, then surfaces. */
+  --pico-r-small: 0.25rem;
+  --pico-r-inner: 0.375rem;
+  --pico-r: 0.5rem;
+  --pico-r-card: 0.75rem;
+
+  /* Speeds: keys going down and small things leaving, small changes, large ones, long travel. */
+  --pico-snap: 80ms;
+  --pico-quick: 120ms;
+  --pico-slow: 180ms;
+  --pico-travel: 280ms;
+  --pico-ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --pico-glide: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Shadows vanish in Windows high contrast mode, so surfaces get a real border there. */
+  --pico-frame: 0 solid;
+
+  @media (prefers-color-scheme: dark) {
+    --pico-page: #121221;
+    --pico-surface: #1c1c2f;
+    --pico-raised: #2d2d48;
+    --pico-raised-hover: #373755;
+    --pico-field: #0e0e1a;
+    --pico-ink: #ebecf5;
+    --pico-muted: #aaacc5;
+
+    /* On dark, lines catch light and shadows go nearly black. */
+    --pico-shade: 2 2 10;
+    --pico-line: rgb(var(--pico-gleam) / 0.13);
+    --pico-edge: rgb(var(--pico-gleam) / 0.48);
+    --pico-hover: rgb(var(--pico-gleam) / 0.11);
+    --pico-press: rgb(var(--pico-gleam) / 0.18);
+    --pico-divide: rgb(var(--pico-gleam) / 0.24);
+    --pico-track: rgb(var(--pico-shade) / 0.4);
+    --pico-rail: rgb(var(--pico-gleam) / 0.2);
+    --pico-off: rgb(var(--pico-gleam) / 0.08);
+    --pico-scrim: rgb(var(--pico-shade) / 0.62);
+
+    --pico-accent: #5e58f4;
+    --pico-accent-hover: #544ce2;
+    --pico-mark: #acb5f7;
+    --pico-wash: #272757;
+
+    --pico-focus: #acb5f7;
+
+    --pico-bad: #fe9bbd;
+    --pico-bad-wash: #431730;
+    --pico-ok: #72dbc1;
+    --pico-ok-wash: #103132;
+    --pico-warn: #f4c767;
+    --pico-warn-wash: #3f2e15;
+
+    --pico-lift:
+      inset 0 1px 0 rgb(var(--pico-gleam) / 0.08), 0 0 0 1px rgb(var(--pico-gleam) / 0.13),
+      0 1px 2px rgb(var(--pico-shade) / 0.45);
+    --pico-card:
+      inset 0 1px 0 rgb(var(--pico-gleam) / 0.05), 0 0 0 1px rgb(var(--pico-gleam) / 0.08),
+      0 1px 3px rgb(var(--pico-shade) / 0.35), 0 12px 26px -8px rgb(var(--pico-shade) / 0.65);
+    --pico-float:
+      inset 0 1px 0 rgb(var(--pico-gleam) / 0.07), 0 0 0 1px rgb(var(--pico-gleam) / 0.16),
+      0 4px 10px rgb(var(--pico-shade) / 0.45), 0 20px 44px -8px rgb(var(--pico-shade) / 0.9);
+    --pico-sink: inset 0 0 0 1px var(--pico-edge), inset 0 1px 2px rgb(var(--pico-shade) / 0.4);
+    --pico-groove: inset 0 0 0 1px rgb(var(--pico-gleam) / 0.07), inset 0 1px 2px rgb(var(--pico-shade) / 0.4);
+    --pico-pushed: inset 0 0 0 1px rgb(var(--pico-gleam) / 0.2), inset 0 1px 3px rgb(var(--pico-shade) / 0.5);
+
+    /* Paler than the face, not darker, or it would sink into the page. */
+    --pico-key-side: #4e4f76;
+    --pico-key:
+      inset 0 1px 0 rgb(var(--pico-gleam) / 0.14), 0 2px 0 var(--pico-key-side),
+      0 0 0 1px rgb(var(--pico-gleam) / 0.14), 0 2px 0 1px rgb(var(--pico-gleam) / 0.14),
+      0 4px 6px rgb(var(--pico-shade) / 0.5);
+    --pico-key-down: 0 0 0 1px rgb(var(--pico-gleam) / 0.2), inset 0 1px 3px rgb(var(--pico-shade) / 0.5);
+    --pico-accent-side: #322896;
+    --pico-accent-key:
+      inset 0 1px 0 rgb(var(--pico-gleam) / 0.3), 0 2px 0 var(--pico-accent-side),
+      0 0 0 1px rgb(19 15 71 / 0.6), 0 2px 0 1px rgb(19 15 71 / 0.6), 0 4px 6px rgb(var(--pico-shade) / 0.5);
+    --pico-accent-key-down: 0 0 0 1px rgb(19 15 71 / 0.7), inset 0 1px 3px rgb(19 15 71 / 0.5);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    --pico-snap: 0ms;
+    --pico-quick: 0ms;
+    --pico-slow: 0ms;
+    --pico-travel: 0ms;
+  }
+
+  @media (forced-colors: active) {
+    --pico-frame: 1px solid;
+  }
+}
+
+body {
+  background-color: var(--pico-page);
+  color: var(--pico-ink);
+  font-family: var(--pico-font);
+  /* Plex is thin at 400. */
+  font-weight: 450;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.016em;
+  text-wrap: balance;
+}
+
+::selection {
+  background-color: var(--pico-accent);
+  color: var(--pico-on-accent);
+}
+
+/*
+ * Shared surfaces. `:where` keeps them weak, so a component's own class always wins, whatever order
+ * the files load in.
+ */
+
+/* A raised control: the quiet button, and every trigger that looks like one. */
+:where(.Control) {
+  /* The side of the key counts towards its height, so a button lines up with the field beside it. */
+  --travel: 2px;
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  height: calc(var(--pico-control) - var(--travel));
+  padding: 0 0.75rem;
+  margin: 0 0 var(--travel);
+  border: var(--pico-frame);
+  border-radius: var(--pico-r);
+  background-color: var(--pico-raised);
+  box-shadow: var(--pico-key);
+  color: var(--pico-ink);
+  font-family: var(--pico-font);
+  font-size: 0.875rem;
+  font-weight: 520;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  transition:
+    background-color var(--pico-quick) var(--pico-ease),
+    box-shadow var(--pico-snap) var(--pico-ease),
+    translate var(--pico-snap) var(--pico-ease);
+
+  @media (hover: hover) {
+    &:where(:not([data-disabled])):hover {
+      background-color: var(--pico-raised-hover);
+    }
+  }
+
+  &:where([data-popup-open], [data-pressed]),
+  &:where(:not([data-disabled])):active {
+    background-color: var(--pico-raised-hover);
+    box-shadow: var(--pico-key-down);
+    translate: 0 var(--travel);
+  }
+
+  /* Covers the strip the face has just left, so a click on the top edge still counts. */
+  &:active::after {
+    content: '';
+    position: absolute;
+    inset: calc(-1 * var(--travel) - 1px) 0 0;
+  }
+
+  &:where([data-disabled]) {
+    background-color: var(--pico-off);
+    box-shadow: none;
+    color: var(--pico-muted);
+    cursor: default;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--pico-focus);
+    outline-offset: 2px;
+  }
+}
+
+/* A flat control that sits inside something else: icon buttons, toolbar buttons, menu bar items. */
+:where(.Bare) {
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  height: 1.75rem;
+  min-width: 1.75rem;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: var(--pico-r-inner);
+  background-color: transparent;
+  color: var(--pico-ink);
+  font-family: var(--pico-font);
+  font-size: 0.875rem;
+  font-weight: 520;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  transition: background-color var(--pico-quick) var(--pico-ease);
+
+  @media (hover: hover) {
+    &:where(:not([data-disabled])):hover {
+      background-color: var(--pico-hover);
+    }
+  }
+
+  &:where([data-popup-open]) {
+    background-color: var(--pico-hover);
+  }
+
+  &:where(:not([data-disabled])):active {
+    background-color: var(--pico-press);
+  }
+
+  &:where([data-disabled]) {
+    color: var(--pico-muted);
+    opacity: 0.7;
+    cursor: default;
+  }
+
+  &:focus-visible {
+    position: relative;
+    outline: 2px solid var(--pico-focus);
+    outline-offset: -1px;
+  }
+}
+
+/* A place to type. It is pressed into the surface, where a control stands out from it. */
+:where(.Well) {
+  box-sizing: border-box;
+  height: var(--pico-control);
+  padding: 0 0.625rem;
+  margin: 0;
+  border: var(--pico-frame);
+  border-radius: var(--pico-r);
+  background-color: var(--pico-field);
+  box-shadow: var(--pico-sink);
+  color: var(--pico-ink);
+  font-family: var(--pico-font);
+  font-size: 0.875rem;
+  font-weight: 450;
+  line-height: 1.25rem;
+  transition: box-shadow var(--pico-quick) var(--pico-ease);
+
+  @media (any-pointer: coarse) {
+    font-size: 1rem;
+  }
+
+  &::placeholder {
+    color: var(--pico-muted);
+    opacity: 1;
+  }
+
+  &:where([data-invalid], :has([data-invalid])) {
+    /* Written out, because --pico-sink already holds the ordinary edge. */
+    --pico-sink: inset 0 0 0 1.5px var(--pico-bad), inset 0 1px 2px rgb(var(--pico-shade) / 0.07);
+  }
+
+  &:where([data-disabled], :has(input[data-disabled])) {
+    background-color: var(--pico-off);
+    color: var(--pico-muted);
+  }
+
+  &:is(input):focus,
+  &:is(div):focus-within {
+    outline: 2px solid var(--pico-focus);
+    outline-offset: -1px;
+  }
+}
+
+/* The text field inside a group that is already a well. */
+:where(.Inner) {
+  box-sizing: border-box;
+  min-width: 0;
+  height: 100%;
+  padding: 0 0.625rem;
+  margin: 0;
+  border: 0;
+  border-radius: inherit;
+  background-color: transparent;
+  color: inherit;
+  font-family: var(--pico-font);
+  font-size: 0.875rem;
+  font-weight: 450;
+  line-height: 1.25rem;
+
+  @media (any-pointer: coarse) {
+    font-size: 1rem;
+  }
+
+  &::placeholder {
+    color: var(--pico-muted);
+    opacity: 1;
+  }
+
+  &:focus {
+    outline: none;
+  }
+}
+
+/* Anything that opens over the page and grows from its trigger. */
+:where(.Popup) {
+  box-sizing: border-box;
+  border: var(--pico-frame);
+  border-radius: var(--pico-r-card);
+  outline: 0;
+  background-color: var(--pico-surface);
+  box-shadow: var(--pico-float);
+  color: var(--pico-ink);
+  font-family: var(--pico-font);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  transform-origin: var(--transform-origin);
+  transition:
+    transform var(--pico-quick) var(--pico-ease),
+    opacity var(--pico-quick) var(--pico-ease);
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+
+  &[data-ending-style] {
+    transition-duration: var(--pico-snap);
+  }
+
+  &[data-instant] {
+    transition: none;
+  }
+}
+
+/* One line in a menu or a list. */
+:where(.Row) {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 1.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--pico-r);
+  outline: 0;
+  font-size: 0.875rem;
+  font-weight: 450;
+  line-height: 1.25rem;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+
+  &:where([data-popup-open]) {
+    background-color: var(--pico-hover);
+  }
+
+  &:where([data-highlighted]) {
+    background-color: var(--pico-press);
+  }
+
+  &:where([data-disabled]) {
+    color: var(--pico-muted);
+    opacity: 0.7;
+    cursor: default;
+  }
+
+  @media (forced-colors: active) {
+    &:where([data-highlighted]) {
+      outline: 2px solid Highlight;
+      outline-offset: -2px;
+    }
+  }
+}
+
+/* A groove that holds several bare controls. The chosen one stands up in it. */
+:where(.Track) {
+  box-sizing: border-box;
+  display: flex;
+  /* Keeps the layers inside it from showing above a dialog. */
+  isolation: isolate;
+  gap: 0.125rem;
+  width: fit-content;
+  padding: 0.125rem;
+  border: var(--pico-frame);
+  border-radius: var(--pico-r);
+  background-color: var(--pico-track);
+  box-shadow: var(--pico-groove);
+}
+
+/* A bare control that can stay on. The chosen one stands up, and still shows when disabled. */
+.Chosen[data-pressed] {
+  background-color: var(--pico-raised);
+  box-shadow: var(--pico-lift);
+  color: var(--pico-mark);
+
+  &[data-disabled] {
+    background-color: var(--pico-press);
+    box-shadow: none;
+    color: var(--pico-ink);
+  }
+
+  @media (forced-colors: active) {
+    background-color: Highlight;
+    color: HighlightText;
+    forced-color-adjust: none;
+  }
+}
+
+/* A link in text or in a row of links. */
+:where(.Link) {
+  color: var(--pico-mark);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+
+  @media (hover: hover) {
+    &:hover {
+      text-decoration-thickness: 2px;
+    }
+  }
+
+  &:where([data-popup-open]) {
+    text-decoration-thickness: 2px;
+  }
+
+  &:focus-visible {
+    border-radius: var(--pico-r-small);
+    outline: 2px solid var(--pico-focus);
+    outline-offset: 2px;
+  }
+}
+
+/* The little pointer between a popup and its trigger. */
+:where(.Arrow) {
+  display: block;
+  position: relative;
+  width: 12px;
+  height: 6px;
+  overflow: clip;
+
+  &[data-side='top'] {
+    bottom: -6px;
+    rotate: 180deg;
+  }
+
+  &[data-side='bottom'] {
+    top: -6px;
+    rotate: 0deg;
+  }
+
+  &[data-side='left'] {
+    right: -9px;
+    rotate: 90deg;
+  }
+
+  &[data-side='right'] {
+    left: -9px;
+    rotate: -90deg;
+  }
+
+  &::before {
+    content: '';
+    display: block;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: calc(6px * sqrt(2));
+    height: calc(6px * sqrt(2));
+    border-radius: 2px 0 0;
+    background-color: var(--pico-surface);
+    box-shadow: 0 0 0 1px var(--pico-line);
+    transform: translate(-50%, 50%) rotate(45deg);
+  }
+}
+
+:where(.Label) {
+  color: var(--pico-ink);
+  font-size: 0.875rem;
+  font-weight: 560;
+  line-height: 1.25rem;
+}
+
+:where(.Hint) {
+  margin: 0;
+  color: var(--pico-muted);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  text-wrap: pretty;
+}

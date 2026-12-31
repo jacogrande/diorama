@@ -1,0 +1,2866 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "items": [
+    {
+      "name": "pico",
+      "type": "registry:item",
+      "title": "pico kit",
+      "description": "Every component in the pico kit.",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/accordion.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/accordion.module.css"
+        },
+        {
+          "path": "src/components/accordion.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/accordion.tsx"
+        },
+        {
+          "path": "src/components/alert-dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/alert-dialog.tsx"
+        },
+        {
+          "path": "src/components/autocomplete.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/autocomplete.module.css"
+        },
+        {
+          "path": "src/components/autocomplete.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/autocomplete.tsx"
+        },
+        {
+          "path": "src/components/avatar.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/avatar.module.css"
+        },
+        {
+          "path": "src/components/avatar.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/avatar.tsx"
+        },
+        {
+          "path": "src/components/button.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/button.module.css"
+        },
+        {
+          "path": "src/components/button.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/button.tsx"
+        },
+        {
+          "path": "src/components/card.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/card.module.css"
+        },
+        {
+          "path": "src/components/card.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/card.tsx"
+        },
+        {
+          "path": "src/components/checkbox-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/checkbox-group.module.css"
+        },
+        {
+          "path": "src/components/checkbox-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/checkbox-group.tsx"
+        },
+        {
+          "path": "src/components/checkbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/checkbox.module.css"
+        },
+        {
+          "path": "src/components/checkbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/checkbox.tsx"
+        },
+        {
+          "path": "src/components/code.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/code.module.css"
+        },
+        {
+          "path": "src/components/code.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/code.tsx"
+        },
+        {
+          "path": "src/components/collapsible.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/collapsible.module.css"
+        },
+        {
+          "path": "src/components/collapsible.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/collapsible.tsx"
+        },
+        {
+          "path": "src/components/combobox-chips.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/combobox-chips.module.css"
+        },
+        {
+          "path": "src/components/combobox.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/combobox.module.css"
+        },
+        {
+          "path": "src/components/combobox.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/combobox.tsx"
+        },
+        {
+          "path": "src/components/context-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/context-menu.module.css"
+        },
+        {
+          "path": "src/components/context-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/context-menu.tsx"
+        },
+        {
+          "path": "src/components/dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/dialog.module.css"
+        },
+        {
+          "path": "src/components/dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/dialog.tsx"
+        },
+        {
+          "path": "src/components/drawer.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/drawer.module.css"
+        },
+        {
+          "path": "src/components/drawer.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/drawer.tsx"
+        },
+        {
+          "path": "src/components/field.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/field.module.css"
+        },
+        {
+          "path": "src/components/field.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/field.tsx"
+        },
+        {
+          "path": "src/components/fieldset.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/fieldset.module.css"
+        },
+        {
+          "path": "src/components/fieldset.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/fieldset.tsx"
+        },
+        {
+          "path": "src/components/form.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/form.module.css"
+        },
+        {
+          "path": "src/components/form.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/form.tsx"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/icons.tsx"
+        },
+        {
+          "path": "src/components/input.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/input.module.css"
+        },
+        {
+          "path": "src/components/input.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/input.tsx"
+        },
+        {
+          "path": "src/components/listbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/listbox.module.css"
+        },
+        {
+          "path": "src/components/listbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/listbox.tsx"
+        },
+        {
+          "path": "src/components/menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/menu.module.css"
+        },
+        {
+          "path": "src/components/menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/menu.tsx"
+        },
+        {
+          "path": "src/components/menubar.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/menubar.module.css"
+        },
+        {
+          "path": "src/components/menubar.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/menubar.tsx"
+        },
+        {
+          "path": "src/components/meter.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/meter.module.css"
+        },
+        {
+          "path": "src/components/meter.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/meter.tsx"
+        },
+        {
+          "path": "src/components/navigation-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/navigation-menu.module.css"
+        },
+        {
+          "path": "src/components/navigation-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/navigation-menu.tsx"
+        },
+        {
+          "path": "src/components/number-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/number-field.module.css"
+        },
+        {
+          "path": "src/components/number-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/number-field.tsx"
+        },
+        {
+          "path": "src/components/otp-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/otp-field.module.css"
+        },
+        {
+          "path": "src/components/otp-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/otp-field.tsx"
+        },
+        {
+          "path": "src/components/password-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/password-field.module.css"
+        },
+        {
+          "path": "src/components/password-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/password-field.tsx"
+        },
+        {
+          "path": "src/components/popover.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/popover.module.css"
+        },
+        {
+          "path": "src/components/popover.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/popover.tsx"
+        },
+        {
+          "path": "src/components/preview-card.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/preview-card.module.css"
+        },
+        {
+          "path": "src/components/preview-card.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/preview-card.tsx"
+        },
+        {
+          "path": "src/components/progress.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/progress.module.css"
+        },
+        {
+          "path": "src/components/progress.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/progress.tsx"
+        },
+        {
+          "path": "src/components/radio-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/radio-group.module.css"
+        },
+        {
+          "path": "src/components/radio-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/radio-group.tsx"
+        },
+        {
+          "path": "src/components/scroll-area.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/scroll-area.module.css"
+        },
+        {
+          "path": "src/components/scroll-area.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/scroll-area.tsx"
+        },
+        {
+          "path": "src/components/select.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/select.module.css"
+        },
+        {
+          "path": "src/components/select.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/select.tsx"
+        },
+        {
+          "path": "src/components/separator.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/separator.module.css"
+        },
+        {
+          "path": "src/components/separator.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/separator.tsx"
+        },
+        {
+          "path": "src/components/slider-labeled.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/slider-labeled.module.css"
+        },
+        {
+          "path": "src/components/slider.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/slider.module.css"
+        },
+        {
+          "path": "src/components/slider.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/slider.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/switch.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/switch.module.css"
+        },
+        {
+          "path": "src/components/switch.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/switch.tsx"
+        },
+        {
+          "path": "src/components/table.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/table.module.css"
+        },
+        {
+          "path": "src/components/table.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/table.tsx"
+        },
+        {
+          "path": "src/components/tabs.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/tabs.module.css"
+        },
+        {
+          "path": "src/components/tabs.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/tabs.tsx"
+        },
+        {
+          "path": "src/components/tag.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/tag.module.css"
+        },
+        {
+          "path": "src/components/tag.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/tag.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "src/components/toast.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/toast.module.css"
+        },
+        {
+          "path": "src/components/toast.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/toast.tsx"
+        },
+        {
+          "path": "src/components/toggle-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/toggle-group.tsx"
+        },
+        {
+          "path": "src/components/toggle.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/toggle.tsx"
+        },
+        {
+          "path": "src/components/toolbar.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/toolbar.module.css"
+        },
+        {
+          "path": "src/components/toolbar.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/toolbar.tsx"
+        },
+        {
+          "path": "src/components/tooltip.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/tooltip.module.css"
+        },
+        {
+          "path": "src/components/tooltip.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/tooltip.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-accordion",
+      "type": "registry:item",
+      "title": "pico accordion",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/accordion.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/accordion.module.css"
+        },
+        {
+          "path": "src/components/accordion.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/accordion.tsx"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/icons.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-alert-dialog",
+      "type": "registry:item",
+      "title": "pico alert-dialog",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/alert-dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/alert-dialog.tsx"
+        },
+        {
+          "path": "src/components/dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/dialog.module.css"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-autocomplete",
+      "type": "registry:item",
+      "title": "pico autocomplete",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/autocomplete.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/autocomplete.module.css"
+        },
+        {
+          "path": "src/components/autocomplete.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/autocomplete.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-avatar",
+      "type": "registry:item",
+      "title": "pico avatar",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/avatar.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/avatar.module.css"
+        },
+        {
+          "path": "src/components/avatar.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/avatar.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-button",
+      "type": "registry:item",
+      "title": "pico button",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/button.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/button.module.css"
+        },
+        {
+          "path": "src/components/button.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/button.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-card",
+      "type": "registry:item",
+      "title": "pico card",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/card.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/card.module.css"
+        },
+        {
+          "path": "src/components/card.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/card.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-checkbox-group",
+      "type": "registry:item",
+      "title": "pico checkbox-group",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/checkbox-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/checkbox-group.module.css"
+        },
+        {
+          "path": "src/components/checkbox-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/checkbox-group.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-checkbox",
+      "type": "registry:item",
+      "title": "pico checkbox",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/checkbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/checkbox.module.css"
+        },
+        {
+          "path": "src/components/checkbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/checkbox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-code",
+      "type": "registry:item",
+      "title": "pico code",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/code.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/code.module.css"
+        },
+        {
+          "path": "src/components/code.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/code.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-collapsible",
+      "type": "registry:item",
+      "title": "pico collapsible",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/collapsible.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/collapsible.module.css"
+        },
+        {
+          "path": "src/components/collapsible.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/collapsible.tsx"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/icons.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-combobox",
+      "type": "registry:item",
+      "title": "pico combobox",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/combobox-chips.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/combobox-chips.module.css"
+        },
+        {
+          "path": "src/components/combobox.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/combobox.module.css"
+        },
+        {
+          "path": "src/components/combobox.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/combobox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-context-menu",
+      "type": "registry:item",
+      "title": "pico context-menu",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/context-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/context-menu.module.css"
+        },
+        {
+          "path": "src/components/context-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/context-menu.tsx"
+        },
+        {
+          "path": "src/components/menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/menu.module.css"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-dialog",
+      "type": "registry:item",
+      "title": "pico dialog",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/dialog.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/dialog.module.css"
+        },
+        {
+          "path": "src/components/dialog.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/dialog.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-drawer",
+      "type": "registry:item",
+      "title": "pico drawer",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/drawer.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/drawer.module.css"
+        },
+        {
+          "path": "src/components/drawer.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/drawer.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-field",
+      "type": "registry:item",
+      "title": "pico field",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/field.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/field.module.css"
+        },
+        {
+          "path": "src/components/field.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-fieldset",
+      "type": "registry:item",
+      "title": "pico fieldset",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/fieldset.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/fieldset.module.css"
+        },
+        {
+          "path": "src/components/fieldset.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/fieldset.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-form",
+      "type": "registry:item",
+      "title": "pico form",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/form.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/form.module.css"
+        },
+        {
+          "path": "src/components/form.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/form.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-input",
+      "type": "registry:item",
+      "title": "pico input",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/input.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/input.module.css"
+        },
+        {
+          "path": "src/components/input.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/input.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-listbox",
+      "type": "registry:item",
+      "title": "pico listbox",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/listbox.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/listbox.module.css"
+        },
+        {
+          "path": "src/components/listbox.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/listbox.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-menu",
+      "type": "registry:item",
+      "title": "pico menu",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/menu.module.css"
+        },
+        {
+          "path": "src/components/menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/menu.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-menubar",
+      "type": "registry:item",
+      "title": "pico menubar",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/menu.module.css"
+        },
+        {
+          "path": "src/components/menubar.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/menubar.module.css"
+        },
+        {
+          "path": "src/components/menubar.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/menubar.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-meter",
+      "type": "registry:item",
+      "title": "pico meter",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/meter.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/meter.module.css"
+        },
+        {
+          "path": "src/components/meter.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/meter.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-navigation-menu",
+      "type": "registry:item",
+      "title": "pico navigation-menu",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/navigation-menu.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/navigation-menu.module.css"
+        },
+        {
+          "path": "src/components/navigation-menu.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/navigation-menu.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-number-field",
+      "type": "registry:item",
+      "title": "pico number-field",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/number-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/number-field.module.css"
+        },
+        {
+          "path": "src/components/number-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/number-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-otp-field",
+      "type": "registry:item",
+      "title": "pico otp-field",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/otp-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/otp-field.module.css"
+        },
+        {
+          "path": "src/components/otp-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/otp-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-password-field",
+      "type": "registry:item",
+      "title": "pico password-field",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/password-field.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/password-field.module.css"
+        },
+        {
+          "path": "src/components/password-field.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/password-field.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-popover",
+      "type": "registry:item",
+      "title": "pico popover",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/popover.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/popover.module.css"
+        },
+        {
+          "path": "src/components/popover.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/popover.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-preview-card",
+      "type": "registry:item",
+      "title": "pico preview-card",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/preview-card.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/preview-card.module.css"
+        },
+        {
+          "path": "src/components/preview-card.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/preview-card.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-progress",
+      "type": "registry:item",
+      "title": "pico progress",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/progress.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/progress.module.css"
+        },
+        {
+          "path": "src/components/progress.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/progress.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-radio-group",
+      "type": "registry:item",
+      "title": "pico radio-group",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/radio-group.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/radio-group.module.css"
+        },
+        {
+          "path": "src/components/radio-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/radio-group.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-scroll-area",
+      "type": "registry:item",
+      "title": "pico scroll-area",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/scroll-area.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/scroll-area.module.css"
+        },
+        {
+          "path": "src/components/scroll-area.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/scroll-area.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-select",
+      "type": "registry:item",
+      "title": "pico select",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/select.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/select.module.css"
+        },
+        {
+          "path": "src/components/select.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/select.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-separator",
+      "type": "registry:item",
+      "title": "pico separator",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/separator.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/separator.module.css"
+        },
+        {
+          "path": "src/components/separator.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/separator.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-slider",
+      "type": "registry:item",
+      "title": "pico slider",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/slider-labeled.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/slider-labeled.module.css"
+        },
+        {
+          "path": "src/components/slider.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/slider.module.css"
+        },
+        {
+          "path": "src/components/slider.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/slider.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-switch",
+      "type": "registry:item",
+      "title": "pico switch",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/switch.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/switch.module.css"
+        },
+        {
+          "path": "src/components/switch.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/switch.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-table",
+      "type": "registry:item",
+      "title": "pico table",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/table.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/table.module.css"
+        },
+        {
+          "path": "src/components/table.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/table.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-tabs",
+      "type": "registry:item",
+      "title": "pico tabs",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/tabs.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/tabs.module.css"
+        },
+        {
+          "path": "src/components/tabs.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/tabs.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-tag",
+      "type": "registry:item",
+      "title": "pico tag",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/tag.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/tag.module.css"
+        },
+        {
+          "path": "src/components/tag.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/tag.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-toast",
+      "type": "registry:item",
+      "title": "pico toast",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "src/components/toast.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/toast.module.css"
+        },
+        {
+          "path": "src/components/toast.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/toast.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-toggle-group",
+      "type": "registry:item",
+      "title": "pico toggle-group",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "src/components/toggle-group.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/toggle-group.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-toggle",
+      "type": "registry:item",
+      "title": "pico toggle",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "src/components/toggle.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/toggle.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-toolbar",
+      "type": "registry:item",
+      "title": "pico toolbar",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "src/components/toolbar.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/toolbar.module.css"
+        },
+        {
+          "path": "src/components/toolbar.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/toolbar.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "pico-tooltip",
+      "type": "registry:item",
+      "title": "pico tooltip",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/ibm-plex-sans@^6.0.2",
+        "@fontsource/ibm-plex-mono@^6.0.2",
+        "@phosphor-icons/react@^2.1.10"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/styled.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/theme.module.css"
+        },
+        {
+          "path": "src/components/tooltip.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/tooltip.module.css"
+        },
+        {
+          "path": "src/components/tooltip.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/tooltip.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/pico/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/pico/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The pico kit's linter rules are in lint/pico. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/pico/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/pico\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    }
+  ]
+}

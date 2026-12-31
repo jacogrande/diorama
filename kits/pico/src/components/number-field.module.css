@@ -1,0 +1,42 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Field {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 0.3125rem;
+}
+.ScrubArea {
+  cursor: ew-resize;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.ScrubAreaCursor {
+  filter: drop-shadow(0 1px 1px rgb(var(--pico-shade) / 0.5));
+}
+.Label {
+  cursor: ew-resize;
+}
+/* One well with two small keys standing in it. */
+.Group {
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+.Input {
+  width: 7ch;
+  padding: 0 0.25rem;
+  border-radius: 0;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.Step {
+  width: 1.5rem;
+  height: 1.375rem;
+  padding: 0;
+  margin: 0 0.25rem var(--travel);
+  border-radius: var(--pico-r-small);
+  svg {
+    width: 0.875rem;
+    height: 0.875rem;
+  }
+}

@@ -6,6 +6,7 @@ A directory of design kits built on [Base UI](https://base-ui.com).
 | --------------------------- | ---------------------------------------------------- |
 | [baseline](./kits/baseline) | Base UI with the stock styles from its docs examples |
 | [crayon](./kits/crayon)     | Cut paper and wax crayon, with animated pictures     |
+| [pico](./kits/pico)         | Stamp ink blue and keys to press, for government     |
 | [water](./kits/water)       | A cool sheet where ink moves like drops of water     |
 
 ```sh

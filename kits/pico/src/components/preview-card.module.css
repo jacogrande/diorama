@@ -1,0 +1,33 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Popup {
+  position: relative;
+  width: var(--popup-width, auto);
+  height: var(--popup-height, auto);
+}
+.PopupContent {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: min-content;
+  padding: 0.375rem 0.375rem 0.625rem;
+  > p {
+    padding-inline: 0.375rem;
+  }
+}
+.Image {
+  display: block;
+  max-width: none;
+  border-radius: var(--pico-r-inner);
+}
+.Paragraph {
+  margin: 0;
+  color: var(--pico-ink);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  text-wrap: balance;
+}
+.Link {
+  font-size: inherit;
+  line-height: inherit;
+}

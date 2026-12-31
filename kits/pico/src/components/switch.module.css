@@ -1,0 +1,60 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 1.5rem;
+  color: var(--pico-ink);
+  font-size: 0.875rem;
+  font-weight: 450;
+  line-height: 1.25rem;
+  cursor: pointer;
+}
+.Switch {
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  width: 2rem;
+  height: 1.125rem;
+  padding: 0 0.125rem;
+  margin: 0;
+  border: var(--pico-frame);
+  border-radius: 1rem;
+  background-color: var(--pico-track);
+  box-shadow: var(--pico-sink);
+  cursor: pointer;
+  transition:
+    background-color var(--pico-slow) var(--pico-ease),
+    box-shadow var(--pico-slow) var(--pico-ease);
+  &[data-checked] {
+    background-color: var(--pico-accent);
+    box-shadow: var(--pico-inked);
+  }
+  /* The ring is outside, so it also shows around a filled box. */
+  &[data-invalid] {
+    box-shadow: 0 0 0 1.5px var(--pico-bad);
+  }
+  &[data-disabled] {
+    box-shadow: inset 0 0 0 1px var(--pico-line);
+    opacity: 0.6;
+    cursor: default;
+  }
+  &:focus-visible {
+    outline: 2px solid var(--pico-focus);
+    outline-offset: 2px;
+  }
+}
+.Thumb {
+  box-sizing: border-box;
+  width: 0.875rem;
+  height: 0.875rem;
+  border: var(--pico-frame);
+  border-radius: 100%;
+  background-color: var(--pico-on-accent);
+  box-shadow: var(--pico-thumb);
+  transition: translate var(--pico-slow) var(--pico-ease);
+  &[data-checked] {
+    translate: 0.875rem 0;
+  }
+}

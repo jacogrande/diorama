@@ -1,0 +1,12 @@
+/* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
+.Container {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  text-wrap: nowrap;
+}
+.Separator {
+  align-self: stretch;
+  width: 1px;
+  background-color: var(--pico-divide);
+}
