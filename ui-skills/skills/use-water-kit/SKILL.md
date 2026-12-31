@@ -89,6 +89,7 @@ To make a trigger look like a button of another tone, pass it through `render`: 
 | On or off, at once                    | `Switch`                                                                |
 | On or off, saved with a form          | `Checkbox`, `CheckboxGroup`                                             |
 | A value on a scale                    | `Slider`. `Meter` and `Progress` to show one                            |
+| Rows that share the same columns      | `Table`                                                                 |
 | Views of one thing                    | `Tabs`                                                                  |
 | Actions on a thing                    | `Menu`, `ContextMenu`, `Menubar`, `Toolbar`                             |
 | A question that blocks                | `Dialog`. `AlertDialog` when it can't be undone                         |
@@ -99,6 +100,8 @@ To make a trigger look like a button of another tone, pass it through `render`: 
 | Site navigation                       | `NavigationMenu`                                                        |
 | A group of fields, a form             | `Fieldset`, `Form`                                                      |
 | The rest                              | `Avatar`, `Listbox`, `ScrollArea`, `Separator`                          |
+
+A table is `Table.Container` round `Table.Root`, with `Table.Header`, `Table.Body` and `Table.Footer` in it. Name it with a `Table.Caption`, name each row with a `Table.RowHead`, and put `data-numeric` on a column of numbers. Base UI has no table, so read `table.tsx` for the rest.
 
 There is no card. Group things with space and one ruled line, as the accordion and fieldset do.
 

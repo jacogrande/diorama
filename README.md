@@ -17,6 +17,10 @@ bun run storybook   # http://localhost:6006
 One Storybook shows every kit. In its toolbar, pick a **kit** from the menu and switch between light
 and dark with the **sun/moon** button. The **Linter rules** page edits the chosen kit's rules.
 
+The documentation is there too, for the chosen kit. Each page under **Components** shows the comment from
+that component's file. Under **Overview**, **README** and **Skill for agents** show the kit's Markdown
+files. All of it is read from the files themselves.
+
 ## Install a kit
 
 A kit installs into a project with the [shadcn CLI](https://ui.shadcn.com/docs/cli), which copies
@@ -122,6 +126,7 @@ into every project on a machine, and fetches new versions as they are pushed to 
 | ------------------------------------------------------------------ | ------------------------------------------------- |
 | [improve-microcopy](./ui-skills/skills/improve-microcopy/SKILL.md) | Writes and reviews the text of an interface       |
 | [use-water-kit](./ui-skills/skills/use-water-kit/SKILL.md)         | Installs the water kit and builds screens with it |
+| [use-pico-kit](./ui-skills/skills/use-pico-kit/SKILL.md)           | Installs the pico kit and builds screens with it  |
 
 Set it up once on each machine:
 

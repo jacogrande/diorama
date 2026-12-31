@@ -27,7 +27,7 @@
   width: 100%;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: var(--pico-space-6);
   padding: 0.5rem 0.875rem;
   margin: 0;
   border: none;

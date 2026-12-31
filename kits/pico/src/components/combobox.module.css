@@ -9,13 +9,13 @@
 }
 .Input {
   width: 100%;
-  padding-right: 2rem;
+  padding-right: var(--pico-space-8);
 }
 .Label {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 0.3125rem;
+  gap: var(--pico-gap-label);
 }
 .ActionButtons {
   position: absolute;
@@ -27,12 +27,13 @@
   color: var(--pico-muted);
 }
 .Button {
-  height: 1.5rem;
-  min-width: 1.5rem;
+  height: var(--pico-target);
+  min-width: var(--pico-target);
   border-radius: var(--pico-r-small);
   color: var(--pico-muted);
 }
 .Positioner {
+  z-index: var(--pico-layer-float);
   outline: 0;
 }
 .Popup {
@@ -43,7 +44,7 @@
   box-sizing: border-box;
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 0.25rem;
+  padding: var(--pico-space-2);
   scroll-padding-block: 0.25rem;
   outline: 0;
   max-height: min(22.5rem, var(--available-height));
@@ -53,7 +54,7 @@
 }
 .Item {
   display: grid;
-  grid-template-columns: 1rem 1fr;
+  grid-template-columns: var(--pico-icon) 1fr;
   &[data-selected] {
     font-weight: 520;
   }
@@ -74,13 +75,13 @@
 }
 .Group {
   display: block;
-  padding-bottom: 0.375rem;
+  padding-bottom: var(--pico-space-3);
   &:last-child {
     padding-bottom: 0;
   }
 }
 .GroupLabel {
-  padding: 0.375rem 0.5rem 0.25rem 2rem;
+  padding: var(--pico-space-3) var(--pico-space-4) var(--pico-space-2) var(--pico-space-8);
   color: var(--pico-muted);
   font-size: 0.8125rem;
   font-weight: 560;

@@ -4,7 +4,7 @@
  */
 .Tag {
   display: inline-block;
-  padding: 0 0.5rem;
+  padding: 0 var(--pico-space-4);
   /* Barely there: a little of the text colour, so each tone gets its own. */
   border: 1px solid color-mix(in oklab, currentColor 18%, transparent);
   border-radius: 1rem;

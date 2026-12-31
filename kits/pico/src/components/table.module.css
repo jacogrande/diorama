@@ -1,40 +1,143 @@
-/* Rows of records. Put it straight inside a Card, so its lines run to the card's edges. */
+/* Base UI has no table. The frame is the theme's Sheet, which goes away inside a card. */
+.Container {
+  max-width: 100%;
+  overflow-x: auto;
+
+  /* A browser can put the focus on a box that scrolls, so that arrow keys move it. */
+  &:focus-visible {
+    outline: 2px solid var(--pico-focus);
+    outline-offset: -2px;
+  }
+}
+
 .Table {
   width: 100%;
   border-collapse: collapse;
   color: var(--pico-ink);
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  th,
-  td {
-    height: 2.375rem;
-    padding: 0.25rem 0.75rem 0.25rem 0;
-    box-sizing: border-box;
-    text-align: start;
-    vertical-align: middle;
-    &:first-child {
-      padding-left: 1rem;
-    }
-    &:last-child {
-      padding-right: 1rem;
-    }
+  font: var(--pico-type-text);
+}
+
+.Caption {
+  padding: var(--pico-gap-title) var(--pico-margin-card) var(--pico-space-2);
+  font: var(--pico-type-title);
+  letter-spacing: -0.012em;
+  text-align: start;
+}
+
+.Head,
+.RowHead,
+.Cell,
+.Empty {
+  box-sizing: border-box;
+  height: var(--pico-row-table);
+  padding: var(--pico-space-2) var(--pico-space-5) var(--pico-space-2) 0;
+  font-weight: inherit;
+  text-align: start;
+  vertical-align: middle;
+
+  &:first-child {
+    padding-left: var(--pico-margin-card);
   }
-  thead th {
-    height: 2rem;
-    color: var(--pico-muted);
-    font-size: 0.8125rem;
-    font-weight: 560;
-    white-space: nowrap;
+
+  &:last-child {
+    padding-right: var(--pico-margin-card);
   }
-  tbody th {
-    font-weight: 520;
-  }
-  tbody tr {
-    border-top: 1px solid var(--pico-line);
-  }
+
   /* Numbers line up on the right. */
-  [data-numeric] {
+  &[data-numeric] {
     font-variant-numeric: tabular-nums;
     text-align: end;
+  }
+}
+
+.Head {
+  height: var(--pico-control);
+  color: var(--pico-muted);
+  font: var(--pico-type-heading);
+  white-space: nowrap;
+}
+
+.RowHead {
+  font: var(--pico-type-strong);
+}
+
+.Body .Row,
+.Body .Empty {
+  border-top: 1px solid var(--pico-line);
+}
+
+/* With no headings, nothing is above the first row to divide it from. */
+.Table > .Body:first-child > .Row:first-child {
+  border-top: 0;
+}
+
+.Row[data-selected] {
+  background-color: var(--pico-wash);
+
+  @media (forced-colors: active) {
+    outline: 1px solid Highlight;
+    outline-offset: -1px;
+  }
+}
+
+.Footer .Row {
+  border-top: 1px solid var(--pico-divide);
+}
+
+.Footer .RowHead,
+.Footer .Cell {
+  font: var(--pico-type-label);
+  font-variant-numeric: tabular-nums;
+}
+
+.Empty {
+  color: var(--pico-muted);
+}
+
+.Sort {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: var(--pico-space-1);
+  height: var(--pico-target);
+  margin: 0 calc(-1 * var(--pico-space-3));
+  padding: 0 var(--pico-space-3);
+  border: 0;
+  border-radius: var(--pico-r-inner);
+  background-color: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+
+  svg {
+    flex-shrink: 0;
+  }
+
+  /* The mark goes before a number's heading, so that the heading lines up with the figures. */
+  [data-numeric] > & {
+    flex-direction: row-reverse;
+    margin-left: auto;
+  }
+
+  [aria-sort] > & {
+    color: var(--pico-ink);
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      background-color: var(--pico-hover);
+      color: var(--pico-ink);
+    }
+  }
+
+  &:active {
+    background-color: var(--pico-press);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--pico-focus);
+    outline-offset: -1px;
   }
 }

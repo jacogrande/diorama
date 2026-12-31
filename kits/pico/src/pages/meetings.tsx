@@ -127,7 +127,7 @@ function Meetings() {
         <nav aria-label="Sections">
           {sections.map(({ name, Icon }, i) => (
             <a key={name} href="#main" aria-current={i === 0 ? 'page' : undefined}>
-              <Icon size={18} aria-hidden />
+              <Icon aria-hidden />
               {name}
             </a>
           ))}
@@ -184,7 +184,7 @@ function Meetings() {
           </div>
         </header>
 
-        <Tabs.Root className={s.Tabs} value={tab} onValueChange={setTab}>
+        <Tabs.Root value={tab} onValueChange={setTab}>
           <Tabs.List>
             <Tabs.Tab value="agenda">Agenda</Tabs.Tab>
             <Tabs.Tab value="notice">Public notice</Tabs.Tab>
@@ -195,7 +195,7 @@ function Meetings() {
           <Tabs.Panel value="agenda" className={s.Panel}>
             <Card.Root ref={cardRef}>
               <Card.Header>
-                <Card.Title>
+                <Card.Title id="items">
                   {items.length} {items.length === 1 ? 'item' : 'items'}
                 </Card.Title>
                 {!published && (
@@ -212,35 +212,35 @@ function Meetings() {
                   missing >= 0 &&
                   `Item ${missing + 1} needs a file before you can publish.`}
               </p>
-              <div className={s.Scroll}>
-                <Table>
-                  <thead>
-                    <tr>
-                      <th scope="col">No.</th>
-                      <th scope="col">Item</th>
-                      <th scope="col">Status</th>
+              <Table.Container>
+                <Table.Root aria-labelledby="items">
+                  <Table.Header>
+                    <Table.Row>
+                      <Table.Head>No.</Table.Head>
+                      <Table.Head>Item</Table.Head>
+                      <Table.Head>Status</Table.Head>
                       {!published && (
-                        <th scope="col">
+                        <Table.Head>
                           <span className={s.Hidden}>Actions</span>
-                        </th>
+                        </Table.Head>
                       )}
-                    </tr>
-                  </thead>
-                  <tbody>
+                    </Table.Row>
+                  </Table.Header>
+                  <Table.Body>
                     {items.length === 0 && (
-                      <tr>
-                        <td colSpan={4}>The agenda is empty. Add an item to start it.</td>
-                      </tr>
+                      <Table.Empty colSpan={4}>
+                        The agenda is empty. Add an item to start it.
+                      </Table.Empty>
                     )}
                     {items.map((item, i) => (
-                      <tr key={i}>
-                        <td className={s.Number}>{i + 1}</td>
-                        <th scope="row">{item.title}</th>
-                        <td>
+                      <Table.Row key={i}>
+                        <Table.Cell className={s.Number}>{i + 1}</Table.Cell>
+                        <Table.RowHead>{item.title}</Table.RowHead>
+                        <Table.Cell>
                           <Tag data-tone={states[item.state].tone}>{states[item.state].label}</Tag>
-                        </td>
+                        </Table.Cell>
                         {!published && (
-                          <td>
+                          <Table.Cell>
                             <Menu.Root>
                               <Menu.Trigger
                                 render={<Button data-tone="flat" />}
@@ -271,13 +271,13 @@ function Meetings() {
                                 </Menu.Positioner>
                               </Menu.Portal>
                             </Menu.Root>
-                          </td>
+                          </Table.Cell>
                         )}
-                      </tr>
+                      </Table.Row>
                     ))}
-                  </tbody>
-                </Table>
-              </div>
+                  </Table.Body>
+                </Table.Root>
+              </Table.Container>
             </Card.Root>
 
             <div className={s.Stack}>
@@ -313,7 +313,7 @@ function Meetings() {
                       </Select.Portal>
                     </Select.Root>
                   </Select.Field>
-                  <Field.Root className={s.Fill} invalid={error} disabled={published}>
+                  <Field.Root invalid={error} disabled={published}>
                     <Field.Label>Location</Field.Label>
                     <Field.Control
                       ref={locationRef}

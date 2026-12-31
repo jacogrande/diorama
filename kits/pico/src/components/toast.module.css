@@ -1,7 +1,7 @@
 /* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
 .Viewport {
   position: fixed;
-  z-index: 1;
+  z-index: var(--pico-layer-toast);
   width: calc(100vw - 2rem);
   margin: 0 auto;
   bottom: 1rem;
@@ -110,7 +110,7 @@
   box-sizing: border-box;
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: var(--pico-space-6);
   padding: 0.625rem 0.75rem;
   overflow: hidden;
   transition: opacity var(--pico-travel) var(--pico-glide);
@@ -138,5 +138,5 @@
 }
 
 .Close {
-  padding: 0 0.5rem;
+  padding: 0 var(--pico-space-4);
 }

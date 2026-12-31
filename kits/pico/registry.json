@@ -2635,6 +2635,11 @@
       "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
       "files": [
         {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/icons.tsx"
+        },
+        {
           "path": "src/components/styled.tsx",
           "type": "registry:file",
           "target": "@ui/pico/styled.tsx"

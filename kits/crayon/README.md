@@ -24,6 +24,8 @@ import { Button } from '@diorama/crayon';
 - **Clean circles.** Radios, switch thumbs, slider thumbs and avatars are perfect circles, like the
   eyes in the pictures.
 - **Paper by layer.** Fields and buttons, menus, and dialogs each have their own colour of paper.
+- **A table is strips.** Each row is its own strip of paper, and its headings and total are written on
+  the page. A chosen row is a strip of the coloured paper.
 - **One main button per view.** `Button` is the main one. Use `data-tone="quiet"` for the rest.
 
 ## Colour and type

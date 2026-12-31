@@ -1,11 +1,6 @@
-/* A group of related things on its own raised sheet. */
+/* A group of related things. The frame is the theme's Sheet. */
 .Card {
-  box-sizing: border-box;
   min-width: 0;
-  border: var(--pico-frame);
-  border-radius: var(--pico-r-card);
-  background-color: var(--pico-surface);
-  box-shadow: var(--pico-card);
   color: var(--pico-ink);
   font-size: 0.875rem;
   line-height: 1.25rem;
@@ -14,19 +9,17 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
-  min-height: 2rem;
-  padding: 0.625rem 1rem 0;
+  gap: var(--pico-space-5);
+  min-height: var(--pico-control);
+  padding: var(--pico-gap-title) var(--pico-margin-card) 0;
 }
 .Title {
   margin: 0;
-  font-size: 1rem;
-  font-weight: 620;
-  line-height: 1.25rem;
+  font: var(--pico-type-title);
 }
 .Body {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 0.875rem;
-  padding: 0.75rem 1rem 1rem;
+  gap: var(--pico-gap-fields);
+  padding: var(--pico-gap-title) var(--pico-margin-card) var(--pico-margin-card);
 }

@@ -79,6 +79,8 @@ how to build with the kit in a project that has it.
   edge is lit. Nothing on the page has a shadow.
 - **One outline for every control.** A quiet button, a field, a tick box, a radio, a switch and a
   panel of toggles all have the same grey outline, and it turns to ink under the pointer.
+- **A table is ruled.** An ink line opens it, a fine one closes each row, and ink closes it off above a
+  total. A chosen row has a pale wash, because ink over a whole row would shout.
 - **One main button per view.** `Button` and `Dialog.Trigger` are main buttons. Add
   `data-tone="quiet"` for the rest, and `data-color="red"` for one that deletes. In an alert dialog,
   the red button that goes through with it is the filled one.

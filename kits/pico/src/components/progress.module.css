@@ -2,7 +2,7 @@
 .Progress {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  row-gap: 0.375rem;
+  row-gap: var(--pico-space-3);
   width: 15rem;
   max-width: 100%;
 }

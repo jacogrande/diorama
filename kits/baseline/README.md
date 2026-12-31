@@ -1,6 +1,7 @@
 # Baseline kit
 
-All Base UI components with the styles from Base UI's own docs examples (v1.10.0), unmodified.
+All Base UI components with the styles from Base UI's own docs examples (v1.10.0), unmodified, and a
+table.
 Start here when you make a new kit.
 
 ```tsx
@@ -19,6 +20,8 @@ import { Dialog } from '@diorama/baseline';
   [Base UI docs](https://base-ui.com) apply. A `className` you pass is added to the stock one.
 - **Extra parts.** Stock layout elements such as `Dialog.Actions` and `Select.Field` are included.
   They are marked in each component file.
+- **`Table`.** Base UI has none, so this one is ours, in the look of the stock examples. Every kit has
+  the same parts.
 - **`render` on triggers.** `<Dialog.Trigger render={<Button />}>` uses only the Button's styles.
 - **Dark mode** follows the operating system in your app, as in the stock styles. In Storybook, use
   the toolbar button.

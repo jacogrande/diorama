@@ -3,9 +3,10 @@ import { page } from './kit';
 
 export default {
   title: 'Pico',
-  // This page belongs to the pico kit, so it always shows that one.
+  // These pages belong to the pico kit, so they always show that one.
   globals: { kit: 'pico' },
   parameters: { layout: 'fullscreen' },
 } satisfies Meta;
 
 export const Meetings = page('pages/meetings');
+export const Layout = page('pages/layout');

@@ -5,9 +5,10 @@
 .Label {
   display: flex;
   flex-direction: column;
-  gap: 0.3125rem;
+  gap: var(--pico-gap-label);
 }
 .Positioner {
+  z-index: var(--pico-layer-float);
   outline: 0;
 }
 .Popup {
@@ -18,7 +19,7 @@
   box-sizing: border-box;
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 0.25rem;
+  padding: var(--pico-space-2);
   scroll-padding-block: 0.25rem;
   outline: 0;
   max-height: min(22.5rem, var(--available-height));
@@ -34,13 +35,13 @@
 }
 .Group {
   display: block;
-  padding-bottom: 0.375rem;
+  padding-bottom: var(--pico-space-3);
   &:last-child {
     padding-bottom: 0;
   }
 }
 .GroupLabel {
-  padding: 0.375rem 0.5rem 0.25rem;
+  padding: var(--pico-space-3) var(--pico-space-4) var(--pico-space-2);
   color: var(--pico-muted);
   font-size: 0.8125rem;
   font-weight: 560;

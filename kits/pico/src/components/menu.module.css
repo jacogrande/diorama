@@ -1,12 +1,13 @@
 /* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
 /* Shared by Menu, ContextMenu and the menus in a Menubar. */
 .Positioner {
+  z-index: var(--pico-layer-float);
   outline: 0;
 }
 .Popup {
   position: relative;
   min-width: 9rem;
-  padding: 0.25rem;
+  padding: var(--pico-space-2);
 }
 .Item {
   padding-right: 1.25rem;
@@ -17,12 +18,12 @@
 }
 .Separator {
   height: 1px;
-  margin: 0.25rem 0.5rem;
+  margin: var(--pico-space-2) var(--pico-space-4);
   background-color: var(--pico-line);
 }
 .ChoiceItem {
   display: grid;
-  grid-template-columns: 1rem 1fr;
+  grid-template-columns: var(--pico-icon) 1fr;
   padding-right: 1.25rem;
 }
 .ChoiceIndicator {
@@ -35,14 +36,14 @@
 }
 .SubmenuTrigger {
   justify-content: space-between;
-  gap: 1rem;
-  padding-right: 0.25rem;
+  gap: var(--pico-space-6);
+  padding-right: var(--pico-space-2);
   svg {
     color: var(--pico-muted);
   }
 }
 .GroupLabel {
-  padding: 0.375rem 0.5rem 0.25rem 2rem;
+  padding: var(--pico-space-3) var(--pico-space-4) var(--pico-space-2) var(--pico-space-8);
   color: var(--pico-muted);
   font-size: 0.8125rem;
   font-weight: 560;

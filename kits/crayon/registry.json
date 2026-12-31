@@ -374,6 +374,16 @@
           "target": "@ui/crayon/switch.tsx"
         },
         {
+          "path": "src/components/table.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/table.module.css"
+        },
+        {
+          "path": "src/components/table.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/table.tsx"
+        },
+        {
           "path": "src/components/tabs.module.css",
           "type": "registry:file",
           "target": "@ui/crayon/tabs.module.css"
@@ -2288,6 +2298,65 @@
           "path": "src/components/switch.tsx",
           "type": "registry:file",
           "target": "@ui/crayon/switch.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/crayon/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/crayon/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The crayon kit's linter rules are in lint/crayon. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/crayon/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/crayon\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "crayon-table",
+      "type": "registry:item",
+      "title": "crayon table",
+      "dependencies": [
+        "@base-ui/react@1.10.0",
+        "@fontsource-variable/inter@^6.0.1",
+        "@fontsource-variable/newsreader@^6.0.2"
+      ],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/icons.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/styled.tsx"
+        },
+        {
+          "path": "src/components/table.module.css",
+          "type": "registry:file",
+          "target": "@ui/crayon/table.module.css"
+        },
+        {
+          "path": "src/components/table.tsx",
+          "type": "registry:file",
+          "target": "@ui/crayon/table.tsx"
         },
         {
           "path": "src/components/theme.module.css",

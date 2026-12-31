@@ -20,7 +20,11 @@
   /* For an action repeated down a list, where a column of raised keys would drown the records. */
   &[data-tone='flat'] {
     --travel: 0px;
+    height: var(--pico-control-small);
+    padding: 0 var(--pico-space-4);
+    border-radius: var(--pico-r-inner);
     box-shadow: none;
+    font-size: 0.8125rem;
     &:not(:hover, :active, [data-popup-open]) {
       background-color: transparent;
     }

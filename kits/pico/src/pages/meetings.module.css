@@ -1,10 +1,9 @@
 /* Layout for this page only. The look comes from the components. */
 .App {
   display: grid;
-  grid-template-columns: 13rem minmax(0, 1fr);
+  grid-template-columns: auto minmax(0, 1fr);
   min-height: 100vh;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font: var(--pico-type-text);
 
   p {
     margin: 0;
@@ -17,14 +16,16 @@
 
 .Side {
   position: sticky;
-  top: 0.625rem;
+  z-index: var(--pico-layer-sticky);
+  top: var(--pico-space-4);
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  gap: 1rem;
-  height: calc(100vh - 1.25rem);
-  margin: 0.625rem 0 0.625rem 0.625rem;
-  padding: 1rem 0.625rem;
+  gap: var(--pico-space-6);
+  width: var(--pico-sidebar-width);
+  height: calc(100vh - 2 * var(--pico-space-4));
+  margin: var(--pico-space-4) 0 var(--pico-space-4) var(--pico-space-4);
+  padding: var(--pico-space-6) var(--pico-space-4);
   border: var(--pico-frame);
   border-radius: var(--pico-r-card);
   background-color: var(--pico-surface);
@@ -32,22 +33,24 @@
 
   nav {
     display: grid;
-    gap: 0.125rem;
+    gap: var(--pico-space-1);
   }
 
   a {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    height: 1.875rem;
-    padding: 0 0.625rem;
+    gap: var(--pico-space-4);
+    height: var(--pico-control);
+    padding: 0 var(--pico-space-4);
     border-radius: var(--pico-r-inner);
     color: var(--pico-ink);
-    font-weight: 520;
+    font: var(--pico-type-strong);
     text-decoration: none;
 
     svg {
       flex-shrink: 0;
+      width: var(--pico-icon-large);
+      height: var(--pico-icon-large);
     }
 
     @media (hover: hover) {
@@ -74,8 +77,9 @@
 
   @media (max-width: 56rem) {
     position: static;
+    width: auto;
     height: auto;
-    margin: 0.625rem 0.625rem 0;
+    margin: var(--pico-space-4) var(--pico-space-4) 0;
 
     nav {
       display: flex;
@@ -91,8 +95,8 @@
 .Identity {
   display: grid;
   justify-items: start;
-  gap: 0.625rem;
-  padding: 0 0.625rem;
+  gap: var(--pico-space-4);
+  padding: 0 var(--pico-space-4);
 
   strong {
     font-weight: 620;
@@ -112,9 +116,9 @@
 
 .Who {
   margin-top: auto !important;
-  padding: 0 0.625rem;
+  padding: 0 var(--pico-space-4);
   color: var(--pico-muted);
-  font-size: 0.8125rem;
+  font: var(--pico-type-small);
 
   @media (max-width: 56rem) {
     display: none;
@@ -122,12 +126,9 @@
 }
 
 .Main {
-  padding: 1.5rem 1.75rem 3rem;
+  max-width: var(--pico-page-width);
   min-width: 0;
-
-  @media (max-width: 56rem) {
-    padding: 1.25rem 0.875rem 2rem;
-  }
+  padding: var(--pico-margin-page) var(--pico-margin-page) var(--pico-margin-foot);
 }
 
 .Header {
@@ -135,43 +136,35 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.875rem 1.5rem;
-  margin-bottom: 1.125rem;
+  gap: var(--pico-gap-title) var(--pico-space-7);
+  margin-bottom: var(--pico-gap-cards);
 
   h1 {
     outline: 0;
-    margin: 0 0 0.125rem;
-    font-size: 1.5rem;
-    font-weight: 660;
-    line-height: 1.875rem;
+    margin: 0 0 var(--pico-space-1);
+    font: var(--pico-type-page);
   }
 
   p {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.25rem 0.5rem;
+    gap: var(--pico-space-2) var(--pico-space-4);
     color: var(--pico-muted);
   }
 }
 
 .Actions {
   display: flex;
-  gap: 0.5rem;
-}
-
-.Tabs {
-  max-width: none;
+  flex-wrap: wrap;
+  gap: var(--pico-gap-buttons);
 }
 
 .Panel {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 18rem;
+  grid-template-columns: minmax(0, 1fr) var(--pico-side-width);
   align-items: start;
-  justify-content: stretch;
-  gap: 1rem;
-  padding: 0;
-  text-align: start;
+  gap: var(--pico-gap-cards);
 
   @media (max-width: 68rem) {
     grid-template-columns: minmax(0, 1fr);
@@ -180,7 +173,7 @@
 
 /* What still stands between the packet and the public. */
 .Blocked:not(:empty) {
-  padding: 0.25rem 1rem 0.5rem;
+  padding: var(--pico-space-2) var(--pico-space-6) var(--pico-space-4);
   color: var(--pico-bad);
   font-weight: 560;
 }
@@ -192,13 +185,7 @@
 .Stack {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 1rem;
-}
-
-.Scroll {
-  overflow-x: auto;
-  margin-top: 0.25rem;
-  border-radius: 0 0 var(--pico-r-card) var(--pico-r-card);
+  gap: var(--pico-gap-cards);
 }
 
 .Number {
@@ -208,26 +195,22 @@
 }
 
 .More {
-  height: 1.625rem;
-  padding: 0 0.5rem;
   margin-left: auto;
-  border-radius: var(--pico-r-inner);
-  font-size: 0.8125rem;
 }
 
+/* The select is as wide as the field under it. */
 .Fill {
   align-items: stretch;
-  max-width: none;
 }
 
 .Changes {
   display: grid;
-  padding: 0.625rem 1rem 0.875rem;
+  padding: var(--pico-space-2) var(--pico-space-6) var(--pico-space-4);
   margin: 0;
   list-style: none;
 
   li {
-    padding: 0.4375rem 0;
+    padding: var(--pico-space-4) 0;
 
     & + li {
       border-top: 1px solid var(--pico-line);
@@ -237,7 +220,7 @@
   span {
     display: block;
     color: var(--pico-muted);
-    font-size: 0.8125rem;
+    font: var(--pico-type-small);
   }
 }
 

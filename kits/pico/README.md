@@ -39,7 +39,7 @@ import { Button } from '@diorama/pico';
 - **Errors are raspberry** and always say what to do in words. A
   destructive button is a quiet one with raspberry text.
 - **One main button per view.** `Button` is the main one. Use `data-tone="quiet"` for the rest,
-  and `flat` for an action that repeats down a list. The
+  and `flat`, which is smaller, for an action that repeats down a list. The
   triggers of dialogs, drawers and menus are quiet already. For a main one, pass it in:
   `<Dialog.Trigger render={<Button />}>`.
 
@@ -65,7 +65,7 @@ Latin. Codes are in its partner, IBM Plex Mono. Both install with the kit from F
 
 - **Five weights.** 450 for text and the choices in a menu, list or select, because Plex is thin at 400. 520 for buttons, tabs and table rows. 560 for labels and tags. 620 for section titles and the
   main button. 660 for the page title. Codes are set in the medium weight of Plex Mono.
-- **Four sizes.** 13 pixels for the small print, 14 for nearly everything, 16 for section titles and
+- **Four sizes.** 13 pixels for the small print and column headings, 14 for nearly everything, 16 for section titles and
   24 for the page title.
 - **Amounts, totals and counts** are in the sans with figures of equal width, aligned right.
   `data-numeric` on a table cell does both.
@@ -81,6 +81,170 @@ the page:** installing any component sets the background, text colour and font o
 
 In Windows high contrast mode, where shadows disappear, every surface gets a real
 border, and a chosen toggle takes the system's highlight colour.
+
+## Layout
+
+The kit has tokens for margins, gaps, type, sizes, widths and depth, beside its colours in `theme.module.css`. Take every
+length that you lay out with from them. The **Layout** page in Storybook shows each step, and the
+**Meetings** page is a whole screen made with them. Both are in `src/pages`.
+
+### Margins and gaps
+
+Use these first. Each is named for its job, so a layout says what it means, and a change to one
+changes every screen.
+
+| Token                | Size                     | What it is for                      |
+| -------------------- | ------------------------ | ----------------------------------- |
+| `--pico-margin-page` | 24px, or 16px on a phone | The sides and top of a page         |
+| `--pico-margin-foot` | 48px, or 32px on a phone | The foot of a page                  |
+| `--pico-margin-card` | 16px                     | The padding of a card               |
+| `--pico-gap-label`   | 4px                      | A label and its control             |
+| `--pico-gap-buttons` | 8px                      | Buttons side by side                |
+| `--pico-gap-title`   | 12px                     | A card's title and what is under it |
+| `--pico-gap-fields`  | 16px                     | One field and the next              |
+| `--pico-gap-cards`   | 16px                     | One card and the next               |
+| `--pico-gap-parts`   | 32px                     | Parts of a long page                |
+
+The two margins of a page get smaller by themselves below 56rem, so you don't write a media query for
+them.
+
+### Space
+
+The scale that those names point to. Use a step when no name fits.
+
+| Token            | Size | What it goes between                                  |
+| ---------------- | ---- | ----------------------------------------------------- |
+| `--pico-space-1` | 2px  | Rows in a sidebar. A page title and the line under it |
+| `--pico-space-2` | 4px  | A dialog's title and its text                         |
+| `--pico-space-3` | 6px  | An icon and its word. One tick box and the next       |
+| `--pico-space-4` | 8px  | A tag and the words beside it                         |
+| `--pico-space-5` | 12px | Tabs and their panel                                  |
+| `--pico-space-6` | 16px | Two groups inside a card                              |
+| `--pico-space-7` | 24px | A title and the buttons across from it                |
+| `--pico-space-8` | 32px | Use a named margin or gap                             |
+| `--pico-space-9` | 48px | Use a named margin or gap                             |
+
+- **Space shows what belongs together.** The gap inside a group is smaller than the gap round it: 4px
+  from a label to its control, 16px to the next field.
+- **Things that differ get a card, not a bigger gap.** Cards sit 16px apart, whatever is in them.
+- **A few lengths inside a control** are set by eye, such as the padding of a button. They are not on
+  the scale, and you don't need them to lay out a screen.
+
+### Type
+
+Seven ranks, from the most important down. Each token is a whole `font`: weight, size, line height
+and typeface.
+
+```css
+.Title {
+  margin: 0;
+  font: var(--pico-type-title);
+}
+```
+
+| Token                 | Size and line | Weight | What it sets                                      |
+| --------------------- | ------------- | ------ | ------------------------------------------------- |
+| `--pico-type-page`    | 24px on 30px  | 660    | The one title of a page                           |
+| `--pico-type-title`   | 16px on 24px  | 620    | The title of a card, a dialog or a part of a form |
+| `--pico-type-label`   | 14px on 20px  | 560    | The name of a field                               |
+| `--pico-type-strong`  | 14px on 20px  | 520    | The name of a record in a row, and what you press |
+| `--pico-type-text`    | 14px on 20px  | 450    | Everything else you read                          |
+| `--pico-type-heading` | 13px on 18px  | 560    | The heading of a column or of a group in a menu   |
+| `--pico-type-small`   | 13px on 18px  | 450    | A note, and who did something and when            |
+
+- **One page title to a screen**, then card titles. Don't go deeper than a `Fieldset` in a card.
+- **Rank with size, weight and `--pico-muted`.** Don't rank with capitals, a colour or an underline.
+- **Small is for what people can skip.** An instruction or an error is never small.
+- **Text stops at the measure**, `--pico-measure`, which is about seventy characters.
+
+### Size
+
+| Token                  | Size | What it is                                 |
+| ---------------------- | ---- | ------------------------------------------ |
+| `--pico-control`       | 32px | A button, a field, a row in a sidebar      |
+| `--pico-control-small` | 26px | A flat button                              |
+| `--pico-target`        | 24px | The least that anything you press measures |
+| `--pico-row`           | 28px | A row in a menu or a list, and a tab       |
+| `--pico-row-table`     | 38px | A row in a table                           |
+| `--pico-box`           | 17px | A tick box or a radio                      |
+| `--pico-icon`          | 16px | An icon in a control                       |
+| `--pico-icon-large`    | 18px | An icon in a sidebar                       |
+
+- **Lay out with these, and don't set the height of a component yourself.** They are for your own
+  parts that sit beside the kit's, such as a link in a sidebar.
+- **Make what you press at least 24px** each way, however small it looks.
+
+### Depth
+
+Three levels, and no more. Surface, shadow and corner go together, and none of them is decoration.
+
+| Level                          | Surface                  | Shadow         | Corner          | Layer                 |
+| ------------------------------ | ------------------------ | -------------- | --------------- | --------------------- |
+| The page                       | `--pico-page`            | none           | none            | none                  |
+| A card                         | `--pico-surface`         | `--pico-card`  | `--pico-r-card` | none                  |
+| What stays as the page scrolls | that of the page or card | none           | none            | `--pico-layer-sticky` |
+| What opens over the page       | `--pico-surface`         | `--pico-float` | `--pico-r-card` | `--pico-layer-float`  |
+| A toast                        | `--pico-surface`         | `--pico-float` | `--pico-r-card` | `--pico-layer-toast`  |
+
+- **A card never lies on a card.** Inside one, group with a `Fieldset`, a line or space.
+- **What opens last is on top.** Menus, dialogs and drawers share one layer, so a menu in a dialog
+  covers the dialog. Toasts are over everything.
+- **Never write a `z-index` as a number.**
+
+### Width
+
+| Token                  | Width | What it is                              |
+| ---------------------- | ----- | --------------------------------------- |
+| `--pico-sidebar-width` | 13rem | The sidebar                             |
+| `--pico-field-width`   | 16rem | A field, on any screen                  |
+| `--pico-side-width`    | 18rem | The column of cards beside the main one |
+| `--pico-dialog-width`  | 24rem | A dialog                                |
+| `--pico-measure`       | 32rem | The longest line of text                |
+| `--pico-page-width`    | 80rem | Everything beside the sidebar           |
+
+- **Extra width becomes another column, or stays empty.** A field doesn't stretch, because its length
+  hints at how much to write.
+- **The side column goes under the main one** below 68rem. **The sidebar goes on top** below 56rem.
+  Write those two widths out, because a media query can't read a variable.
+- **A wide table scrolls inside its card.** The page never scrolls sideways.
+
+### Screens
+
+- **A record**, such as a meeting or a permit. The title names the record, and under it are its state,
+  in a `Tag`, and who last changed it. The buttons are across from the title, with the main one last.
+  `Tabs` come next if there is more than one view. The content is a main column, with a side column
+  for details, people and history.
+- **A list**, such as all records requests. A search box and at most three filters sit in a row above
+  one card. The card's title is the count, as in "24 requests". The first column names the record and
+  links to it, the state is a `Tag`, and numbers are on the right. If each row has actions, they are
+  one flat button at the end that opens a menu.
+- **A form**. Each part with a name is a card, or a `Fieldset` when there are only a few fields. Ask
+  for what identifies the record first. The main button is at the end of the form, and on the left,
+  because that is where people finish. If a form has more than about ten fields, split it into pages
+  and say which step it is.
+- **Settings**. One card for each subject. A switch acts at once and needs no save button. Don't mix
+  switches with fields that have to be saved in one card.
+- **A page for the public**. No sidebar: use `NavigationMenu` or a row of links at the top. Put one
+  column in the middle, as wide as `--pico-measure`, and ask or say one thing at a time.
+
+### Recommendations
+
+- **Say the state of a record at the top, in words.** Staff and the public should never have to work
+  out whether something is official.
+- **Lock what is official.** Once a record is published, take away the buttons that change it and
+  disable its fields. A change is a new revision.
+- **Let people press the main button before everything is ready.** Then say what is missing, beside
+  the thing itself, and move focus to it. A disabled button doesn't say why.
+- **Confirm what reaches other people.** Before publishing or sending, a `Dialog` says who it goes to.
+  Use `AlertDialog` only for what can't be undone.
+- **Choose by size.** One question or up to four fields is a `Dialog`. More fields, or one row beside
+  its list, is a `Drawer`. Anything people link to is a page.
+- **Start everything at the left edge.** Only a dialog is centred, and its buttons are at the right
+  with the main one last.
+- **Show dense lists, and let people narrow them.** Don't hide columns that they compare. Don't open a
+  screen with a row of big numbers unless someone acts on them.
+- **Write the empty state.** Say why there is nothing and what to do, in the place where the rows
+  would be.
 
 ## Icons
 
@@ -108,9 +272,11 @@ import { Card, Code, Table, Tag } from '@diorama/pico';
 
 <Card.Root>
   <Card.Header>
-    <Card.Title>7 items</Card.Title>
+    <Card.Title id="items">7 items</Card.Title>
   </Card.Header>
-  <Table>…</Table>
+  <Table.Container>
+    <Table.Root aria-labelledby="items">…</Table.Root>
+  </Table.Container>
 </Card.Root>
 
 <Tag data-tone="official">Published</Tag>
@@ -119,14 +285,24 @@ import { Card, Code, Table, Tag } from '@diorama/pico';
 <Code>Q7K0-M1BL</Code>
 ```
 
-- `Table` goes straight inside `Card.Root`, so its lines reach the card's edges. Put `data-numeric`
-  on cells that hold numbers.
+- `Table.Container` is a card by itself, with the name of the table in `Table.Caption`. In a card with
+  a title and buttons, put it straight inside `Card.Root`, so its lines reach the card's edges, and
+  point `aria-labelledby` at the title. It has parts for sorting, chosen rows, totals and no rows. Its
+  comment lists them. Every kit has the same `Table`.
 - `Tag` is the state of a record. Its tones are `official`, `ok`, `warn` and `bad`. Keep `official`
   for a record that has been published, adopted or signed. Leave the tone off for a state that needs
   no attention.
 
-The **Pico** page in Storybook puts it all together on one screen, where a clerk publishes a meeting
-packet. The code is `src/pages/meetings.tsx`.
+The **Meetings** page in Storybook puts it all together on one screen, where a clerk publishes a
+meeting packet. The code is `src/pages/meetings.tsx`.
+
+## Documentation
+
+Every component has a comment above its export that says what it is, how it works, when to use it and
+when not to, with an example. Storybook shows it on the component's page. The
+[use-pico-kit](../../ui-skills/skills/use-pico-kit/SKILL.md) skill teaches an agent to install the kit
+and build screens with it. Storybook shows this README and the skill too, under **Overview**, when Pico
+is the chosen kit.
 
 ## Same as baseline
 

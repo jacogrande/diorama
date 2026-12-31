@@ -1,0 +1,143 @@
+/* Each row is its own strip of paper, as an accordion's items are. */
+.Container {
+  max-width: 100%;
+  overflow-x: auto;
+
+  /* A browser can put the focus on a box that scrolls, so that arrow keys move it. */
+  &:focus-visible {
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: -3px;
+  }
+}
+
+.Table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 0.375rem;
+  color: var(--crayon-ink);
+  font-family: var(--crayon-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.25rem;
+}
+
+.Caption {
+  padding: 0 1rem 0.25rem;
+  font-family: var(--crayon-display);
+  font-size: 1.625rem;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.75rem;
+  text-align: start;
+  text-wrap: balance;
+}
+
+.Head,
+.RowHead,
+.Cell,
+.Empty {
+  padding: 0.625rem 0.75rem;
+  font-weight: inherit;
+  text-align: start;
+
+  &:first-child {
+    padding-left: 1rem;
+  }
+
+  &:last-child {
+    padding-right: 1rem;
+  }
+
+  &[data-numeric] {
+    font-variant-numeric: tabular-nums;
+    text-align: end;
+  }
+}
+
+/* The headings and the total are written straight on the page. */
+.Head {
+  padding-block: 0.25rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.Footer .RowHead,
+.Footer .Cell {
+  padding-block: 0.25rem;
+  font-weight: 600;
+}
+
+.RowHead {
+  font-weight: 600;
+}
+
+.Body .RowHead,
+.Body .Cell,
+.Empty {
+  background-color: var(--crayon-paper);
+
+  /* The strip is cut by hand: its four corners never match. */
+  &:first-child {
+    border-radius: 0.5rem 0 0 0.35rem / 0.35rem 0 0 0.5rem;
+  }
+
+  &:last-child {
+    border-radius: 0 0.3rem 0.6rem 0 / 0 0.55rem 0.3rem 0;
+  }
+
+  &:only-child {
+    border-radius: var(--crayon-cut-field);
+  }
+}
+
+/* A control in a strip is cut from another paper, or an empty tick box wouldn't show. */
+.Body .Cell > * {
+  --crayon-paper: var(--crayon-sheet);
+}
+
+.Body .Row[data-selected] > * {
+  background-color: var(--crayon-layer);
+}
+
+.Sort {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: 0.25rem;
+  margin: 0 -0.5rem;
+  padding: 0.25rem 0.5rem;
+  border: 0;
+  border-radius: var(--crayon-cut-small);
+  background-color: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  -webkit-user-select: none;
+  user-select: none;
+
+  svg {
+    flex-shrink: 0;
+  }
+
+  /* The mark goes before a number's heading, so that the heading lines up with the figures. */
+  [data-numeric] > & {
+    flex-direction: row-reverse;
+    margin-left: auto;
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      background-color: var(--crayon-paper);
+    }
+  }
+
+  &:active {
+    background-color: var(--crayon-layer);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--crayon-ring);
+    outline-offset: -3px;
+  }
+}

@@ -94,7 +94,76 @@
   /* The same ink pressed into the page, for whatever is switched on. */
   --pico-inked: inset 0 0 0 1px rgb(57 46 167 / 0.35);
 
+  /*
+   * Space. Every gap, padding and margin between things is one of these. Lengths inside a control,
+   * such as the padding of a button, are set by eye and are not on the scale. See "Layout" in the
+   * README for what each step goes between.
+   */
+  --pico-space-1: 0.125rem;
+  --pico-space-2: 0.25rem;
+  --pico-space-3: 0.375rem;
+  --pico-space-4: 0.5rem;
+  --pico-space-5: 0.75rem;
+  --pico-space-6: 1rem;
+  --pico-space-7: 1.5rem;
+  --pico-space-8: 2rem;
+  --pico-space-9: 3rem;
+
+  /*
+   * Margins and gaps by the job they do, each one a step of the scale. Reach for these first. The
+   * margins of a page get smaller by themselves on a narrow screen: see the end of this block.
+   */
+  --pico-margin-page: var(--pico-space-7);
+  --pico-margin-foot: var(--pico-space-9);
+  --pico-margin-card: var(--pico-space-6);
+  --pico-gap-label: var(--pico-space-2);
+  --pico-gap-buttons: var(--pico-space-4);
+  --pico-gap-title: var(--pico-space-5);
+  --pico-gap-fields: var(--pico-space-6);
+  --pico-gap-cards: var(--pico-space-6);
+  --pico-gap-parts: var(--pico-space-8);
+
+  /*
+   * Type, from the most important down. Each is a whole `font`: weight, size, line height and face,
+   * as in `font: var(--pico-type-title)`.
+   */
+  --pico-type-page: 660 1.5rem / 1.875rem var(--pico-font);
+  --pico-type-title: 620 1rem / 1.5rem var(--pico-font);
+  --pico-type-label: 560 0.875rem / 1.25rem var(--pico-font);
+  --pico-type-strong: 520 0.875rem / 1.25rem var(--pico-font);
+  --pico-type-text: 450 0.875rem / 1.25rem var(--pico-font);
+  --pico-type-heading: 560 0.8125rem / 1.125rem var(--pico-font);
+  --pico-type-small: 450 0.8125rem / 1.125rem var(--pico-font);
+
+  /* Width. A side column holds a card, and 1rem of padding each side leaves a field its full width. */
+  --pico-sidebar-width: 13rem;
+  --pico-field-width: 16rem;
+  --pico-side-width: 18rem;
+  --pico-dialog-width: 24rem;
+  --pico-measure: 32rem;
+  --pico-page-width: 80rem;
+
+  /*
+   * Size. A control and its smaller form, rows, a tick box, icons, and the least that anything you
+   * press may measure.
+   */
   --pico-control: 2rem;
+  --pico-control-small: 1.625rem;
+  --pico-target: 1.5rem;
+  --pico-row: 1.75rem;
+  --pico-row-table: 2.375rem;
+  --pico-box: 1.0625rem;
+  --pico-icon: 1rem;
+  --pico-icon-large: 1.125rem;
+
+  /*
+   * What goes over what: things that stay as the page scrolls, then everything that opens over the
+   * page, then toasts. Whatever opens last is on top, so all that opens shares one layer.
+   */
+  --pico-layer-sticky: 10;
+  --pico-layer-float: 20;
+  --pico-layer-toast: 30;
+
   /* Corners: things inside a control, things in a groove, controls and rows, then surfaces. */
   --pico-r-small: 0.25rem;
   --pico-r-inner: 0.375rem;
@@ -186,6 +255,14 @@
   }
 }
 
+/* A media query can't read a variable, so this width is written out. */
+@media (max-width: 56rem) {
+  :root {
+    --pico-margin-page: var(--pico-space-6);
+    --pico-margin-foot: var(--pico-space-8);
+  }
+}
+
 body {
   background-color: var(--pico-page);
   color: var(--pico-ink);
@@ -221,9 +298,9 @@ h3 {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  gap: 0.375rem;
+  gap: var(--pico-space-3);
   height: calc(var(--pico-control) - var(--travel));
-  padding: 0 0.75rem;
+  padding: 0 var(--pico-space-5);
   margin: 0 0 var(--travel);
   border: var(--pico-frame);
   border-radius: var(--pico-r);
@@ -283,9 +360,9 @@ h3 {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  gap: 0.375rem;
-  height: 1.75rem;
-  min-width: 1.75rem;
+  gap: var(--pico-space-3);
+  height: var(--pico-row);
+  min-width: var(--pico-row);
   padding: 0;
   margin: 0;
   border: 0;
@@ -440,9 +517,9 @@ h3 {
   box-sizing: border-box;
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  min-height: 1.75rem;
-  padding: 0.25rem 0.5rem;
+  gap: var(--pico-space-4);
+  min-height: var(--pico-row);
+  padding: var(--pico-space-2) var(--pico-space-4);
   border-radius: var(--pico-r);
   outline: 0;
   font-size: 0.875rem;
@@ -480,9 +557,9 @@ h3 {
   display: flex;
   /* Keeps the layers inside it from showing above a dialog. */
   isolation: isolate;
-  gap: 0.125rem;
+  gap: var(--pico-space-1);
   width: fit-content;
-  padding: 0.125rem;
+  padding: var(--pico-space-1);
   border: var(--pico-frame);
   border-radius: var(--pico-r);
   background-color: var(--pico-track);
@@ -524,6 +601,31 @@ h3 {
     --pico-on-accent: HighlightText;
     forced-color-adjust: none;
   }
+}
+
+/*
+ * A card: a raised sheet on the page. One inside another loses its frame, because a card in a card
+ * is one too many. That is how a table sits in a card.
+ */
+:where(.Sheet) {
+  box-sizing: border-box;
+  border: var(--pico-frame);
+  border-radius: var(--pico-r-card);
+  background-color: var(--pico-surface);
+  box-shadow: var(--pico-card);
+}
+
+:where(.Sheet .Sheet) {
+  margin-top: var(--pico-space-2);
+  border: 0;
+  border-radius: 0 0 var(--pico-r-card) var(--pico-r-card);
+  background-color: transparent;
+  box-shadow: none;
+}
+
+/* Places a popup over the page. */
+:where(.Layer) {
+  z-index: var(--pico-layer-float);
 }
 
 /* A link in text or in a row of links. */

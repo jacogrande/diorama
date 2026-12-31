@@ -3,14 +3,14 @@
   display: flex;
   flex-direction: column;
   align-items: start;
-  gap: 0.3125rem;
+  gap: var(--pico-gap-label);
   width: 100%;
   max-width: 20rem;
 }
 .Root {
   display: flex;
   align-items: center;
-  gap: 0.375rem;
+  gap: var(--pico-space-3);
   width: 100%;
 }
 .Input {
@@ -24,7 +24,7 @@
 }
 .Group {
   display: flex;
-  gap: 0.375rem;
+  gap: var(--pico-space-3);
 }
 .Separator {
   width: 0.75rem;

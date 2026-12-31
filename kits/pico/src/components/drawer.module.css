@@ -1,5 +1,6 @@
 /* Structure from the Base UI v1.10.0 docs examples (MIT, see LICENSE-base-ui). */
 .Backdrop {
+  z-index: var(--pico-layer-float);
   --bleed: 3rem;
   position: fixed;
   inset: 0;
@@ -22,6 +23,7 @@
   }
 }
 .Viewport {
+  z-index: var(--pico-layer-float);
   --viewport-padding: 0px;
   position: fixed;
   inset: 0;
@@ -38,8 +40,8 @@
   width: calc(20rem + var(--bleed));
   max-width: calc(100% - 3rem + var(--bleed));
   height: 100%;
-  padding: 1.25rem;
-  padding-right: calc(1.25rem + var(--bleed));
+  padding: var(--pico-margin-card);
+  padding-right: calc(var(--pico-margin-card) + var(--bleed));
   margin-right: calc(-1 * var(--bleed));
   border: var(--pico-frame);
   border-radius: var(--pico-r-card) 0 0 var(--pico-r-card);
@@ -78,16 +80,14 @@
   margin: 0 auto;
 }
 .Title {
-  margin: 0 0 0.25rem;
-  font-size: 1rem;
-  font-weight: 620;
-  line-height: 1.5rem;
+  margin: 0 0 var(--pico-space-2);
+  font: var(--pico-type-title);
 }
 .Description {
-  margin-bottom: 1.25rem;
+  margin-bottom: var(--pico-space-6);
 }
 .Actions {
   display: flex;
   justify-content: flex-end;
-  gap: 0.5rem;
+  gap: var(--pico-gap-buttons);
 }

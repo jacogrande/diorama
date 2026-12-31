@@ -7,7 +7,7 @@
 }
 .Group {
   display: flex;
-  gap: 0.125rem;
+  gap: var(--pico-space-1);
 }
 .Button {
   &[aria-pressed] {
@@ -16,13 +16,13 @@
   &[role='combobox'] {
     min-width: 8rem;
     justify-content: space-between;
-    padding: 0 0.5rem;
+    padding: 0 var(--pico-space-4);
   }
 }
 .Separator {
   width: 1px;
   height: 1rem;
-  margin: 0.25rem;
+  margin: var(--pico-space-2);
   background-color: var(--pico-divide);
 }
 .Link {

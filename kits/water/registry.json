@@ -365,6 +365,16 @@
           "target": "@ui/water/switch.tsx"
         },
         {
+          "path": "src/components/table.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/table.module.css"
+        },
+        {
+          "path": "src/components/table.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/table.tsx"
+        },
+        {
           "path": "src/components/tabs.module.css",
           "type": "registry:file",
           "target": "@ui/water/tabs.module.css"
@@ -2103,6 +2113,66 @@
           "path": "src/components/switch.tsx",
           "type": "registry:file",
           "target": "@ui/water/switch.tsx"
+        },
+        {
+          "path": "src/components/theme.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/theme.module.css"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/water/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/water/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "inherited/baseline/oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The water kit's linter rules are in lint/water. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/water/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/water\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "water-table",
+      "type": "registry:item",
+      "title": "water table",
+      "dependencies": ["@base-ui/react@1.10.0", "@fontsource-variable/uncut-sans@^6.0.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/icons.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/icons.module.css"
+        },
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/icons.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/styled.tsx"
+        },
+        {
+          "path": "src/components/table.module.css",
+          "type": "registry:file",
+          "target": "@ui/water/table.module.css"
+        },
+        {
+          "path": "src/components/table.tsx",
+          "type": "registry:file",
+          "target": "@ui/water/table.tsx"
         },
         {
           "path": "src/components/theme.module.css",

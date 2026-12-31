@@ -1,29 +1,17 @@
 import * as React from 'react';
 import { DocsContainer, type DocsContainerProps } from '@storybook/addon-docs/blocks';
 import type { Preview } from '@storybook/react-vite';
-import { GLOBALS_UPDATED } from 'storybook/internal/core-events';
-import { addons } from 'storybook/preview-api';
 import { themes } from 'storybook/theming';
 import { kits } from 'virtual:kits';
-import { setMode, type Mode } from './mode';
+import { ComponentPage, useDocsGlobals } from './docs';
+import { setMode } from './mode';
 import './preview.css';
 
 const names = Object.keys(kits);
 
 /** Docs pages have their own theme, so they need to follow the mode too. */
 function ThemedDocsContainer(props: React.PropsWithChildren<DocsContainerProps>) {
-  const { context } = props;
-  const [mode, setDocsMode] = React.useState<Mode>(
-    () => context.getStoryContext(context.storyById()).globals.mode,
-  );
-
-  React.useEffect(() => {
-    const channel = addons.getChannel();
-    const update = ({ globals }: { globals: { mode: Mode } }) => setDocsMode(globals.mode);
-    channel.on(GLOBALS_UPDATED, update);
-    return () => channel.off(GLOBALS_UPDATED, update);
-  }, []);
-
+  const { mode } = useDocsGlobals(props.context);
   return <DocsContainer {...props} theme={themes[mode]} />;
 }
 
@@ -49,8 +37,7 @@ const preview: Preview = {
   parameters: {
     layout: 'centered',
     backgrounds: { disable: true },
-    docs: { container: ThemedDocsContainer },
-    options: { storySort: { order: ['Overview', 'Demos', 'Linter rules', 'Components'] } },
+    docs: { container: ThemedDocsContainer, page: ComponentPage },
   },
 };
 

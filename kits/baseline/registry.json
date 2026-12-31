@@ -360,6 +360,16 @@
           "target": "@ui/baseline/switch.tsx"
         },
         {
+          "path": "src/components/table.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/table.module.css"
+        },
+        {
+          "path": "src/components/table.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/table.tsx"
+        },
+        {
           "path": "src/components/tabs.module.css",
           "type": "registry:file",
           "target": "@ui/baseline/tabs.module.css"
@@ -1758,6 +1768,51 @@
           "path": "src/components/switch.tsx",
           "type": "registry:file",
           "target": "@ui/baseline/switch.tsx"
+        },
+        {
+          "path": "LICENSE-base-ui",
+          "type": "registry:file",
+          "target": "@ui/baseline/LICENSE-base-ui"
+        },
+        {
+          "path": "oxlint.json",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint.json"
+        },
+        {
+          "path": "oxlint-plugin-baseline.mjs",
+          "type": "registry:file",
+          "target": "~/lint/baseline/oxlint-plugin-baseline.mjs"
+        }
+      ],
+      "docs": "The baseline kit's linter rules are in lint/baseline. To turn them on, add this to .oxlintrc.json:\n\n{\n  \"extends\": [\n    \"./lint/baseline/oxlint.json\"\n  ],\n  \"settings\": {\n    \"outtrue\": {\n      \"primitives\": \"@/components/ui/baseline\"\n    }\n  }\n}\n\n`primitives` is the folder the kit is in.\n"
+    },
+    {
+      "name": "baseline-table",
+      "type": "registry:item",
+      "title": "baseline table",
+      "dependencies": ["@base-ui/react@1.10.0"],
+      "devDependencies": ["oxlint@^1.100.0", "outtrue@^1.1.1"],
+      "files": [
+        {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/icons.tsx"
+        },
+        {
+          "path": "src/components/styled.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/styled.tsx"
+        },
+        {
+          "path": "src/components/table.module.css",
+          "type": "registry:file",
+          "target": "@ui/baseline/table.module.css"
+        },
+        {
+          "path": "src/components/table.tsx",
+          "type": "registry:file",
+          "target": "@ui/baseline/table.tsx"
         },
         {
           "path": "LICENSE-base-ui",

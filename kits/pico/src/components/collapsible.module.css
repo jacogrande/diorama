@@ -7,5 +7,5 @@
 .Content {
   display: flex;
   flex-direction: column;
-  gap: 0.375rem;
+  gap: var(--pico-space-3);
 }

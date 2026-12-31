@@ -2,8 +2,8 @@
 .Label {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  min-height: 1.5rem;
+  gap: var(--pico-space-4);
+  min-height: var(--pico-target);
   color: var(--pico-ink);
   font-size: 0.875rem;
   font-weight: 450;
@@ -16,8 +16,8 @@
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  width: 1.0625rem;
-  height: 1.0625rem;
+  width: var(--pico-box);
+  height: var(--pico-box);
   padding: 0;
   margin: 0;
   border: var(--pico-frame);

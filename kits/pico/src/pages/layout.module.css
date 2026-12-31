@@ -1,0 +1,204 @@
+/* Layout for this page only. The look comes from the components. */
+.Page {
+  box-sizing: border-box;
+  max-width: var(--pico-page-width);
+  margin: 0 auto;
+  padding: var(--pico-margin-page) var(--pico-margin-page) var(--pico-margin-foot);
+  font: var(--pico-type-text);
+
+  p {
+    margin: 0;
+  }
+}
+
+.PageTitle {
+  margin: 0;
+  font: var(--pico-type-page);
+}
+
+.Page .Lead {
+  max-width: var(--pico-measure);
+  margin: var(--pico-space-1) 0 var(--pico-space-6);
+  color: var(--pico-muted);
+}
+
+.Stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: var(--pico-gap-cards);
+}
+
+.Token {
+  white-space: nowrap;
+}
+
+.Sample {
+  min-width: 12rem;
+}
+
+.Use {
+  min-width: 14rem;
+  color: var(--pico-muted);
+}
+
+/* A step of space, drawn as the gap itself between two lines. */
+.Gap {
+  display: block;
+  width: var(--step);
+  height: var(--pico-space-5);
+  border-inline: 1px solid var(--pico-mark);
+  background-color: var(--pico-wash);
+}
+
+.Widths {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--pico-space-6);
+  margin: 0;
+  padding: var(--pico-gap-title) var(--pico-margin-card) var(--pico-margin-card);
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: 11rem minmax(0, 1fr);
+    gap: var(--pico-space-2) var(--pico-space-5);
+    color: var(--pico-muted);
+
+    @media (max-width: 56rem) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  strong {
+    color: var(--pico-ink);
+    font: var(--pico-type-strong);
+  }
+}
+
+.Span {
+  /* A line of its own, whatever its length. */
+  grid-column: 1 / -1;
+  height: var(--pico-space-2);
+  border-radius: var(--pico-r-small);
+  background-color: var(--pico-edge);
+}
+
+/* A height, drawn as a bar that tall. */
+.Tall {
+  display: block;
+  width: var(--pico-space-5);
+  height: var(--step);
+  border-block: 1px solid var(--pico-mark);
+  background-color: var(--pico-wash);
+}
+
+/* The three levels, each one lying on the one before it. */
+.Level {
+  padding: var(--pico-margin-card);
+
+  & > strong {
+    display: block;
+    font: var(--pico-type-label);
+  }
+
+  .Level {
+    margin-top: var(--pico-gap-title);
+  }
+}
+
+.OnPage {
+  composes: Level;
+  border-radius: 0 0 var(--pico-r-card) var(--pico-r-card);
+  background-color: var(--pico-page);
+}
+
+.OnCard {
+  composes: Level;
+  border: var(--pico-frame);
+  border-radius: var(--pico-r-card);
+  background-color: var(--pico-surface);
+  box-shadow: var(--pico-card);
+}
+
+.OnCard .Floating {
+  max-width: var(--pico-field-width);
+  box-shadow: var(--pico-float);
+}
+
+.Floating {
+  composes: OnCard;
+}
+
+/* A screen built only from the steps above. */
+.Screen {
+  margin-top: var(--pico-gap-parts);
+}
+
+.ScreenTitle {
+  margin: 0 0 var(--pico-space-6);
+  padding-top: var(--pico-space-6);
+  border-top: 1px solid var(--pico-divide);
+  font: var(--pico-type-title);
+}
+
+.Header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--pico-gap-title) var(--pico-space-7);
+  margin-bottom: var(--pico-gap-cards);
+}
+
+.Header .State {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--pico-space-2) var(--pico-space-4);
+  margin-top: var(--pico-space-1);
+  color: var(--pico-muted);
+}
+
+.Actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pico-gap-buttons);
+}
+
+.Columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--pico-side-width);
+  align-items: start;
+  gap: var(--pico-gap-cards);
+
+  @media (max-width: 68rem) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* As many columns as fit. A field never grows past its width. */
+.Fields {
+  grid-template-columns: repeat(auto-fill, min(100%, var(--pico-field-width)));
+}
+
+.Whole {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+.Key {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: var(--pico-space-6);
+  margin: var(--pico-space-8) 0 0;
+
+  dt {
+    color: var(--pico-muted);
+  }
+
+  dd {
+    margin: 0;
+    font: var(--pico-type-label);
+  }
+}
