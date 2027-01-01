@@ -89,3 +89,22 @@
   -webkit-user-select: none;
   user-select: none;
 }
+
+.SearchPopup {
+  display: flex;
+  flex-direction: column;
+  max-height: var(--available-height);
+  overflow-wrap: anywhere;
+}
+.SearchGroup {
+  position: relative;
+  flex: none;
+  margin: var(--pico-space-3);
+  padding: 0;
+  .Input {
+    padding-right: 0.625rem;
+  }
+  &:has(.Button) .Input {
+    padding-right: var(--pico-space-8);
+  }
+}

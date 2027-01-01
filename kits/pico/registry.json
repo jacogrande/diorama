@@ -1130,6 +1130,16 @@
           "target": "@ui/pico/combobox.tsx"
         },
         {
+          "path": "src/components/icons.tsx",
+          "type": "registry:file",
+          "target": "@ui/pico/icons.tsx"
+        },
+        {
+          "path": "src/components/select.module.css",
+          "type": "registry:file",
+          "target": "@ui/pico/select.module.css"
+        },
+        {
           "path": "src/components/styled.tsx",
           "type": "registry:file",
           "target": "@ui/pico/styled.tsx"

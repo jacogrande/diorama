@@ -1,7 +1,27 @@
+import * as React from 'react';
 import { Combobox as Base } from '@base-ui/react/combobox';
+import { CaretUpDownIcon } from './icons';
 import { styled, theme, trigger } from './styled';
 import s from './combobox.module.css';
 import chips from './combobox-chips.module.css';
+import select from './select.module.css';
+
+const RaisedTrigger = trigger(Base.Trigger, theme.Control, select.Select);
+
+const SelectTrigger = React.forwardRef<
+  HTMLButtonElement,
+  Omit<Base.Trigger.Props, 'children' | 'placeholder'> & { placeholder?: React.ReactNode }
+>(({ placeholder, ...props }, ref) => (
+  <RaisedTrigger {...props} ref={ref}>
+    <span className={select.Value}>
+      <Base.Value placeholder={placeholder} />
+    </span>
+    <Base.Icon>
+      <CaretUpDownIcon />
+    </Base.Icon>
+  </RaisedTrigger>
+));
+SelectTrigger.displayName = 'Combobox.SelectTrigger';
 
 /**
  * A field you type in to narrow a list, then pick from it.
@@ -10,6 +30,9 @@ import chips from './combobox-chips.module.css';
  * text. `Combobox.Field` holds the label and the `InputGroup`, and `ActionButtons` holds `Clear`
  * and the `Trigger` that opens the list. With `multiple`, the picks show as chips: use `Chips`,
  * `Chip` and `ChipRemove` inside `ChipsInputGroup`, with `ChipsInput` in place of `Input`.
+ *
+ * For a single choice beside a Select, use Label and SelectTrigger with a placeholder. Put
+ * SearchGroup with Input and an optional Clear (tabIndex={0}) inside SearchPopup above List.
  *
  * Use it to pick one, or several, from a list too long to read in one look: more than about ten
  * staff, parcels or departments.
@@ -51,6 +74,9 @@ import chips from './combobox-chips.module.css';
  */
 export const Combobox = {
   ...Base,
+  SelectTrigger,
+  SearchPopup: styled(Base.Popup, theme.Popup, s.Popup, s.SearchPopup),
+  SearchGroup: styled(Base.InputGroup, theme.Well, s.SearchGroup),
   InputGroup: styled(Base.InputGroup, theme.Well, s.InputGroup),
   Input: styled(Base.Input, theme.Inner, s.Input),
   Clear: styled(Base.Clear, theme.Bare, s.Button),

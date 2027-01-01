@@ -13,6 +13,7 @@
   overflow: hidden;
   line-height: 1.25rem;
   text-overflow: ellipsis;
+  .Select[data-placeholder] &,
   &[data-placeholder] {
     color: var(--pico-muted);
   }
