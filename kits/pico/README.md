@@ -311,3 +311,35 @@ linter rules extend baseline's and add one, `pico/known-tone`. It reports a `dat
 `Button` doesn't have, because a misspelled one looks like a neutral tag or a quiet button and nothing else says so. It can't
 follow a tone that comes from a variable. The rule is in `oxlint-plugin-pico.mjs`, with the list of
 tones.
+
+## Search inside a Select-style popup
+
+Install `bunx shadcn@latest add @diorama/pico-combobox` with the
+[Diorama registry](../../README.md) configured. Import `Combobox` from
+`@/components/ui/pico/combobox` if you use the default aliases.
+The [working example](src/pages/examples/searchable-select.tsx) also uses
+`@diorama/pico-select` for the Product field beside it.
+
+For one choice, put `Combobox.Label` and `Combobox.SelectTrigger placeholder="Choose a module"`
+in `Combobox.Field`. The trigger includes the current label and caret. Give the field a width
+to keep long names on one line. Inside the portal and positioner, use `Combobox.SearchPopup`.
+Give it a name with `aria-label`. Put `Combobox.SearchGroup` above the list with a labelled
+`Combobox.Input` and an optional `Combobox.Clear` in `Combobox.ActionButtons`.
+Give Clear an accessible name and `tabIndex={0}` so keyboard users can reach it.
+On touch, tap the search field to bring up the keyboard.
+
+Pass `items`, `value` and `onValueChange` to `Combobox.Root`. Store the selected object or
+`null` when cleared. For objects with `label` and `value`, compare stable keys with
+`isItemEqualToValue={(a, b) => a.value === b.value}`. Use `itemToStringLabel` for other name
+fields. Keep the search text separate from the selection. For inline typing or multiple
+choices, keep using the existing input or chips.
+
+### Updating an existing project
+
+shadcn copies files into your project. After the registry publishes the change, save your
+work in Git and run the add command above on a branch. Decline overwrites for files you
+have edited. For those files, run the same install in a clean temporary project with the same
+aliases and merge the differences by hand. Check `combobox.tsx` and `combobox.module.css`
+together with `select.module.css` and `icons.tsx`, which the trigger now shares with Select.
+Review the diff for shared theme, lint and dependency changes before committing. Test both
+controls and any existing editable or chip fields.
